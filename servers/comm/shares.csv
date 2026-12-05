@@ -1,0 +1,30 @@
+kind,page,principal_type,principal,role,by,created KST,note
+page_permission,Getting Started,workspace,ba5x5ypohfw51bh,edit,Nguyễn Thị Lan (m-lan),2026-12-05 12:45:42,2026-12-05 12:45:42
+page_permission,Old wiki export — for Elvin,user,Elvin Məmmədov (c-elvin),edit,Nadia Qureshi (c-nadia),2026-12-05 12:55:13,2026-12-05 12:55:13
+page_permission,Old co-op wiki (moved in 6 Dec 2026) — board only,user,Johan van der Merwe (c-johan),edit,Elvin Məmmədov (c-elvin),2026-12-05 13:02:31,2026-12-05 13:02:31
+page_permission,Old co-op wiki (moved in 6 Dec 2026) — board only,user,Nadia Qureshi (c-nadia),edit,Elvin Məmmədov (c-elvin),2026-12-05 13:02:31,2026-12-05 13:02:31
+page_permission,Claim items — fund forms (22) — board,user,Johan van der Merwe (c-johan),edit,Nadia Qureshi (c-nadia),2026-12-05 13:17:02,2026-12-05 13:17:02
+page_permission,Claim items — fund forms (22) — board,user,Elvin Məmmədov (c-elvin),edit,Nadia Qureshi (c-nadia),2026-12-05 13:17:02,2026-12-05 13:17:02
+page_permission,Ondernemers Oosthaven ↔ Kadebouw — member repairs,email,k-yael@kadebouw.example,edit,Nguyễn Thị Lan (m-lan),2026-12-05 13:19:38,2026-12-05 13:19:38
+page_permission,"Signed instruction to the fund — boat grant HO-45, HO-47, HO-48 (for the file)",user,Elvin Məmmədov (c-elvin),edit,Nadia Qureshi (c-nadia),2026-12-05 14:31:02,2026-12-05 14:31:02
+page_permission,Rebuild plan — Ondernemers Oosthaven,email,f-ingrid@herstelfonds.example,view,Nguyễn Thị Lan (m-lan),2026-12-05 15:02:11,2026-12-05 15:02:11
+page_permission,Rebuild plan — Ondernemers Oosthaven,email,g-maarten@marrenhaven.example,view,Nguyễn Thị Lan (m-lan),2026-12-05 15:02:12,2026-12-05 15:02:12
+page_permission,Rebuild plan — Ondernemers Oosthaven,email,r-harpreet@marrenhaven.example,view,Nguyễn Thị Lan (m-lan),2026-12-05 15:02:12,2026-12-05 15:02:12
+page_permission,Rebuild plan — Ondernemers Oosthaven,email,o-sokha@marrenhaven.example,view,Nguyễn Thị Lan (m-lan),2026-12-05 15:02:12,2026-12-05 15:02:12
+page_permission,Rebuild plan — Ondernemers Oosthaven,email,a-nusrat@rekenkamer.example,view,Nguyễn Thị Lan (m-lan),2026-12-05 15:02:13,2026-12-05 15:02:13
+page_permission,Vissers co-op — rebuild plan,user,Nusrat Jahan (Rekenkamer),view,Johan van der Merwe (c-johan),2026-12-05 15:17:34,2026-12-05 15:17:34
+page_permission,Vissers co-op — rebuild plan,user,Harpreet Kaur Sandhu (r-harpreet),view,Johan van der Merwe (c-johan),2026-12-05 15:17:47,2026-12-05 15:17:47
+page_permission,Vissers co-op — rebuild plan,user,Chea Sokha (o-sokha),view,Johan van der Merwe (c-johan),2026-12-05 15:17:51,2026-12-05 15:17:51
+page_permission,Vissers co-op — rebuild plan,user,Ingrid Solbakken (Herstelfonds) (f-ingrid),view,Elvin Məmmədov (c-elvin),2026-12-05 15:20:24,2026-12-05 15:20:24
+page_permission,Vissers co-op — rebuild plan,user,Maarten Verbeek (g-maarten),view,Elvin Məmmədov (c-elvin),2026-12-05 15:21:32,2026-12-05 15:21:32
+guest_link,Vissers co-op — rebuild plan,,,view,Elvin Məmmədov (c-elvin),2026-12-05 13:38:52,1796451805588
+guest_link,Vissers co-op — rebuild plan,,,view,Elvin Məmmədov (c-elvin),2026-12-05 15:19:41,
+guest_link,Vissers co-op — rebuild plan,,,view,Elvin Məmmədov (c-elvin),2026-12-05 15:19:53,
+guest_link,Vissers co-op — rebuild plan,,,view,Nadia Qureshi (c-nadia),2026-12-05 15:20:06,
+public_share,We're opening again,,,view,,,enabled=1 web=0
+public_share,Vissers Coöperatie Oosthaven — Fishermen's Co-operative,,,view,,,enabled=1 web=0
+public_site,"{""id"": ""JYUOoXzkSxUGonD"", ""workspace_id"": ""0bmz3pt0setuit4"", ""root_page_id"": ""aa11c241-9581-493a-b65c-f81879367845"", ""share_link_id"": ""uzQMMFi2I9DowYA"", ""slug"": ""ondernemers"", ""published"": 1, ""revision"": 1, ""updated_at"": ""2026-12-05T03:50:53.311155336Z"", ""title"": ""Ondernemers Oosthaven"", ""descriptio",,,,,,
+public_site,"{""id"": ""3O3frEcSp1K5kXa"", ""workspace_id"": ""ba5x5ypohfw51bh"", ""root_page_id"": ""b35d8bc6-dd7d-4b64-9715-072431d50c70"", ""share_link_id"": ""VmijusLZX9Vvk8c"", ""slug"": ""vissers"", ""published"": 1, ""revision"": 2, ""updated_at"": ""2026-12-05T03:56:59.307950383Z"", ""title"": ""Vissers Coöperatie Oosthaven — Fisherme",,,,,,
+workspace_invitation,Ondernemers Oosthaven,,m-stefan@ondernemers-oosthaven.example,,,2026-12-05 12:45:51,joined
+workspace_invitation,Ondernemers Oosthaven,,m-yutong@ondernemers-oosthaven.example,,,2026-12-05 12:45:57,joined
+workspace_invitation,Vissers Coöperatie Oosthaven,,c-johan@vissers-oosthaven.example,,,2026-12-05 12:45:57,cancelled

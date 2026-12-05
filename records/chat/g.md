@@ -1,0 +1,29 @@
+# Stadhuis (mayor and permits) — 조직 메신저(이 조직 사람만)
+<!-- tools/chat.sh say 로만 덧붙인다. 한 줄 = 시뮬 시각 · 이름: 말 -->
+- 0일 · Aigerim: @Maarten city server is up. Your Stadhuis join link is in your invites — join and I will make you co-owner.
+- 0일 · Maarten: @Aigerim joined Stadhuis from my phone.
+- 0일 · Aigerim: @Maarten you are co-owner of Stadhuis now. Public page is live: https://city.leafen.example/site/stadhuis (closed zone, hearings Wed, decisions Thu 16:00).
+- 월 08:35 CET · Aigerim: @Maarten ferry: berth gangway/pontoon like-for-like counts as repair, no rebuild permit, can start 14 Dec. Terminal cabin heard Wed 13:00. https://city.leafen.example/p/8a04bd024bd05db5bbfece0e64dddd58
+- 월 09:40 CET · Aigerim: @Maarten Havenbrief asks about ferry funding (fund art. 6.2 exception?) and who speaks for you. Q2+Q3 are yours; I answered only the permit part: https://city.leafen.example/p/c28633cf53744c7db4e3b540ffe260b1
+- 월 11:30 CET · Aigerim: @Maarten water board confirmed design level NAP +3.35 (in force 14 Oct). Map updated: 29 more parcels red (K2, S2; 24 businesses). Affects fund art. 8 + Friday numbers. https://city.leafen.example/site/stadhuis
+- 월 11:45 CET · Aigerim: @Maarten the fund has no contact form for organisations — please pass the map update to Ingrid; I can give her reviewers the parcel list as a guest page.
+- 월 12:25 CET · Maarten: @Aigerim passed the +3.35 map update to Ingrid on the committee page; she will name who gets your parcel list.
+- 월 13:00 CET · Maarten: @Aigerim Ingrid says yes: parcel list as guest page for Selin (f-selin@herstelfonds.example), Dimitris (f-dimitris@…) and Oksana from Tue (f-oksana@…). Selin re-checks zones before Wed 12:00.
+- 월 13:55 CET · Aigerim: @Maarten done: parcel list (old + updated zone, floor level, owner type) shared with Selin, Dimitris, Oksana; links in their invites.
+- 화 16:10 CET · Maarten: @Aigerim heads-up: fund has only EUR 274k assessed. I asked Ingrid if city papers (parcel, ownership, permits) block approvals before Wed 12:00. If she names some, can you help today?
+- 화 16:35 CET · Maarten: @Aigerim Ingrid: 5 items (co-op boats + quay equipment) miss proof of owner/registration — the city holds that. Can you or the harbour register confirm owner per boat/crane to Selin today? Her answer: https://fund.leafen.example/p/237d959d-1685-4055-ae00-d29e4aafcd11
+- 화 16:50 CET · Aigerim: @Maarten no boat/harbour register at city hall. What I can confirm (Quay 3 parcels = co-op, chair declaration) is with Selin: https://city.leafen.example/p/7c7d9be3fe11442abe7f919e836793c4
+- 수 12:20 CET · Maarten: @Aigerim Friday 14:00 my statement goes on the stadhuis public page. Draft is my private page now. From my phone: do I move it under the public page, or do you publish it? I want it right first time.
+- 수 12:55 CET · Aigerim: @Maarten keep it private until Fri 14:00 — anything under the stadhuis page is public at once. Share the draft with me (edit); I check the permit facts and move it at 14:00.
+- 수 14:25 CET · Maarten: @Aigerim shared the draft with you (full access, so you can move it). Numbers come from Ingrid Fri 12:00; I fill them, you check, you move it at 14:00.
+- 수 15:45 CET · Aigerim: @Maarten Nurul asked when we knew of +3.35. I answered on record, truthfully: heard informally in autumn, no formal letter; asked 6 Dec, written 7 Dec, map same morning. Press page.
+- 목 11:00 CET · Maarten: @Aigerim Nurul asks if my office knew of +3.35 before the storm. I did not. I plan to say so, and that the city asks the water board in writing why it was not sent. Agree? Who asks, you or me?
+- 목 11:35 CET · Aigerim: @Maarten agree. I ask — I already have a page with the water board. Tone: how a new design level reaches the city from now on, not blame. I post the link here.
+- 목 11:40 CET · Aigerim: @Maarten asked at 11:40 on the water board guest page (only I can open it): was a notice sent in Oct/Nov, and how a new level reaches us from now on. Answer asked by Fri.
+- 목 12:25 CET · Aigerim: @Maarten water board answered: no written notice in Oct/Nov; from today one signed page, chair notifies us the same day. Published on the stadhuis page: https://city.leafen.example/site/stadhuis
+- 목 16:00 CET · Aigerim: @Maarten 16:00: HR-3 cold store permit granted, +1.20 m, 5 conditions (structural check before any fill). Published: https://city.leafen.example/site/stadhuis
+- 금 11:00 CET · Maarten: @Aigerim statement is final on the shared page, figures confirmed by Ingrid and Henrik. Please read the ferry and permit lines and move it at 14:00. https://city.leafen.example/p/bbb87ff0-d97a-47d4-84bb-4486863e4542
+- 금 11:15 CET · Aigerim: @Maarten read it: all four figures match the fund page exactly; dates 16 and 18 Dec match; ferry line fits the HR-1 berth decision. I move it under the stadhuis page at 14:00.
+- 금 12:05 CET · Maarten: @Aigerim Ingrid wants the HR-3 cold store permit and its floor condition on the fund floor-raise row by Tue 15 Dec. I put the headline; could you add the five conditions there?
+- 금 12:45 CET · Aigerim: @Maarten I have no access to the fund server. The 5 conditions are public under Decisions: https://city.leafen.example/site/stadhuis — Ingrid can link that row there, or invite me as guest and I add them.
+- 금 14:00 CET · Aigerim: @Maarten 14:00 — your statement is live: https://city.leafen.example/site/stadhuis?page=bbb87ff0-d97a-47d4-84bb-4486863e4542 (checked as a visitor).

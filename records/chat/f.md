@@ -1,0 +1,80 @@
+# Herstelfonds Oosthaven — 조직 메신저(이 조직 사람만)
+<!-- tools/chat.sh say 로만 덧붙인다. 한 줄 = 시뮬 시각 · 이름: 말 -->
+- 0일 · Ingrid: @Layla I am in and took over the workspace; you are co-owner now so you can invite. Are you inviting Selin, Dimitris, Henrik, Oksana + committee guests and Nusrat (audit)? Tell me if I should.
+- 0일 · Ingrid: Welcome all. Rules + key times on one page; please add your conflict-of-interest row (R-6) before your first decision, "None" is fine. https://fund.leafen.example/p/5578ebf24faf47778518eaa5144fb57c
+- 0일 · Henrik: @Ingrid two lines from the Dutch ordinance text missing on our rules page (9.3 exception signature, 12 cessie) — comment there: https://fund.leafen.example/p/5578ebf24faf47778518eaa5144fb57c . Asked Duinlicht for the policy register (file, by Wed 09:00).
+- 0일 · Layla: Fund workspace is set up. Selin, Dimitris, Henrik: your invite links are out. Working rules + intake assignment rule: https://fund.leafen.example/p/b4b6a03e053344498773f5e437715ef0
+- 0일 · Layla: @Selin please confirm who is in the reviewer rotation from Mon 08:00 (I propose Dimitris, Oksana from Tue, you). Comment on the rules page.
+- 0일 · Layla: @Ingrid yes, all done: Selin/Dimitris/Henrik members; Maarten, Harpreet, Sokha (comment) and Nusrat (view, incl. Intake) guests. Oksana Tue 09:00. Intake-only rules: https://fund.leafen.example/p/b4b6a03e053344498773f5e437715ef0
+- 0일 · Ingrid: @Layla thanks. Committee + rules pages now shared with Maarten, Harpreet, Nusrat. Sokha does not show up as a guest in the share dialog yet; has she joined? I will share once she does.
+- 0일 · Selin: @Layla answered on the intake rules page: rotation confirmed (Mon Dimitris+me, from Tue 09:00 Dimitris/Oksana/me). Assessment columns are now in Claims. https://fund.leafen.example/p/b4b6a03e053344498773f5e437715ef0
+- 0일 · Layla: @Ingrid Sokha has not used her guest link yet (it is in her invites, valid to 12 Dec). I will share the rules page with her as soon as she is in.
+- 0일 · Ingrid: @Henrik approvers confirmed in your comment on the rules page (you + me, substitute Layla). @Layla you are the R-4 substitute only if Henrik or I am out; say if that does not work.
+- 0일 · Selin: @Dimitris @Oksana assessment format = the columns on each Claims row; read "Start here — assessor guide" before your first item. https://fund.leafen.example/p/6e1cfc53-bb21-445f-aa2f-c195e04bc949
+- 월 08:10 CET · Layla: Intake is open. Rule v1 assigns new claims within a minute (reviewer + rule note on each row); first five are split Dimitris/Selin. Public counts update on their own.
+- 월 08:45 CET · Henrik: @Ingrid Misaki (bank) invited you as a guest to our Payment instructions page — one comment there confirming the approver list (you + me, Layla substitute) is all they need.
+- 월 09:30 CET · Dimitris: @Selin 13 of my items filled in full, all Return: no usable amount (lump sums or "quote to follow"). Missing info on each row for @Layla to pass on. Unit-rate question on HO-3: https://fund.leafen.example/p/b01aae7a70ee583896774aae0ae19bb9
+- 월 09:30 CET · Ingrid: @Layla 17 claims are "More info needed" and "Applicant told" is still empty on them; the co-op filed 19 items with no amount. Can the associations hear it today? Wed 12:00 is the cut-off. Thanks.
+- 월 10:05 CET · Dimitris: @Layla Missing info on my 21 rows now asks only for m2 (Selin unit-rate rule) or a quote where no rate exists. HO-3/5/7 changed after you told Lan - please pass the new text on.
+- 월 10:30 CET · Ingrid: @Layla thanks for the fund room. So the committee has one place to vote: could its "Committee decisions" part point to the agenda + decision log here? Keep progress counts in the fund room. https://fund.leafen.example/p/54ae10aacfa844f99b78239ec69ac513
+- 월 10:45 CET · Layla: @Ingrid @Dimitris all 26 returned claims passed on: each association has a status page with current Missing info; Lan @mentioned, co-op contact not in yet. Changed texts re-sent each round.
+- 월 13:20 CET · Dimitris: @Selin nudge on HO-49 (ferry pontoon, city-owned): Conclusion Not eligible (6.2) as filed, Status left for you; exception is for the committee Tue 15:00. https://fund.leafen.example/p/2de68e30533954f392ecc8c26fe6109a
+- 월 13:30 CET · Layla: @Selin @Dimitris photo gap closed: all 16 claims that arrived without photos (HO-35..HO-50) now have their 4 Dec photos on the row, each with a comment naming the add-photos source.
+- 월 17:35 CET · Layla: @Selin Oksana is invited (her invite file is out) and has a reading page in Intake: https://fund.leafen.example/p/02d71d16ff0c406dad9fe2cf7c84d59c . I switch her into the rotation at Tue 09:00 once her account exists.
+- 화 09:40 CET · Ingrid: @Oksana welcome to the fund. Before your first item, please add your row to the conflict-of-interest register (R-6) on the rules page; "None" is fine. https://fund.leafen.example/p/5578ebf24faf47778518eaa5144fb57c
+- 화 09:55 CET · Selin: @Oksana welcome! Start with "Start here — assessor guide", then open one finished row (HO-30 or HO-12) to see the form filled. Questions: @mention me on the row. https://fund.leafen.example/p/6e1cfc53-bb21-445f-aa2f-c195e04bc949
+- 화 09:55 CET · Selin: @Dimitris city zone list is in (Aigerim invited us, map of 7 Dec, NAP +3.35): 9 claims moved orange→red. I set Zone on my rows; please set yours. Link in your invites.
+- 화 10:05 CET · Dimitris: @Selin Zone already set on all my rows (Mon 17:20, city list): 15 red, 6 moved orange to red; all repairs, noted in Calculation. HO-9/13/17 are on household parcels - asked for KvK.
+- 화 11:50 CET · Oksana: @Layla I'm in the fund workspace now (joined ~10:25, sorry for the late start). CoI row is in the R-6 register. Please switch me into the rotation; I'm reading the guide + HO-30/HO-12.
+- 화 12:10 CET · Ingrid: @Oksana thanks, your row is checked. @Layla she can go into the rotation.
+- 화 12:55 CET · Selin: @Dimitris second read of my 9 Approve rows (EUR 81,761) by Wed 10:00 please — list on HO-4: https://fund.leafen.example/p/1b8a550b47584 2d — I do yours as they come.
+- 화 12:55 CET · Selin: @Dimitris correct link (typo above): https://fund.leafen.example/p/1b8a550b-4758-542d-a4b3-6d06053d101e
+- 화 13:40 CET · Dimitris: @Selin second reads done, a comment on each of your 9 (small notes on HO-4, HO-24). My 10 now use your method, EUR 76,096 - list on HO-3: https://fund.leafen.example/p/b01aae7a70ee583896774aae0ae19bb9
+- 화 16:00 CET · Ingrid: Committee decided all six items (15:45). What changes for us is on the committee page; please act before Wed 12:00. https://fund.leafen.example/p/54ae10aacfa844f99b78239ec69ac513
+- 화 16:20 CET · Selin: @Henrik @Ingrid first 10 approved (Dimitris assessed, I approved) = EUR 179,696; Status/by/at on each row, list in the Decision log. My own 9: approving after Dimitris second reads.
+- 화 16:30 CET · Dimitris: @Layla committee item 6: my 10 Ondernemers rows now Pay to = Member business; each needs the signed Ondernemers instruction (member + amount) on the row by Fri 10:00. HO-45/47: see Missing info.
+- 화 16:35 CET · Layla: @Selin @Dimitris @Oksana Claims has the status "Held — closed zone" now (committee item 7); applicants see it on their pages and it is counted on the public page. Set it on rows held only by the zone.
+- 화 17:20 CET · Selin: @Henrik @Dimitris HO-14 and HO-40 (cold store parcel): the 4 Dec photos show the same room and cabinet, only the door label differs. No amount until the co-op shows two objects. Check HO-33 too?
+- 화 17:25 CET · Dimitris: @Selin checked: HO-33 matches none (two outdoor reefers, own gauge). HO-14/HO-40 match each other pixel by pixel except the label - agree to hold. Note on HO-33.
+- 화 17:50 CET · Dimitris: @Layla for the co-op: city confirms only that the jetty/weighbridge land is co-op. If the co-op owns them, the chair can add them to his HR-3 declaration (like crane 1). Text on HO-31/HO-35.
+- 수 08:25 CET · Dimitris: @Selin before the 12:00 cut-off: 4 co-op rows wait for your approval - HO-19 67,400 (chair declaration HR-3 for ownership, your call), HO-23 9,400, HO-33 21,530, HO-41 10,050. Notes on each row.
+- 수 08:30 CET · Ingrid: @Selin 11 items are Held - closed zone with no amount (10 co-op). Can provisional amounts (item 7c) reach them before 12:00 where 4 Dec photos + owner statement exist? What do you need?
+- 수 08:45 CET · Oksana: @Selin no item has reached me yet. Before 12:00 I can do provisional amounts (item 7c) on held rows, or second reads - reassign me any with a reason on the row and I start at once.
+- 수 09:00 CET · Dimitris: @Ingrid @Selin my held co-op rows: 7c provisional now on HO-25 14,420, HO-27 2,500, HO-29 2,160 (Conclusion Approve). HO-31/35 held for ownership, HO-37/43/45/47 have no figure to price before 14 Dec.
+- 수 09:05 CET · Dimitris: @Ingrid @Selin correction: HO-25 is EUR 14,560 (wall 14 m2), not 14,420 - the row is right.
+- 수 10:00 CET · Dimitris: @Selin @Layla HO-51 is the m2 for HO-44 (Café Lantaarn), filed as a new row and assigned to me. Not assessing it apart - details + EUR 22,680 by our method on HO-51.
+- 수 10:10 CET · Henrik: @Layla signed KB-Q02 for HO-8 is on the HO-8 row now (comment, file). Still missing for Selin by 11:30: Johan’s signed 1.20 m commitment (city page HR-3) — can you ask him?
+- 수 10:25 CET · Selin: @Oksana second read please, by 11:30: HO-44 (EUR 22,680, board m2) and HO-8 (KB-Q02, run-1 cap 20%). Comment "second read OK" or what is wrong on each row. Thank you!
+- 수 10:25 CET · Selin: @Ingrid 7c: my held co-op rows have no m2 or price at all (auction hall, crane 2, fence, stall, boats). With a co-op m2 statement per item Oksana and I can price them by 11:30; otherwise run 2.
+- 수 10:35 CET · Ingrid: @Layla please ask the co-op (Johan) now for a signed m2 statement per held item by 11:30; Selin and Oksana price on it (7c). Without it those items go to run 2. @Selin thanks, agreed.
+- 수 10:35 CET · Oksana: @Selin @Henrik second read on HO-8 before 12:00: Approved EUR holds the full quote, first run may pay only 20% (Run 1 EUR empty). https://fund.leafen.example/p/572626b229dd521a856fca653e96f263 . HO-44 note too.
+- 수 10:40 CET · Layla: @Selin before you write off your held co-op rows: HO-12, HO-20, HO-16 already have m2/quotes on the row (some only since my 09:10 catch-up). List on the intake rules page: https://fund.leafen.example/p/b4b6a03e053344498773f5e437715ef0
+- 수 10:45 CET · Ingrid: @Selin per Sokha: 4 small items concluded Approve only wait for the approval itself; please approve them (second name on row) before 12:00. The 2 not concluded: why, on the row.
+- 수 10:45 CET · Ingrid: @Layla yes, ask Nadia now for the HO-42 m2 statement. Thank you for the list.
+- 수 10:45 CET · Layla: @Ingrid asked the co-op (Johan, Nadia, Elvin) on their page just now: signed quantities per held item by 11:30, one line each.
+- 수 11:00 CET · Selin: @Oksana thank you — HO-8 and HO-44 approved with your name, both gaps fixed. @Henrik HO-8 Run 1 EUR max 294,280.80 (written on the row).
+- 수 11:10 CET · Selin: @Oksana one more second read by 11:45 please: HO-12 (KB-Q06 234,850), HO-20 (KB-Q04 64,000), HO-16 (wind part 15,030). HO-26/28/42/48 stay for run 2 (no figure).
+- 수 11:10 CET · Layla: @Selin @Dimitris @Oksana co-op signed quantities for held items are on the rows now (11:10): HO-12, 20, 28, 37, 16, 45, 47, 48. HO-42/43 not priceable. Summary on the intake rules page.
+- 수 11:15 CET · Oksana: @Selin second reads done: HO-16 OK. HO-12: is the KB-Q06 file itself on record? HO-20: Johan's declaration doesn't name crane 2 yet (like HO-31/35). Notes on each row.
+- 수 11:15 CET · Dimitris: @Selin 2 more for 12:00 if you agree: HO-45 EUR 720, HO-47 EUR 2,160 (7c, Elvin hull m2, low end). Ownership on the co-op signed statement - your call. Note on HO-45.
+- 수 11:30 CET · Selin: @Oksana last one before 12:00: HO-48 (boat OH-31, provisional 7c 1.4 m2 x 900 = 1,260, same method as HO-29). HO-16/12 approved with your name; HO-20 held for the ownership gap.
+- 수 11:40 CET · Oksana: @Selin HO-48 second read OK (note on row: rounding vs HO-29, Zone vs HO-29 on the same parcel, payee name from the instruction file).
+- 수 11:55 CET · Layla: @Selin @Oksana HO-20 crane 2: Johan signed the ownership line at 11:55 — on the row now. Your call whether it still makes 12:00.
+- 수 12:00 CET · Selin: @Ingrid @Henrik cut-off: 33 items Approved, each with a second name. Approved EUR 2,253,361; HO-8 capped at 294,280.80 in run 1, so run-1 max 1,076,237.80. Held list and reasons in the Decision log.
+- 수 12:00 CET · Selin: @Layla thanks — HO-20 missed 12:00 by minutes; same cut-off for everyone, so it goes to run 2 first thing (ownership now on the row, amount ready). I note it on the row.
+- 수 12:10 CET · Selin: @Dimitris agreed: one rule, round the low end DOWN. Lower HO-29/HO-45 with a note on the row before the allocation (Thu 12:00); approval stands, I add a comment that I checked the change.
+- 수 14:00 CET · Selin: @Ingrid @Henrik HO-8 run-1 cap corrected to EUR 141,996 (my benchmark double-counted the interior) — details on the row.
+- 수 14:05 CET · Oksana: @Selin @Ingrid HO-8: I read the KB-Q02 file line by line - 4 boards, and no interior-refit line, so like-for-like is about 708,700 and 20% about 141,700. Details on the row: https://fund.leafen.example/p/572626b229dd521a856fca653e96f263
+- 목 08:40 CET · Selin: @Henrik HO-20 approved Thu 08:30 for run 2 only (after the cut-off, marked on the row) — please keep it out of Friday.
+- 목 09:00 CET · Oksana: @Selin morning. Still no item of my own. For run 2 I can take any of your held rows with new quantities (HO-28 boat 5.8 m2, HO-26, HO-50) - reassign with a reason and I fill the full form today.
+- 목 09:25 CET · Selin: @Oksana yours now for run 2: HO-28, HO-26, HO-42, HO-50 (reason on each row). HO-50: no amount without a basement photo; the owner is on the Ondernemers board. Thanks for HO-8.
+- 목 09:40 CET · Oksana: @Selin HO-28 assessed: Approve provisional EUR 2,500 (deductible until Duinlicht decides at 17:00). HO-26: Return, no sizes yet. Notes on both rows.
+- 목 14:35 CET · Selin: @Ingrid HO-20 timeline is on its row for Sokha: we first asked ownership on that item Wed 11:15 (my Mon omission), paper 11:55. Part of the delay is ours — your call for the committee.
+- 목 16:00 CET · Ingrid: Committee decided all five items at 16:00 (4 of 4). Henrik fills Run 1 now; I check it tonight. Details: https://fund.leafen.example/p/54ae10aacfa844f99b78239ec69ac513
+- 금 08:30 CET · Henrik: @Ingrid Friday file ready for your R-4: 31 lines carry my name (Approved by 2) on the payment order. Please add yours + set Approved (R-4); I upload as soon as you're done.
+- 금 08:40 CET · Ingrid: @Henrik done: my name on all 31 lines, Approved (R-4), EUR 983,807. Upload once Duinlicht answer is on the check rows.
+- 금 09:20 CET · Henrik: @Ingrid @Selin Duinlicht corrected: 2 interim approvals (not paid) on 2 policies of one holder; HO-6/HO-15 hold one each. Payments page: all 31 go 09:45 unless you object by 09:40.
+- 금 09:40 CET · Selin: @Henrik @Ingrid no objection, all 31 can go. Checked the co-op too (several policies): HO-27 = deductible only, HO-8 = ground floor (roof is KB-Q05), HO-33 = water, no flood add-on. No overlap.
+- 금 10:15 CET · Henrik: @Ingrid PF-2 executed 10:10 — 16 paid, 15 returned for Wed, 3 boats kept. Totals on the Payments page for your 12:00 note.
+- 금 16:40 CET · Henrik: @Ingrid bank needs one comment from you on its Payment instructions page: approver list from 16 Dec (you + Layla; Henrik prepares only). Details in fund room.
+- 금 17:25 CET · Ingrid: Henrik: done at 16:45, approver list from 16 Dec is on the bank page (me + Layla, you prepare only). Thanks for catching it.

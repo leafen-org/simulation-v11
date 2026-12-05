@@ -1,0 +1,19 @@
+# Journal — Musa Abdullahi, Kadebouw
+
+## Sun 6 Dec
+Joined our new workspace on Yael's invite. Put my own notes on a private page and wrote the cold store offer for Elvin's co-op. Within the hour Yael caught a clash in our crew plan that I had hoped to sort out quietly. She was right, and her split — steel crews on the ferry berth, concrete and cold-room crews on the cold store — was better than what I had said on the phone. Elvin came in fast with sharp questions about the advance. The fund caps it at 20%. Our statutes say 30%. That gap is my week.
+
+## Mon 7 Dec
+A long day and a good one. The ferry job shrank from six weeks to one: a temporary gangway like-for-like, no permit, then the new one in January. Nikola and Rohit agreed two contracts, each with its own advance, paid by Veerdienst. The fishers' board chose the phased rebuild of the cold store, alone, on the fund's 20% only. I signed it. More cash was never on their table, and a big job with a real advance on Friday beats waiting for a perfect one. Henrik at the fund showed me the road for the rest: pay for work done, week by week. The shopkeepers have not answered us. Yael carried the schedule all day: three drafts, no crew on two sites.
+
+## Tue 8 Dec
+Paperwork day. The fund will not pay on page text, so I made our signed cold store quote into a PDF and carried it, and two of Yael's quotes, to the fund page for the fishers. Veerdienst's owner said yes to the December contract; Thursday we sign. The city put four of our jobs down as repairs, no permit. Then a thing I did not see coming: the fund wanted our bank account in a form, and I could not give it with any certainty. I would not type a number I cannot stand behind. Henrik showed three ways around; we try to be paid by name first. The hotel finally came in through Lan: small job, but a door open. Tomorrow at five I fix the work order.
+
+## Wed 9 Dec
+The work order is fixed. Yael and I voted it before five: signed work first, the shops' market week on labour only, one crew on one site. I signed the ferry contract this morning and Rohit sent the advance, though I cannot see our bank from here to say it has come. The fund will pay the fishers' job to us by name, no number needed, but the figure keeps shrinking as their assessor counts again. The city wanted my signature that old walls carry a raised floor. I have not seen those walls since the storm, so I said no, check first on Monday. Aigerim called that the honest way. Some days the job is saying what you do not know.
+
+## Thu 10 Dec
+Two more contracts today: the fishers' crane and the ferry's new gangway for January. At four the city granted the cold store permit, with conditions I can live with because I wrote half of them myself — check the walls before any fill. The fund settled Friday's advance lower than we first hoped, but it is real money, paid to us by name. The bank told me the hotel's advance is in; the ferry's is not, and I ordered the December steel on the Mayor's written word. That is a risk I chose with my eyes open. I would not tick "bought" on a list for things I cannot show. Tomorrow we see what lands at the bank.
+
+## Fri 11 Dec
+At ten past ten the fund's money landed: the cold store advance, on the day they promised. In 2019 we waited three months and two of our members went under. This time I could tell Yael to release the concrete before lunch. The rest of the day was about how money finds us. Three people asked me for an account number I could not check, and each time I said so and asked the bank instead. The bank confirmed us to the insurer itself, and no digit was typed by me anywhere. At half past four the fishers' crane advance came in too. The ferry's advance has still not arrived; the Mayor has promised to look on Monday. One paper still stands between us and the quay on Monday morning: the fishers' deed at the city.

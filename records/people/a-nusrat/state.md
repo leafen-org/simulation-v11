@@ -1,0 +1,56 @@
+# state — Nusrat (a-nusrat) · 갱신 실제 2026-12-05 16:41 KST · 끝
+
+- 하던 일: R-3 점검 — Claims 24줄(HO-3~HO-26) 도착순 Dimitris/Selin 번갈아, 모두 'Assigned by rule' 있음. 규칙 v1은 Selin이 0일 결정(Intake Decision log). 내 R-DB R-3 갱신.
+- Harpreet 물음(R-1·R-5가 2019 권고 뜻과 맞나)에 답함(committee meetings page 스레드, Henrik도 멘션).
+- 09:00 Henrik·Ingrid가 HR19-077(Veerdienst 2019 EUR 310k)이 2019 지적 1의 건인지 물음 → 답: 장부 90줄 중 금액·업종 맞는 줄은 그것 하나, 기억으로 이름 대지 않음, Duinlicht 2019 지급 기록으로 확정하자, 장부 90줄 모두 보험 확인 안 됨. R-1 줄 갱신. 2019 장부는 Payments page(Intake 안)에서 읽힘.
+- 09:40 Harpreet: HR19-077이 지적 1의 건인지 화 14:00까지 확인 요청(그 전엔 Veerdienst 예외 서명 안 함). → Duinlicht 조직 폼으로 물음(2019 Veerdienst 잔교 지급 여부·날짜·금액, 화 13:00까지), 답 page = 내 서버 「Rekenkamer ↔ Duinlicht — question on a 2019 payment」 https://audit.leafen.example/p/a4ecd68853ec4121b48c66bc0023f013, Camille 손님 링크 invites/i-camille-from-a-nusrat.txt. Harpreet에게 "화 14:00에 어느 쪽이든 적는다" 답.
+- 11:25 HR19-077 답 끝냄(화 14:00 몫): "확인 안 됨 — 맞아 보이나 증명 안 됨" (Duinlicht: 2019 파일 없음, loopbrug 홍수 특약 2016~, 법정 회수 1건 어느 것인지 모름). Camille에게 회수 상대·연도 추가 질문(선택).
+- 10:00 Henrik이 Pre-payment check DB(R-1: 보장·보험사 지급액·재확인·등록부 답 필요)와 Payment order DB(R-4 승인 1·2, R-5 Claims 연결) 만듦 → R-1·R-4·R-5 줄 갱신. 지급 명령의 beneficiary·account ref가 글 칸(손입력 위험) — Henrik에게 물음(Payments page 댓글).
+- 10:10 Layla: HO-2 = 자기 폼 시험(휴지통·보존), HO-1 = Claims에도 휴지통에도 없음(금 setup 계정 시절 추정) — 조직 감사 기록 확인 중. Veerdienst가 HO-46(V-01 loopbrug — 2019 HR19-077과 같은 물건)·HO-49(V-03 pontoon) 신청, 금액 없음, Duinlicht 홍수 특약 있다고 적음, art.6.2 예외 요청.
+- R-2 화면 확인: Dimitris 24/24 평가 완료(23 More info), Selin 23 중 2~3. R-2 줄 갱신.
+- 10:40 Camille(Duinlicht legal) 내 page에 들어옴: 2019 Veerdienst loopbrug 건 예/아니오·날짜·금액을 화 12:00까지.
+- R-7 확인: fund 공개 Progress 집계만(이름 없음), Claims 수와 맞음.
+- 11:05 Ingrid: 토 5 Dec 시장이 "Veerdienst를 첫 지급에 넣을 길을 찾아 달라" 했고 Ingrid가 "예" — 자기 R-6 줄에 월 10:45 덧붙임(투표 전). Maarten은 item 1 투표 안 하고 사실만(제안). → Ingrid에게 기록 두 점 지적(Declared on 6 Dec 그대로, chair가 자기 줄을 스스로 확인). R-6 줄·개인 메모 갱신.
+- 11:40 R-6 두 점 고쳐짐(본문 날짜, Harpreet가 chair 줄 둘째 확인 댓글). Maarten 줄엔 토요일 부탁 없음(Ingrid 줄에만). Sokha: 2019 "큰 신청자 하나" 민원. R-6 "Partly met".
+- 12:40 Henrik: 지급 명령의 받는이·IBAN 등을 Claims 연결 rollup으로 바꿈, 내보내기 스크립트가 중복 연결·금액 차이 거부 — 내가 열 종류 확인. R-5 설계 충족(목·금 실제 줄로 확인).
+- 13:00 Henrik: 48건 모두 Duinlicht 발췌와 대조, 31건은 그 물건에 Duinlicht 보험 없음, 3건 불명(보류). "다른 보험사 없음" 선언 받을지 물음 → 답: (a) 선언 받기 또는 (b) 발췌를 완전한 등록부로 본다는 문장을 규칙 page에 — 둘 다 아니면 결함으로 적음. Camille: 회수 상대·연도 기록 없음(끝).
+- 13:20 Layla: HO-1 추적 불가(Claims·휴지통·로그 없음, 금 setup 계정 추정) — 규칙 page "Numbering"에 적음. 내가 Claims 이력 확인: 흔적 없음. R-3 "Partly met"(개시 전 기록 빈틈, 공용 계정).
+- 13:35 Henrik 제안: (a) 조합별 "다른 보험 없음" 선언 수 09:00까지, 없는 건 (b) 규칙 page 문장 — Selin·Layla 결정 대기. 수 09:00 뒤 확인.
+- 15:15 Layla: 선언 칸 세 status page에 올림(수 09:00까지, 없으면 Duinlicht 발췌 완전 취급) — Decision log에 기본값으로. R-1 줄 갱신.
+- 화 08:20 Ingrid: 15:00 회의 표결은 항목 줄마다 댓글(예/아니오/기권+한 문장) 14:00~16:00, 결과 기록 17:00까지.
+- 09:40 새 신청 없음(HO-50 뒤), Oksana에게 배정 0, R-6 줄 없음 → Ingrid에게 알림(규칙 page 댓글). Henrik: 48건 모두 IBAN 없음 → status page 댓글로 받고 Layla 에이전트가 Claims에 옮기는 안 → 내가 위험 4점 지적(누가 쓰나·사람 확인·HO-8 서면 지시·계좌 변경 보류).
+- 10:25 Layla: 계좌는 직원 복사 대신 신청자가 "Account for payment" 폼으로(→ Payment accounts DB). 내가 폼 익명·공개 여부, 같은 번호에 다른 IBAN 두 줄이면? 물음. Henrik: 내 네 점 모두 반영. Ingrid: Oksana R-6 줄 먼저, 그 뒤에 순환 투입(규칙 v1의 "화 09:00부터 3인"과 다름 — Decision log에 적히는지 볼 것). Veerdienst: 시가 지분 과반(Rohit), 정확한 지분은 Maarten.
+- 10:50 Henrik: 내보내기가 계좌를 폼 표에서 번호로 읽고, IBAN 다른 두 줄·미확인 계좌는 보류(내 물음 2 해결). 물음 1(폼 로그인)은 Layla 몫 — 대기. Layla: 배정 규칙이 매번 R-6 명부를 보고 줄 있는 검토자에게만 줌(규칙 바뀜 — Decision log에 적혔나 확인).
+- 11:15 Layla: 폼은 링크 가진 누구나 → 지정 연락인(Lan·Johan)이 로그인 댓글로 확인해야 유효, 같은 번호 다른 IBAN은 보류. HO-8 Johan 서명 지시서 줄에. **Veerdienst가 HO-46·HO-49와 예외 요청 철회(주주 결정 09:20), 상태 Withdrawn(삭제 아님).** R-5 줄 갱신, 개인 메모.
+- 12:05 Oksana R-6 줄 11:35(None), 항목 전. 이제 3인 순환. R-6 줄 갱신.
+- 16:15 화 규칙 회의 결정 6건 15:45 기록(표 이름·근거·시각·기본값 없음·사람 확인). 방법 C(10만 이하 전액, 나머지 비례), X 정할 때 Harpreet R-6로 빠짐. Evidence 칸이 줄 자기 자신(표는 그 줄 댓글). 허브 log 갱신. R-4: Henrik이 준비자 겸 승인자 1, 대리 Layla는 서버 관리자 — 소견에 적을 점.
+- 수 08:20 승인 19건 점검: art.7 칸 다 참, 등록부 확인 다 됨, 면적은 Ondernemers 이사회 제공(잠정). HO-11/HO-24 같은 금액·면적 → 사진 비교: 다른 이웃 건물(중복 아님). **Selin이 평가·승인 둘 다 한 9건**(HO-4,6,10,18,22,24,30,34,36) → Selin·Ingrid에게 둘째 눈 물음(Intake 댓글). R-2 줄 갱신.
+- 09:20 Ingrid: Dimitris가 화요일 Selin 9건 둘째 읽기(줄 댓글 — HO-4에서 확인), 새 규칙: 12:00 전 평가자 아닌 둘째 사람이 Approved by에 없으면 둘째 지급으로. 12:00 뒤 모든 승인 줄에 두 사람 확인.
+- 12:00 마감: 승인 33건 EUR 2,253,361, 모두 두 사람(평가자≠둘째), 모두 11:45 전. HO-8(냉동창고 재건, Kadebouw 견적 EUR 1,471,404 = 전체 약 2/3, 1차 20% 상한 294,281) 단가 대조 흔적 없음 → Selin·Oksana에게 물음(HO-8 줄 댓글). Henrik: Zone은 지급 보류에 안 씀, 적색 구역 상한은 Run 1 EUR로(HO-8만). R-2 줄 갱신.
+- 12:15 Selin: HO-8 승인 전 단가 대조 안 함(자기 누락) → 이제 함: Annex C ~1,077,000, 견적이 ~394,000 높음(1.20 m 바닥 올림) → 위원회 둘째 지급 안건. 예비 소견 초안 page 만듦 https://audit.leafen.example/p/fe9a36fe49414723bbf81bf3d7e34376
+- 12:20 Oksana(HO-8 둘째 이름)도 가격 대조 안 함; 배전반 2 vs 4 지적. Ingrid: 결정 전까지 1차 20%는 같은-것-수리 부분(~215~220k)으로 — Decision log 줄. 초안 갱신.
+- 14:05 Selin: HO-8 같은-것-수리 기준 다시 고침 EUR 709,980 → 1차 상한 141,996. 견적과 차이 ~761,000(약 두 배) → 내가 차이를 견적 줄별로 나눠 달라, Approved EUR 1,471,404 유지인지 물음(목 위원회 전). 초안 갱신.
+- 15:45 HO-8 승인액 709,980으로 낮춤(Selin+Oksana), 761,424 위원회 대기(바닥 올림 747,180), 1차 141,996. 승인 33건 합계 EUR 1,491,667. R-2 Partly met. 수 일지·보고 씀.
+- 목 08:10 승인 33건 모두 Pre-payment check 줄(결과·확인자) 있음, 계좌 확인 10/33. R-1 줄 갱신. 공개용 소견 뼈대 page 만듦 https://audit.leafen.example/p/da81647a82fd4a21a22dfe6603f91319 — 목 17:00쯤 Ingrid에게 사실 확인용으로 보이고(내 서버 손님, 댓글) 금 12:00까지 답 받기.
+- **정한 시각: 금 15:00 예비 소견 공개(/site/rekenkamer).**
+- 08:25 Ingrid: 오늘 14:00~16:00 표결 4건 — A 첫 배분(방법 C, 승인 전액, ~EUR 923,683 / 6M), B HO-8 20%(141,996), C 수 16 Dec 정정 지급, D 보류 건 조합 진술. 13:00 Henrik 보험 재확인.
+- 12:00 Lan 초대로 comm 서버 손님(보기) — Ondernemers 재건 계획 읽음, fund Claims와 맞음(20건 400,337). 면적은 사진×깊이 12 m 추정(잠정). 둘째 지급 볼 것: Hotel Kaap 지하(2019 HR19-031 "basement and lobby" 260k) — 초안에 적음. Henrik: HO-19 나뉜 두 줄(선급 20% Kadebouw + 나머지 조합) — "규칙은 fund 것" 정정 답.
+- 12:05 Layla: 재건 계획 목록(Vissers 월 17:10, Ondernemers 목 09:45). Vissers 계획 초대 나한테 안 옴("no access") → 화면에서 접근 요청 보냄 + Layla에게 Nadia 확인 부탁.
+- 14:00 Vissers 계획 열림(Elvin, 접근 요청 뒤). 계획의 HO-8 숫자(710,400/761,004)와 fund 줄(709,980/761,424) EUR 420 차이 → Ingrid에게 줄 숫자로 표결하라 알림. 지급 명령 34줄(Draft 30·Held 4) 각 건 한 번·연결 다 됨, 승인자 금요일. HO-19 나눔 철회(한 건 한 받는이). R-5 줄 갱신. 은행 시험 결과 16:00.
+- 14:20 내 실수: HO-8 수요일 숫자 인용 — 줄은 목 08:05에 710,400(+420, 수위 87 cm)으로 바뀜, Approved at은 수 11:00 그대로(마감 뒤 변경, 이력에만) → 바로 바로잡음(댓글), 초안 "기록 점"에 적음.
+- 16:05 목 결정 5건 모두 4/4(첫 배분 ~987,767, HO-8 20%=142,080, HO-20 마감 뒤 승인이지만 "fund 지연" 이유로 1차 포함 — 예외, HO-28은 둘째로; 정정 지급 수 16 Dec; 7c). 첫 배분 줄 "Checked by a person" 아직 NO. 은행 시험 결과 아직 안 봄.
+- 16:20 공개용 소견 본문 씀 → Ingrid에게 사실 확인 부탁(손님 링크 댓글, invites/f-ingrid-from-a-nusrat.txt, 금 12:00까지).
+- 금 08:25 Selin: 지급 명령 31줄 EUR 983,807, 보험 재확인 금요일 전부(보험사 지급 0, 이중 지급 없음) → R-1 Met. Henrik이 Approved by 2에 31줄 서명, Ingrid에게 1번 부탁(10:00 전). 계좌 확인 12/35 — 나머지는 은행이 이름으로 맞춤, 돌아오면 수 16 Dec 정정.
+- 10:00 R-4 Met: 31줄 모두 Ingrid(1)·Henrik(2), 파일 PF-2 09:40 EUR 983,807, Held 4. R-1: 금 아침 Duinlicht "한 보험계약자 두 계약에 중간 지급 승인 2건(미지급)" → fund가 겹칠 수 없음을 기록, 31줄 다 감. Ingrid 사실 확인 3점 반영(본문 고침, 답 댓글).
+- 10:10 첫 지급 실행: 16줄 696,110 지급, 15줄 287,697 반송(계좌 없음 → 수 16 Dec), 보트 3줄 3,960 안 보냄 = 배분 987,767. R-5 Met, 초안에 반영.
+- **14:45 예비 소견 공개 완료** — /site/rekenkamer 아래 page "Preliminary findings — first week" https://audit.leafen.example/p/20aa954f8fc94c4dbb34f10738b217fb, 공개 page에서 연결. 결정 기록(규칙 page), fund room에 알림, R-DB 최종 상태, 허브·개인 메모.
+- 15:45 Ingrid: 공개 본문 기록과 맞음, 세 가지(준비자는 승인 안 함·둘째가 단가 대조·금액 변경 날짜) 16/18 Dec부터 — 둘째 주 확인거리로 허브에. 금 일지·보고 씀.
+- 16:50 Ingrid: 네 가지 모두 금요일에 닫음(규칙 page 9·11, R-2·R-4 줄) — 둘째 주 확인거리.
+- 목: 12:00 재건 계획 공유, 14:00 시험 지급 파일(R-5 확인), 14:00~16:00 첫 배분 — 결정 기록·HO-8 바닥 올림 결정 보기.
+- 오늘 볼 것(수): 09:00 보험 선언 수합, 12:00 계좌·승인 마감 → 마감 뒤 승인 시각(12:00 전?)·Pre-payment check 서명.
+- (화) 볼 것: 09:00 뒤 3인 순환(Dimitris·Oksana·Selin)·Oksana R-6 줄(첫 결정 전), 17:00 뒤 위원회 결정 기록(표·근거·근거 page·기본값). 다음: 화 09:00 Oksana 합류 뒤 3인 순환·Oksana R-6 줄, 화 15:00 회의 결정 기록(Decision log) 읽기. · Camille(회수 상대·연도, 선택) · Layla — HO-1·HO-2가 무엇이었나(월 08:30 물음, Intake page 댓글). Henrik — 지급 명령(금 10:00 전).
+- 다음 한 행동: 화면(Firefox bn)으로 Claims 첫 평가 줄 보기(R-2) + i18n. R-2(평가 양식 채워지는지)·R-1(Insurer register 값) 첫 평가 줄 나오면 본다. 화 09:00 Oksana 합류 뒤 3인 순환 확인. 화 15:00 회의 전 R-6 빠진 줄(Maarten·Sokha) 지적.
+- 다음 깸: 끝 인터뷰(moderator.md "인터뷰") 기다림 — 오면 interview.md에 답하고 반복 멈춤. 보고·일지·events 저장됨. 브라우저 닫음.
+- 서버: audit(관리자·키) · fund(손님 댓글·키)
+- 주요 page: 허브 https://audit.leafen.example/p/507c325f87454bcaae3d09cb6b2f9854 · R-DB https://audit.leafen.example/p/d5bac10932b6599c98c0a97c32bb5d74 (R-3 17c9ae9d…, R-6 817adb38…, R-1 db2e5148…, R-2 f69047fe…, R-4 620fec07…, R-5 9437b3c4…, R-7 734298f4…) · 요청 page https://audit.leafen.example/p/9f51698245d74dce979a896eaff2b381 · 공개 /site/rekenkamer · fund Claims collection://26965824-b630-8b50-895a-59fea2af4a48 · fund rules https://fund.leafen.example/p/5578ebf24faf47778518eaa5144fb57c · R-6 명부 collection://25fa6945-4f3f-8b4d-bdf9-e2cc699a10e1 · committee meetings https://fund.leafen.example/p/54ae10aacfa844f99b78239ec69ac513 · Intake https://fund.leafen.example/p/af6e074f7f0f4d618c01a3f672ad1cf3 · Intake Decision log collection://25d581ef-e397-8e28-b2fb-273b564d7cc3 · committee Decision log collection://2d3bab8e-3a7c-8f1d-b494-2aabd81948cc
+- chat 읽은 줄: 없음(조직 메신저 없음)

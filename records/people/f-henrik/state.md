@@ -1,0 +1,84 @@
+# state — Henrik (f-henrik) · 끝 — 인터뷰 씀, 루프 멈춤
+- 하던 일: 접수 열림(08:00). Claims에 HO-3~HO-7(연합 청구 다수 — Ondernemers Oosthaven이 회원 대신). Payments page(Intake 아래)에 "Pre-payment check (R-1, double payment)" DB 만듦 — Claims와 관계, 2019 장부 이름 맞춤(에이전트, 사람이 확인), 명부 결과·보험 금액·Result·Checked by. tmp/sync_checks.py 로 새 청구 줄 추가(Claims는 안 건드림). 2019 맞춤: HO-6 Bakery Brood & Zee(HR19-076 facade €38k), Bike rental Oost(HR19-088 stock €145k) — 사람 확인 필요.
+- 기다리는 것:
+  - Camille — 명부 받음(월 10:30). 그 page는 보기 전용이라 댓글 불가 → 폼으로(월 12:30): 댓글 권한, 냉동창고 부지 3품목(HO-14·33·40) 보험 여부, 폭풍 청구 지급 yes/no(금 10:00 전). Veerdienst 2019 지급은 Nusrat 물음에 '기록 없음'으로 답함.
+  - Nusrat 답(월 13:10): (a) 신청자 확인서 또는 (b) 규칙 page 한 문장. 내 제안: (a) 협회별 확인 목록 수 09:00까지, 못 받은 건 (b) — Selin·Layla 답 기다림(월 13:20).
+  - Ingrid 찬성(월 13:50): Claims에 'Run 1 EUR' 칸 만들어 둠(설명에 공식·근거). 목 16:00 뒤 에이전트로 채움(정수 내림, 합계 vs €6M 표시) → Ingrid가 금 10:00 전 확인.
+  - Layla — 보험 확인서 칸 협회 status page 3곳에 올림(월 15:00, 결정 기록에 기본값으로). 수 09:00까지 답 → Claims 행 댓글로. 없으면 Duinlicht 명부를 완전한 것으로.
+  - Ingrid·Selin — 연합 청구 지급 대상(협회 vs 회원, 12조) 규칙 page 댓글 월 08:00경. 수 12:00 전 결정 필요, 화 15:00 안건 제안.
+- 월 08:30~08:55: Harpreet 물음(R-1·R-5) 답 + HR19-077(Veerdienst €310k, 2019 감사 지적 1과 같은 금액) 위원회 page에 밝힘, Nusrat에게 물음. 개인 메모에 적음. 안건 4(cessie) 한 화면 page 만듦(위원회 page 아래) → Ingrid에게 링크. Ingrid에게 bank page 승인자 확인 댓글 부탁(메신저).
+- 기다림 더: Nusrat(HR19-077이 2019 지적 1인지) · Ingrid(bank page 확인 댓글).
+- 월 10:40: 명부 맞춤 48건 → Pre-payment check(31 없음·11 폭풍만·3 홍수 특약·3 불분명). Selin·위원회에 알림(Veerdienst 둘 다 홍수 특약 2016~, 금액 빼고). 조회 페이지(100줄)는 ORDER BY 넣어야 안정.
+- 월 12:30: 명부 맞춤 48건 사람 확인(Checked by/at, Result: 홍수 3 → 공제, 폭풍만 11 → 바람이면 공제, 불분명 3 → 보류, 없음 31 → Open). Payment order: 수취인·계좌·Pay to를 Claims rollup으로 바꿈(Nusrat R-5 지적). HR19-077 Nusrat: 확인 안 됨(맞지만 증명 아님).
+- 월 13:45: Musa(Kadebouw) 30% 요청 → 선급 20% 한도(10조), 2차에 작업분 지급(보고서+조합장 확인+허가) 답함, 화 15:00 안건 3에서 확인 받기로 Ingrid·Selin에게 알림. (build 서버 키 없음 → Kadebouw page는 화면으로 확인)
+- 월 14:20: tmp/payorder.py (populate: 승인된 Claims+사전 점검 → 지급 지시 줄 / export: 줄 → 은행 CSV, 중복·무연결이면 멈춤). 아직 승인 0건(12 배정·36 정보 부족). Misaki에게 회원사 직접 지급 시 pay_to 낱말 물음(월 14:20).
+- 월 14:45: Camille가 댓글 권한 줌 + Hotel Kaap 결정서(HO-50, 동의로 공유): 폭풍 부분 보험, 지하 침수는 보험 아님 → HO-50 사전 점검 Clear to pay, Selin에게 Claims 행 댓글. Ingrid: Kadebouw 선급 해석 같음(안건 3). ins는 키 없음 — 화면으로 확인.
+- 월 15:15: Misaki 답 — 회원사 직접 지급 = pay_to contractor(payorder.py 반영), Ingrid에게 안건 6용 전달. 월 일지·보고 씀.
+- 월 16:00: Johan(조합장) HO-8 지시 — Kadebouw에 견적 KB-Q02의 20%까지 1차 지급. 서명 파일(지시서·견적) 달라고 답함, Selin에게 Pay to=Contractor·Payee=Kadebouw·HR-3 확약 알림.
+- 월 16:35: Ondernemers 확인서 24건 읽음 → 무보험 15건 Clear to pay, 바람 보험 8건 = Duinlicht 정책과 같음(바람/물 분류 따라 공제), HO-50 결정서. 남은 Open: 폭풍만 11건(분류 대기), 조합 항목(확인서 대기 수 09:00), Veerdienst.
+- 월 17:15: Musa — 견적 KB-Q02(할인 뒤 €1,471,404, 20% = €294,280.80) Kadebouw page에. 서명 파일 달라고 함, 금요일 = 20%와 1차 배분 중 낮은 값·정수 내림(최대 €294,280). Selin에게 HO-8 행 댓글로 전달.
+- 화 08:30: 안건 4 상태 새로 씀(요청 없음). 폭풍만 행: 물 2 → Clear, 혼합 6 → 공제, 미분류 2(HO-28, HO-38). Musa: 서명 견적 PDF 화 아침에.
+- 화 09:00: 계좌(IBAN) 48건 모두 빈칸 → Layla에게 협회 status page로 수 12:00까지 걷어 달라 함, Misaki에게 알림. Misaki: 2차 cessie 일정·한 증서 여러 품목 → 제안 답(안건 4 page에 적음). Johan HO-8 서명 지시서 파일 올림.
+  - 화 09:55: Nusrat 계좌 통제 4개(지정 연락인만, 에이전트 복사 → 사람 확인·서명, HO-8 지시서, 바뀌면 보류) → 사전 점검에 Account as checked/source/by/at 칸, 지급 지시 rollup, export가 다르면 보류. 답함.
+  - 화 10:15~11:00: Layla — 계좌는 신청자가 직접 폼 'Account for payment' → 'Payment accounts' 표(수 12:00). export가 그 표에서 HO 번호로 읽음, 다른 IBAN 두 개면 보류, 내가 보낸 사람 확인·서명. Camille — 냉동창고 3품목은 명부로 판단 불가(조합 결정서 보라), Duinlicht 폭풍 지급 0건(화 09:00) → 모든 행 Insurer paid 0, 금 08:00 다시 확인. Johan에게 결정서 요청(수 09:00). Musa 서명 견적 PDF 올림(Kadebouw page).
+  - 기다림: Layla(계좌 칸), Musa(견적 PDF), Camille(냉동창고 3품목·폭풍 지급), 위원회 15:00~16:00.
+- 화 10:30: Veerdienst가 HO-46·HO-49와 예외 요청 철회(자기 홍수 특약으로 수리) → 사전 점검 Hold, 개인 메모 적음. HR19-077은 시·감사원 몫.
+- 화 11:25: Layla — 계좌 폼 행은 지정 연락인(Lan/Johan)이 status page에 로그인한 댓글로 확인해야 셈 → Account source = 그 확인 댓글. HO-8 지시서 파일 행에 붙음.
+- 화 12:40: Musa — Kadebouw 계좌를 이번 주 못 줌. 세 길 제시(A 은행이 이름으로 맞춤·Oosterkade 고객이면, B 폼+Musa 확인, C 조합에 지급) → 목 12:00까지 답. Johan·Layla에게 알림(C면 목 16:00까지 바뀐 서명 지시서).
+- 화 13:10: Johan — 조합 18품목 계좌 폼(Oosterkade, 이름으로 맞춤, 번호 없음) 로그인 댓글로 확인 → 18행 Account checked 서명. export: IBAN 모양 아닌 글은 빈칸(이름 맞춤). 남음: Ondernemers(Lan), 가족 배 3척(HO-45/47/48), HO-8(Kadebouw).
+- 화 14:15: Musa가 조합 부두 7품목 단가 견적 KB-Q04(PDF) Kadebouw page에 → 받아서 조합 page에 그대로 올림(사정 근거, 선급 아님).
+- 화 15:20: Misaki/Rafael — 조합 줄은 계좌 빈칸, 수취인 정확히 'Vissers Coöperatie Oosthaven'. Dimitris — KB-Q04로 HO-19·33·23 승인안; HO-14·33 물 피해 → 보험 부분 0 → Clear to pay(보류 풂). HO-40만 보류.
+- 화 15:45 위원회 6건 4/4: 연합 청구 (b) 회원사 직접(contractor 줄), Method C(10만 이하 전액 먼저, 나머지 비례), 붉은 구역 재건축만 20%·허가 뒤 나머지, 선급 20% 총액, 폐쇄 구역 품목 잠정 승인, 배는 조합 지시로 소유자에게, cessie 건별·금 10:00 전. 은행(Misaki·Kyaw)·Musa에 알림, Run 1 EUR 설명 Method C로 바꿈. KB-Q06도 조합 page로.
+- 화 16:35~17:00: Lan 물음 2개 답((1) 할당 유지·계좌 없으면 이름 맞춤·반환 시 18일 같은 ref — Ingrid 확인 요청, (2) 협회 지시로 회원 선급을 Kadebouw에 가능). Selin 첫 승인 → populate 12줄(Draft, 승인액 €220,716). export: rollup은 SQL로 못 읽어 rows 모드로 바꿈, contractor/회원 줄은 서명 지시서 없으면 보류. TEST 마른 실행 12줄 OK(계좌 모두 빈칸 → 이름 맞춤 목록).
+- 화 17:00: Ingrid 확인 — 배분액은 품목에 남음, 반환 줄은 18일 먼저(같은 ref). Layla/Lan에 답: 지시서 문구 'up to EUR 승인액 for HO-…', 서명 목록 파일 한 개 + Lan 로그인 댓글, 각 행에 붙임, 목 16:00까지. Dimitris: HO-19·23·33·41 Selin 승인 대기.
+- 화 17:10: Layla — Ondernemers·조합 status 표에 'Approved, up to (EUR)' 칸(Claims에서 에이전트가 채움). Lan: 이사회 수 09:00 의결 → 서명 목록 목 16:00.
+- 화 17:25: Lan 지시서 1호(19건 €377,657) Claims와 0 차이 확인. HO-14·HO-40 같은 장면 사진(라벨만 다름) → 둘 다 Hold, Selin·Dimitris에 알림. HO-33은 별개.
+- 수 08:20: Layla 지시서 1호 19행 첨부, Dimitris 사진 비교 동의. populate +7줄 → 지급 지시 19줄(모두 Ondernemers 회원사). 승인 19건, 폐쇄 구역 보류 11건.
+- 수 09:20: 조합 보험 확인서(Nadia, 다른 보험 없음) → 조합 무보험 16행 Clear. 승인 23건 모두 점검 끝(19 clear, 4 공제). populate +4(조합) → 23줄, TEST 마른 실행 €486,037, 보류 0. Ingrid 부탁: 위원회 목요일 page 2절(R-1 현황) 수 14:00까지 — 숫자만.
+- 수 10:00: Selin HO-8 승인안 €1,471,404(1차 최대 20% Kadebouw) — 11:30까지 확약서·서명 견적 필요 → 서명 KB-Q02 PDF를 HO-8 행에 올림, Layla에게 Johan 확약서 부탁(메신저). 확인서 모두 들어옴(24/24, 22/22).
+- 수 10:20: Musa — HO-8 계좌 폼 안 냄, (A) Oosterkade 이름 맞춤, 안 되면 (C) 목 12:00. Musa에게 정확한 법적 이름, Misaki에게 이름 맞춤 가능 여부 물음.
+- 수 10:40: Misaki — Kadebouw 이름 맞춤 확인 → HO-8 (A) 확정(수취인 'Kadebouw', 계좌 빈칸, 조합 지시서). 계좌 확인 서명(출처 Misaki 댓글). Johan·Layla·Selin·Musa에 알림.
+- 수 10:45: Oksana 2차 읽기 — 금요일은 Run 1 EUR(HO-8 최대 €294,280)로 답, Payments page 낡은 줄(Approved EUR) 고침. Layla: HO-8 행에 확약서·서명 견적 파일 붙음.
+- 은행 'Payment files' DB(collection://20f3f569-…): File name(제목)·File(CSV)·Attachments(지시서·증서)·Lines·Received·Status·Returned lines. 목 TEST: 새 행 + CSV + 지시서 파일(Lan 1호, Johan HO-8 서한).
+- 수 11:15: Selin HO-8·HO-44 승인(HO-8 Run 1 최대 294,280.80 → 정수 294,280). Oksana — Zone 보류 규칙 물음 → payorder는 Zone 안 봄, art. 8은 Run 1 EUR 상한으로만; page 고침. Sokha — 회원 14/19 Oosterkade 아님? → 반환되면 18일 먼저, 회원이 폼에 계좌+Lan 확인 목 16:00까지, TEST 결과(목 16:00) 뒤 맞춤 안 된 HO 목록 올리기. Lan·Layla에게도.
+- 주의: HO-45/47/48(Johan 가족 배) — 지시서는 Johan이 아닌 다른 이사 두 명 서명(Sokha 메모, 위원회 항목 2). 줄 만들 때 지시서 서명자 확인.
+- 수 12:10 마감 뒤: 승인 33건 €2,253,361(1차 최대 €1,076,237.80), 지급 지시 33줄, R-1 27 clear·6 공제·0 미점검. 위원회 page 2절 새로 씀. 지시서 없는 줄: HO-44(Lan 2호), HO-45/47/48(가족 배 — 다른 이사 두 명 서명 + 소유 증빙) → 목 16:00까지 요청. HO-20은 2차.
+- 수 12:30: Ingrid — HO-8 금요일 20%는 같은 것 수리 부분 기준(약 €215,400~220,400, 전기반 개수 확인 중) → Run 1은 Selin 고친 Calculation에서. Johan·Layla·Musa에 미리 알림. Lan 지시서 2호(HO-44 €22,680) 글로만 + 소유자 본인 게시 → Stefan/Yutong 본인 로그인 확인 + 파일 요청(목 16:00).
+- 수 12:45: 배 지시서 파일(Nadia+Elvin 서명, Johan 빠짐) OK, 단 수취인 '가족' 말고 은행이 아는 이름 + 배별 금액(630/2,070/1,260) + 계좌 → 목 16:00 요청. HO-44 지시서 2호 파일 행에 붙음, Stefan 본인 확인은 Layla가 손님 초대 중.
+- 수 13:40: TEST 파일 하루 먼저 올림 — 은행 Payment files PF-1(33줄, -TEST, 승인액 기준), 첨부: Ondernemers 지시서 1·2호, HO-8 Johan 서한. 손님 에이전트는 파일 못 올려 화면으로. Misaki에게 이름 맞춤 안 되는 줄 알려 달라 함.
+- 수 13:50: Stefan 본인 로그인 확인 → HO-44 지시서 완료. 배 3척은 Nadia·Elvin 고친 파일 기다림(Layla가 전달).
+- 수 14:15: HO-8 1차 상한 정정 — Selin €141,996(같은 것 수리 €709,980의 20%), Oksana 동의. Johan·Layla·Musa에게 정정(앞서 215~220k라 했음).
+- 수 14:40: 은행 TEST 결과(PF-1) — 조합 9줄·회원 5·Kadebouw 이름 맞춤 OK, 회원 15곳 계좌 필요(목 16:00), 배 3척 지시서·소유증빙·계좌, HO-8은 KB-Q02 첨부. Ondernemers page에 목록, 조합 page에 배, Misaki에 답. Ingrid: HO-8 승인액 1,471,404 유지 말라(Nusrat 물음) — 사정 몫.
+- 수 15:45: HO-8 Approved 709,980, Run 1 141,996(Selin). 수 일지·보고 씀.
+- 수 16:00: 배 3척(HO45/47/48) 지급 줄 Held(18일) — Nadia: 수취인·계좌는 18일용. export가 Held 줄은 빼도록 고침. TEST 마른 실행 30줄.
+- 수 16:45: Sokha — 회원 15곳 18일(크리스마스 장날) 대신 수 16일 추가 지급? → 지급 쪽 가능(같은 ref, 두 승인), art. 2는 Ingrid. Misaki에게 16일 당일 지급 가능 물음.
+- 수 17:00: Misaki — 16일 파일 OK(같은 ref, 반환 줄만, 당일 지급) → 위원회 page에 답 씀(목 12:00 전 완료).
+- 목 08:25: HO-8 Approved 710,400, Run 1 142,080(Selin, +84). Musa에게 최종은 16:00 뒤에.
+- 목 08:55: HO-20 승인(2차만) — populate가 마감 뒤라 뺌. HO-32(물 30 cm 딱) Duinlicht 해석 Camille에게 물음(2차용).
+- 목 09:50: Camille — HO-32 30 cm는 청구별(결정서), 조항 1 vs 2. Selin·Dimitris에 전달, Layla에게 Duinroos 결정서 부탁. Musa KB-Q02a(경사로 €10,350, 2차) → HO-8 행에 그대로.
+- 목 11:20: tmp/fill_run1.py (Method C, HO-8 20%, 정수 내림) 마른 실행 — 30줄 €919,807, 남는 돈 €5,080,193 → Ingrid에게 교차 확인용으로 올림. 16:00 결정 뒤 --write.
+- 목 11:50: HO-19 나눔 — Johan 지시(20% ≤13,480 Kadebouw, 나머지 조합), 서명 견적 KB-Q04-C05. 지급 지시 HO19-R1(조합 53,920)·HO19-R1K(Kadebouw 13,480, 계산) — 'Split' 칸. Kadebouw 줄은 Payee name 없어 보류 → Selin(Pay to/Payee)·Layla(파일) 목 16:00. Nusrat에게 규칙 바뀜 알림(청구별 합계 한 번).
+- 목 12:15~13:55: Selin — HO-19 금요일 나눔 안 함(한 품목 한 수취인, R-5) → HO19-R1K Held(사유, 파일에 안 들어감; 휴지통은 사용자 확인 필요라 안 함), HO19-R1 Split 지움. payorder export: Held 줄을 한 번 점검 전에 뺌 → TEST 30줄, HO-19 조합 1줄. 조합 page에 지급 쪽 확인(Selin·Johan·Layla), Kadebouw page Musa에게(금요일은 조합 거쳐, 18일 서명 지시서면 직접), Nusrat에게 나눔 철회. HO-28 사전 점검 Open → 공제(Mixed, 2차). 위원회 page 2절 새로 씀(컷오프 33: 27/6/0, 뒤 2: 1/1, 파일 30줄). Misaki 잘못 간 멘션 사과 → 무시, 답함.
+- 목 15:00: 위원회 안건 E(HO-20 1차에 넣기, 지연은 기금 탓 — Sokha·Ingrid) 16:00까지 투표. 지급 쪽 준비 답함: R-1 clear, 조합 신청자 1줄, 조합 계좌 폼이 HO-20 포함. 통과면 payorder populate --include HO-20 → fill_run1 (예상 €987,767, 남음 €5,012,233). 아니면 18일 첫째.
+- 목 16:00~16:55: 위원회 A·B·C·D·E 모두 통과(4/4). payorder populate --include HO-20 → HO20-R1. fill_run1 --write 34행 €987,767(남음 €5,012,233). export --preview(진짜 금액, R-4 빼고 모든 점검): 31줄 €983,807, 보류 4(HO19-R1K 안 씀, 배 3척). Ingrid 16:10 행별 확인·A 체크. 조합 page(Johan·Nadia·Layla)·Kadebouw page(Musa, 받음 확인, HR-3 허가 16:00)·HO-20 행(Selin)에 알림. 위원회 page 2절 31줄로. 회원 15곳 계좌 안 옴 → 금요일 이름 맞춤, 반환 → 16일(C). 목 일지·보고 씀.
+- 금 08:10~09:45: Camille 08:30 "폭풍 중간 지급 1건" → 09:15 정정 "한 보험계약자의 두 계약에 중간 지급 승인 2건, 아직 안 줌". 명부에 계약 2개 이상은 조합·Veerdienst뿐 → HO-6/HO-15(각 1계약) 아님, 조합 항목은 겹침 없음(HO-8 1층 vs 지붕, HO-27 공제액, HO-33 청구 없음). Lan·Nadia: 편지·지급 없음. 사전 점검 34행 기록. Ingrid 동의, 31줄 모두. R-4: Henrik Approved by 2, Ingrid Approved by 1 + 상태(08:40). 은행 PF-2 09:40(31줄 €983,807, 파일 해시 = export, 첨부 4: Lan 1·2, Johan HO-8 서한, KB-Q02). Misaki·Kyaw·Ingrid·Selin에 알림. 지급 지시 31줄 Bank result = PF-2 대기.
+- 주의(규칙 5): 돈 숫자는 기금 워크스페이스·개인 page에만 — Kadebouw page에 HO-8 142,080·HO-19 13,480 적은 것은 어긋났을 수 있음(보고에 적음). 은행 page엔 숫자 안 씀.
+- 금 09:50~10:20: 은행 1/2(Misaki 09:50) → 집행 10:10(Kyaw 2/2): 16줄 €696,110 지급, 15줄 €287,697 반환(수 16일, 같은 ref), 배 3척 보류. 지급 지시 16 Paid·15 Returned·4 Held. Ingrid·Selin·Nusrat(Payments page), 조합·Ondernemers page, Musa(Kadebouw, 숫자 없이), Camille(감사, 숫자 없이), 메신저 한 줄. 금 일지·보고 씀. 카드 목표: 두 번 지급 0, R-1·2019 장부 점검, 다시 치지 않은 지급 지시, R-4, 업로드, 11:00 전 집행 확인 — 모두 됨.
+- 금 10:30~12:40: Harpreet 물음(09:10 보류 3줄?) → 09:15 정정·Ingrid/Selin 동의로 답, Ingrid·Nusrat·Layla도 같은 기록. Layla 공개 숫자 은행 파일과 맞음 확인. Lan: 회원 5줄 "contractor에 지급?" → 파일상 수취인 = 회원 본인, pay_to=contractor는 코드; Misaki 확인(회원 명의 계좌, 업자 없음), Rafael 문구 고침. 코드: 16일은 그대로+뜻 적기, 18일부터 "member" 값 제안(은행 답 수 16일까지).
+- 금 13:00: Misaki — 16일은 contractor+뜻, 18일부터 "member" 값(은행 규칙 10b), 수 16일까지 TEST 파일. payorder export --member-code 추가(마른 실행: member 20·contractor 1).
+- 다음 주 할 일: 수 16일 전 R-1 재확인(Duinlicht, HO-6/15 포함) → 반환 15줄 계좌(Lan 확인, 화 15일) → 보정 파일(같은 ref, R-4) / --member-code TEST 파일 / 18일 2차: 배 3척·HO-28·HO-20 뒤 품목, 조합 항목 Duinlicht 재확인.
+- 금 15:20: 감사원 결과 공개(15:00) — 두 번 지급 없음, R-1·R-4·R-5·R-7 충족. 바꿀 것 1: 준비자는 승인 안 함 — 16일부터 승인자 Ingrid + Layla. payorder export에 넣음(승인자에 Henrik 있으면 보류, TEST/미리보기 승인자 Ingrid·Layla). Ingrid에게 확인(화 15일 12:00까지 요청).
+- 금 16:15~16:50: 수 16일 컷오프 10:00(Misaki 확인), 계획 08:00 R-1 → 08:30 파일 → 08:30~09:30 Ingrid·Layla 승인 → 09:45 업로드. Ingrid가 은행 page에 승인자 목록 올림(16:45: Ingrid + Layla, Henrik 준비만, 대리 없음).
+- 금 17:05~18:05: 금 오후 보고 덧붙임. Ingrid 17:25 메신저 — 은행 승인자 목록 끝. 근무 끝: 브라우저 탭 닫음(드라이버 QUIT).
+- 끝: moderator 끝·인터뷰 → interview.md 씀(12문항). 월 일지의 비밀 메모 금액 지움(일지는 공개될 수 있음). 브라우저 탭 닫음. 루프 멈춤.
+- 실수 기록: 목 13:55 깸에서 루트 moderator.md(운영 문서 꼬리)를 잘못 읽음 — 내 것은 persons/f-henrik/moderator.md. 내용은 쓰지 않음.
+- 목 할 일: TEST 결과 → 맞춤 안 된 HO 목록 Ondernemers page에 / 16:00 뒤 Run 1 EUR 채움 → Ingrid 확인.
+- 수 할 일: 09:00 조합 결정서(HO-40) / 12:00 Ondernemers 계좌(Lan 확인 댓글) → 계좌 확인 서명 / 12:00 승인 마감 → payorder populate, 사전 점검 남은 Open 정리 / 가족 배 HO-45·47·48 계좌(두 이사 서명).
+- 금 08:00: Camille에게 폭풍 지급 집계 다시 물음(재확인).
+- 화 할 일: 08:00 알림함·Camille(냉동창고 3품목, 폭풍 지급 yes/no) / 12:00 전 안건 4 상태 줄 새로고침 / 15:00 위원회 결과 → Kyaw(cessie 경로)·Musa(선급)·Misaki(연합 청구 (a)/(b)) 확인 답 / Layla 확인서 칸 진행.
+- 다음 한 행동: sync_checks.py 주기적으로 돌림 → 2019 맞춤 줄 사람 확인(Checked by). 명부 오면 Insurer register 칸 채우는 스크립트. 목 14:00 TEST- 파일.
+- 정한 시각: 화 10:00(명부 없으면 알림) · 목 14:00 TEST 파일 · 금 10:00 지급 지시 · 금 11:00 집행 확인.
+- 다음 깸: 없음(끝).
+- 쓰는 서버: fund(멤버), bank(손님). 키: secrets/key-fund, key-bank. 브라우저 드라이버 떠 있음.
+- 지급 파일: tmp/build_payment.py (공동 청구는 신청자 괄호 지움, 회원 이름도 2019 장부 맞춤).
+- chat 읽은 줄: 80

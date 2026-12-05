@@ -1,0 +1,44 @@
+kind,page,principal_type,principal,role,by,created KST,note
+page_permission,Бастау,workspace,remuc4a3e4humeu,edit,Aigerim Sadykova (g-aigerim),2026-12-05 12:43:54,2026-12-05 12:43:54
+page_permission,Бастау,workspace,9xc8dvg2mh1fyuf,edit,Aigerim Sadykova (g-aigerim),2026-12-05 12:44:01,2026-12-05 12:44:01
+page_permission,Бастау,workspace,52qexkaa6s9a76s,edit,Aigerim Sadykova (g-aigerim),2026-12-05 12:44:07,2026-12-05 12:44:07
+page_permission,Veerdienst — how we work this week (rules),workspace,52qexkaa6s9a76s,full_access,Rohit Kesarwani (v-rohit),2026-12-05 12:47:26,2026-12-05 12:47:26
+page_permission,Ilse recovery — Veerdienst,workspace,52qexkaa6s9a76s,full_access,Rohit Kesarwani (v-rohit),2026-12-05 12:48:29,2026-12-05 12:48:29
+page_permission,Handover — Veerdienst workspace (city server),user,Nikola Jevremović (v-nikola),view,Aigerim Sadykova (g-aigerim),2026-12-05 12:54:43,2026-12-05 12:54:43
+page_permission,Handover — Veerdienst workspace (city server),user,Rohit Kesarwani (v-rohit),view,Aigerim Sadykova (g-aigerim),2026-12-05 12:54:43,2026-12-05 12:54:43
+page_permission,Handover — Ombudsman workspace (city server),user,Chea Sokha (o-sokha),view,Aigerim Sadykova (g-aigerim),2026-12-05 12:54:56,2026-12-05 12:54:56
+page_permission,Handover — Raad — Financiën workspace (city server),user,Harpreet Kaur Sandhu (r-harpreet),view,Aigerim Sadykova (g-aigerim),2026-12-05 12:55:04,2026-12-05 12:55:04
+page_permission,Veerdienst Marrenhaven — Nikola Jevremović (operations),user,Nikola Jevremović (v-nikola),comment,Aigerim Sadykova (g-aigerim),2026-12-05 13:13:26,2026-12-05 13:13:26
+page_permission,Shareholder approval — ferry recovery route (decision Tue 8 Dec 12:00),user,Maarten Verbeek (g-maarten),edit,Nikola Jevremović (v-nikola),2026-12-05 13:14:14,2026-12-05 13:14:14
+page_permission,Havenbrief ↔ City hall — press questions (guest page),user,Maarten Verbeek (g-maarten),edit,Aigerim Sadykova (g-aigerim),2026-12-05 13:16:14,2026-12-05 13:16:14
+page_permission,Havenbrief ↔ City hall — press questions (guest page),email,n-nurul@havenbrief.example,comment,Aigerim Sadykova (g-aigerim),2026-12-05 13:16:59,2026-12-05 13:16:59
+page_permission,Vissers Coöperatie ↔ City hall — HR-3 cold store Quay 3 (guest page),email,c-elvin@vissers-oosthaven.example,edit,Aigerim Sadykova (g-aigerim),2026-12-05 13:18:16,2026-12-05 13:18:16
+page_permission,Veerdienst × Kadebouw — berth repair OH-K1-01 (quote),user,Musa Abdullahi (Kadebouw) (k-musa),comment,Nikola Jevremović (v-nikola),2026-12-05 13:18:21,2026-12-05 13:18:21
+page_permission,Veerdienst × Kadebouw — berth repair OH-K1-01 (quote),user,Yael Ben-Ami (Kadebouw) (k-yael),comment,Nikola Jevremović (v-nikola),2026-12-05 13:21:23,2026-12-05 13:21:23
+page_permission,Vissers Coöperatie ↔ City hall — HR-3 cold store Quay 3 (guest page),email,c-johan@vissers-oosthaven.example,edit,Aigerim Sadykova (g-aigerim),2026-12-05 13:21:26,2026-12-05 13:21:26
+page_permission,Ombudsman - Vissers Cooperatie (guest page),user,Johan van der Merwe (c-johan),comment,Chea Sokha (o-sokha),2026-12-05 13:23:03,2026-12-05 13:23:03
+page_permission,"Ondernemers Oosthaven ↔ City hall — zones and repairs (HR-4, HR-5, HR-6) (guest page)",email,m-stefan@ondernemers-oosthaven.example,comment,Aigerim Sadykova (g-aigerim),2026-12-05 13:28:23,2026-12-05 13:28:23
+page_permission,"Ondernemers Oosthaven ↔ City hall — zones and repairs (HR-4, HR-5, HR-6) (guest page)",email,m-lan@ondernemers-oosthaven.example,comment,Aigerim Sadykova (g-aigerim),2026-12-05 13:28:23,2026-12-05 13:28:23
+page_permission,Parcels & zones — Oosthaven (map updated 7 Dec: NAP +3.35),email,f-selin@herstelfonds.example,comment,Aigerim Sadykova (g-aigerim),2026-12-05 13:30:58,2026-12-05 13:30:58
+page_permission,Parcels & zones — Oosthaven (map updated 7 Dec: NAP +3.35),email,f-dimitris@herstelfonds.example,comment,Aigerim Sadykova (g-aigerim),2026-12-05 13:30:58,2026-12-05 13:30:58
+page_permission,Parcels & zones — Oosthaven (map updated 7 Dec: NAP +3.35),email,f-oksana@herstelfonds.example,comment,Aigerim Sadykova (g-aigerim),2026-12-05 13:30:58,2026-12-05 13:30:58
+page_permission,Kadebouw ↔ City hall — permits and your work order (guest page),email,k-yael@kadebouw.example,comment,Aigerim Sadykova (g-aigerim),2026-12-05 13:45:40,2026-12-05 13:45:40
+page_permission,Kadebouw ↔ City hall — permits and your work order (guest page),email,k-musa@kadebouw.example,comment,Aigerim Sadykova (g-aigerim),2026-12-05 13:45:40,2026-12-05 13:45:40
+page_permission,Herstelfonds ↔ City hall — owner checks for co-op items (guest page),user,Selin Arıkan (Herstelfonds) (f-selin),comment,Aigerim Sadykova (g-aigerim),2026-12-05 14:04:56,2026-12-05 14:04:56
+page_permission,Herstelfonds ↔ City hall — owner checks for co-op items (guest page),user,Dimitris Stavrakakis (Herstelfonds) (f-dimitris),comment,Aigerim Sadykova (g-aigerim),2026-12-05 14:04:56,2026-12-05 14:04:56
+page_permission,Herstelfonds ↔ City hall — owner checks for co-op items (guest page),user,Oksana Hrytsenko (Herstelfonds) (f-oksana),comment,Aigerim Sadykova (g-aigerim),2026-12-05 14:04:56,2026-12-05 14:04:56
+page_permission,"Rebuild plan — Oosthaven ferry berth (final, Wed 9 Dec)",user,Maarten Verbeek (g-maarten),comment,Nikola Jevremović (v-nikola),2026-12-05 14:14:59,2026-12-05 14:14:59
+page_permission,Ombudsman - Ondernemers Oosthaven (guest page),user,Nguyễn Thị Lan (m-lan),comment,Chea Sokha (o-sokha),2026-12-05 14:17:54,2026-12-05 14:17:54
+page_permission,Verklaring van de burgemeester — vrijdag 11 december 2026 / Statement of the mayor — Friday 11 December 2026,user,Aigerim Sadykova (g-aigerim),full_access,Maarten Verbeek (g-maarten),2026-12-05 14:37:41,2026-12-05 14:37:41
+page_permission,Contract 1 — December berth repair OH-K1-01 (for signature),user,Maarten Verbeek (g-maarten),comment,Rohit Kesarwani (v-rohit),2026-12-05 15:15:46,2026-12-05 15:15:46
+guest_link,Shareholder approval — ferry recovery route (decision Tue 8 Dec 12:00),,,edit,Nikola Jevremović (v-nikola),2026-12-05 13:12:55,
+guest_link,Veerdienst × Kadebouw — berth repair OH-K1-01 (quote),,,comment,Nikola Jevremović (v-nikola),2026-12-05 13:16:59,
+guest_link,Veerdienst × Kadebouw — berth repair OH-K1-01 (quote),,,comment,Nikola Jevremović (v-nikola),2026-12-05 13:17:07,
+guest_link,Ombudsman - Vissers Cooperatie (guest page),,,comment,Chea Sokha (o-sokha),2026-12-05 13:17:31,
+guest_link,Ombudsman - Ondernemers Oosthaven (guest page),,,comment,Chea Sokha (o-sokha),2026-12-05 14:16:51,
+public_share,Veerdienst Marrenhaven — ferry service suspended,,,view,,,enabled=1 web=0
+public_share,Stadhuis Marrenhaven — Bouw- en kustvergunningen / Building and coastal permits,,,view,,,enabled=1 web=0
+public_share,Ombudsman Marrenhaven - complaints,,,view,,,enabled=1 web=0
+public_site,"{""id"": ""HeBwqRr5B2tm7OS"", ""workspace_id"": ""52qexkaa6s9a76s"", ""root_page_id"": ""044236d8-6a6e-4db4-b9ea-d5536a26407f"", ""share_link_id"": ""13s4vpspZ68zq0R"", ""slug"": ""veerdienst"", ""published"": 1, ""revision"": 2, ""updated_at"": ""2026-12-05T03:49:51.318327306Z"", ""title"": """", ""description"": """", ""theme"": ""syst",,,,,,
+public_site,"{""id"": ""Pps8k9XHZdaR5D0"", ""workspace_id"": ""96596f9rdslpiaf"", ""root_page_id"": ""d5116af9-ac5a-4191-a3b2-2c7a53ddb6d8"", ""share_link_id"": ""UvzC1T6Q8no4TnU"", ""slug"": ""stadhuis"", ""published"": 1, ""revision"": 3, ""updated_at"": ""2026-12-05T03:51:03.45015355Z"", ""title"": """", ""description"": """", ""theme"": ""system""",,,,,,
+public_site,"{""id"": ""n2LDAb5OZX84bxc"", ""workspace_id"": ""9xc8dvg2mh1fyuf"", ""root_page_id"": ""55bc471f-563e-4d04-b7d9-4a4ddb059312"", ""share_link_id"": ""8J0CtRYNqOPMdo4"", ""slug"": ""ombudsman"", ""published"": 1, ""revision"": 2, ""updated_at"": ""2026-12-05T04:02:59.086235489Z"", ""title"": """", ""description"": """", ""theme"": ""syste",,,,,,

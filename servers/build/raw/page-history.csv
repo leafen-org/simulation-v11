@@ -1,0 +1,679 @@
+created KST,page,actor,source,connection
+2026-12-05 12:44:14,להתחיל לעבוד,Yael Ben-Ami (k-yael),baseline,
+2026-12-05 12:44:14,להתחיל לעבוד,Yael Ben-Ami (k-yael),collaboration,
+2026-12-05 12:44:14,להתחיל לעבוד,Yael Ben-Ami (k-yael),metadata,
+2026-12-05 12:44:14,להתחיל לעבוד,Yael Ben-Ami (k-yael),graph,
+2026-12-05 12:44:14,People,leafen-system,baseline,
+2026-12-05 12:44:14,People,leafen-system,graph,
+2026-12-05 12:44:14,People,leafen-system,graph,
+2026-12-05 12:46:22,People,leafen-system,graph,
+2026-12-05 12:46:26,Yael — private notes,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:46:49,Musa — private notes (only me),Musa Abdullahi (k-musa),baseline,
+2026-12-05 12:47:14,Musa — private notes (only me),Musa Abdullahi (k-musa),metadata,
+2026-12-05 12:47:14,Musa — private notes (only me),Musa Abdullahi (k-musa),graph,
+2026-12-05 12:47:14,Musa — private notes (only me),Musa Abdullahi (k-musa),graph,
+2026-12-05 12:47:15,Musa — private notes (only me),Musa Abdullahi (k-musa),collaboration,
+2026-12-05 12:47:15,Musa — private notes (only me),Musa Abdullahi (k-musa),graph,
+2026-12-05 12:47:15,Musa — private notes (only me),Musa Abdullahi (k-musa),collaboration,
+2026-12-05 12:47:15,Musa — private notes (only me),Musa Abdullahi (k-musa),graph,
+2026-12-05 12:47:15,Musa — private notes (only me),Musa Abdullahi (k-musa),collaboration,
+2026-12-05 12:47:15,Musa — private notes (only me),Musa Abdullahi (k-musa),graph,
+2026-12-05 12:47:15,Musa — private notes (only me),Musa Abdullahi (k-musa),collaboration,
+2026-12-05 12:47:15,Musa — private notes (only me),Musa Abdullahi (k-musa),graph,
+2026-12-05 12:47:15,Musa — private notes (only me),Musa Abdullahi (k-musa),collaboration,
+2026-12-05 12:47:15,Musa — private notes (only me),Musa Abdullahi (k-musa),graph,
+2026-12-05 12:47:15,Musa — private notes (only me),Musa Abdullahi (k-musa),collaboration,
+2026-12-05 12:47:16,Musa — private notes (only me),Musa Abdullahi (k-musa),graph,
+2026-12-05 12:47:16,Musa — private notes (only me),Musa Abdullahi (k-musa),collaboration,
+2026-12-05 12:47:16,Musa — private notes (only me),Musa Abdullahi (k-musa),graph,
+2026-12-05 12:47:16,Musa — private notes (only me),Musa Abdullahi (k-musa),collaboration,
+2026-12-05 12:47:16,Musa — private notes (only me),Musa Abdullahi (k-musa),graph,
+2026-12-05 12:47:16,Musa — private notes (only me),Musa Abdullahi (k-musa),collaboration,
+2026-12-05 12:47:16,Musa — private notes (only me),Musa Abdullahi (k-musa),graph,
+2026-12-05 12:47:16,Musa — private notes (only me),Musa Abdullahi (k-musa),collaboration,
+2026-12-05 12:47:16,Musa — private notes (only me),Musa Abdullahi (k-musa),graph,
+2026-12-05 12:47:25,Kadebouw — contractors' cooperative,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:36,Kadebouw — work (internal),Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:42,Kadebouw — work (internal),Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 12:47:42,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:42,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 12:47:54,KB-J01 ferry gangway (loopbrug) steel and hinge,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:54,KB-J02 cold store rebuild +1.20 m,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:54,"KB-J03 facade, glazing, sign",Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:54,KB-J04 terminal ground floor,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:54,KB-J05 auction hall floor and doors,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:54,KB-J06 interior refit,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:54,KB-J07 roof and ground floor,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:54,KB-J08 electrical installation Quay 3,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:54,KB-J09 interior refit,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:54,KB-J10 floating pontoon moorings,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:54,KB-J11 interior refit,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:54,KB-J12 roof and shop floor,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:54,KB-J13 roof and ground floor,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:54,KB-J14 cold counter and floor,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:54,KB-J15 jetty Quay 3,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:54,KB-J16 quay crane 1 jib (C-05),Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:54,KB-J17 floor and counter,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:54,KB-J18 floor and kitchen,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:54,"KB-J19 sign, window, floor",Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:54,KB-J20 floor and shelving,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:54,KB-J21 floor and oven room,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:54,KB-J22 roof and floor,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:54,KB-J23 fuel station canopy,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:54,KB-J24 interior,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:54,KB-J25 floor and shelving,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:54,KB-J26 roof shed 2,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:54,KB-J27 workshop floor,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:54,KB-J28 machines plinth,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:54,KB-J29 interior,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:54,KB-J30 co-op office,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:54,KB-J31 roof,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:54,KB-J32 sign and glazing,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:54,KB-J33 roof,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:54,KB-J34 roof and sign,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:54,KB-J35 fence and gate,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:54,KB-J36 stall frame,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:54,KB-J37 net and gear store,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:54,KB-J38 floor,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:54,KB-J39 roof,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:54,KB-J40 facade,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:47:54,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 12:48:11,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 12:48:27,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,
+2026-12-05 12:48:43,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),baseline,
+2026-12-05 12:48:46,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),metadata,
+2026-12-05 12:48:46,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),graph,
+2026-12-05 12:48:46,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),graph,
+2026-12-05 12:48:46,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),collaboration,
+2026-12-05 12:48:46,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),graph,
+2026-12-05 12:48:47,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),collaboration,
+2026-12-05 12:48:47,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),graph,
+2026-12-05 12:48:47,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),collaboration,
+2026-12-05 12:48:47,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),graph,
+2026-12-05 12:48:47,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),collaboration,
+2026-12-05 12:48:47,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),graph,
+2026-12-05 12:48:47,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),collaboration,
+2026-12-05 12:48:47,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),graph,
+2026-12-05 12:48:47,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),collaboration,
+2026-12-05 12:48:47,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),graph,
+2026-12-05 12:48:47,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),collaboration,
+2026-12-05 12:48:47,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),graph,
+2026-12-05 12:48:48,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),collaboration,
+2026-12-05 12:48:48,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),graph,
+2026-12-05 12:48:48,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),graph,
+2026-12-05 12:48:48,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),collaboration,
+2026-12-05 12:48:48,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),graph,
+2026-12-05 12:48:48,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),collaboration,
+2026-12-05 12:48:48,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),graph,
+2026-12-05 12:48:48,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),collaboration,
+2026-12-05 12:48:48,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),graph,
+2026-12-05 12:48:48,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),collaboration,
+2026-12-05 12:48:48,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),graph,
+2026-12-05 12:49:01,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),collaboration,
+2026-12-05 12:49:01,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),graph,
+2026-12-05 12:49:02,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),collaboration,
+2026-12-05 12:49:02,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),graph,
+2026-12-05 12:49:34,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,
+2026-12-05 12:51:21,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 12:51:23,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 12:51:40,Kadebouw — contractors' cooperative,Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 12:51:40,Kadebouw — contractors' cooperative,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 12:51:57,People,leafen-system,graph,
+2026-12-05 12:52:35,Kadebouw — work (internal),Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 12:52:35,Crew clash B+C from 14 Dec — loopbrug vs cold store (decide by Wed 9 Dec 17:00),Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:53:22,Kadebouw — work (internal),Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 12:53:22,Kadebouw — how we work (rules),Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 12:53:31,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 12:53:31,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 12:53:37,Musa — private notes (only me),Musa Abdullahi (k-musa),collaboration,k-musa agent
+2026-12-05 12:53:37,Musa — private notes (only me),Musa Abdullahi (k-musa),graph,k-musa agent
+2026-12-05 12:56:19,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,
+2026-12-05 12:56:25,Kadebouw — contractors' cooperative,Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 12:56:25,Kadebouw — contractors' cooperative,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 12:59:30,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),collaboration,k-musa agent
+2026-12-05 12:59:30,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),graph,k-musa agent
+2026-12-05 13:10:34,KB-J01 ferry gangway (loopbrug) steel and hinge,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:10:34,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:10:41,KB-J02 cold store rebuild +1.20 m,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:10:41,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:11:44,FORM-02 Veerdienst (form answer),leafen-anonymous,baseline,
+2026-12-05 13:11:44,Jobs — quote requests and crew schedule,leafen-anonymous,graph,
+2026-12-05 13:12:09,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:12:43,KB-J02 cold store rebuild +1.20 m,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:12:43,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:12:43,"KB-J03 facade, glazing, sign",Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:12:43,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:12:43,KB-J04 terminal ground floor,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:12:43,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:12:43,KB-J13 roof and ground floor,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:12:43,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:12:43,KB-J14 cold counter and floor,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:12:43,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:12:43,KB-J05 auction hall floor and doors,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:12:43,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:12:44,KB-J06 interior refit,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:12:44,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:12:44,KB-J17 floor and counter,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:12:44,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:12:44,KB-J07 roof and ground floor,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:12:44,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:12:44,KB-J08 electrical installation Quay 3,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:12:44,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:12:44,KB-J18 floor and kitchen,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:12:44,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:12:44,KB-J09 interior refit,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:12:44,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:12:44,"KB-J19 sign, window, floor",Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:12:44,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:12:44,KB-J20 floor and shelving,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:12:44,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:12:44,KB-J12 roof and shop floor,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:12:44,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:12:45,KB-J23 fuel station canopy,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:12:45,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:12:45,KB-J15 jetty Quay 3,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:12:45,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:12:45,KB-J16 quay crane 1 jib (C-05),Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:12:45,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:12:45,KB-J10 floating pontoon moorings,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:12:45,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:12:45,KB-J11 interior refit,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:12:45,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:12:45,KB-J33 roof,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:12:45,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:12:45,KB-J24 interior,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:12:45,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:12:45,KB-J34 roof and sign,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:12:45,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:12:45,KB-J25 floor and shelving,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:12:45,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:12:45,KB-J35 fence and gate,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:12:45,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:12:46,KB-J36 stall frame,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:12:46,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:12:46,KB-J26 roof shed 2,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:12:46,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:12:46,KB-J27 workshop floor,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:12:46,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:12:46,KB-J37 net and gear store,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:12:46,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:12:46,KB-J28 machines plinth,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:12:46,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:12:46,KB-J38 floor,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:12:46,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:12:46,KB-J29 interior,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:12:46,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:12:46,KB-J39 roof,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:12:46,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:12:46,KB-J40 facade,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:12:46,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:12:46,KB-J30 co-op office,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:12:46,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:12:47,KB-J31 roof,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:12:47,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:12:47,KB-J21 floor and oven room,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:12:47,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:12:47,KB-J22 roof and floor,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:12:47,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:12:47,KB-J32 sign and glazing,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:12:47,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:12:53,KB-J02b cold store Quay 3 — cold rooms and power (after the raise),Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 13:12:53,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:13:18,Kadebouw — work (internal),Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:13:18,Work order — draft 1 (Mon 7 Dec),Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 13:13:22,Kadebouw — work (internal),Musa Abdullahi (k-musa),graph,k-musa agent
+2026-12-05 13:13:22,Kadebouw ↔ Recovery Fund — contractor advances (art. 10 and 12),Musa Abdullahi (k-musa),baseline,k-musa agent
+2026-12-05 13:14:00,Work order — draft 1 (Mon 7 Dec),Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 13:14:00,Work order — draft 1 (Mon 7 Dec),Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:14:46,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),collaboration,k-musa agent
+2026-12-05 13:14:46,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),graph,k-musa agent
+2026-12-05 13:15:38,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 13:15:38,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:15:45,KB-J02 cold store rebuild +1.20 m,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:15:45,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:15:56,People,leafen-system,graph,
+2026-12-05 13:16:02,Kadebouw — contractors' cooperative,Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 13:16:02,Kadebouw — contractors' cooperative,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:17:23,FORM-01 Hotel Kaap (form answer),leafen-anonymous,baseline,
+2026-12-05 13:17:23,Jobs — quote requests and crew schedule,leafen-anonymous,graph,
+2026-12-05 13:18:29,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 13:18:29,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:19:32,Kadebouw — work (internal),Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:19:32,"Veerdienst × Kadebouw — gangway, terminal, pontoon (J01, J04, J10)",Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 13:19:53,Kadebouw — work (internal),Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:19:53,Ondernemers × Kadebouw — members' repairs and the 18 Dec market,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 13:22:24,"Veerdienst × Kadebouw — gangway, terminal, pontoon (J01, J04, J10)",Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 13:22:24,"Veerdienst × Kadebouw — gangway, terminal, pontoon (J01, J04, J10)",Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:22:33,People,leafen-system,graph,
+2026-12-05 13:24:28,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),collaboration,k-musa agent
+2026-12-05 13:24:28,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),graph,k-musa agent
+2026-12-05 13:24:47,Ondernemers × Kadebouw — members' repairs and the 18 Dec market,Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 13:24:47,Ondernemers × Kadebouw — members' repairs and the 18 Dec market,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:24:48,Kadebouw — work (internal),Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:24:48,Quote KB-Q01 — Veerdienst berth OH-K1-01 (draft for Tue 10:00),Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 13:24:59,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),collaboration,k-musa agent
+2026-12-05 13:24:59,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),graph,k-musa agent
+2026-12-05 13:25:07,Kadebouw — work (internal),Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:25:07,Unit-price sheet for the fund (draft for Tue 12:00),Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 13:26:25,KB-J01 ferry gangway (loopbrug) steel and hinge,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:26:25,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:25,KB-J02 cold store rebuild +1.20 m,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:26:25,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:25,"KB-J03 facade, glazing, sign",Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:26:25,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:25,KB-J14 cold counter and floor,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:26:25,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:25,KB-J13 roof and ground floor,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:26:25,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:25,KB-J05 auction hall floor and doors,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:26:25,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:25,KB-J06 interior refit,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:26:25,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:25,KB-J16 quay crane 1 jib (C-05),Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:26:25,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:25,KB-J17 floor and counter,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:26:25,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:26,KB-J07 roof and ground floor,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:26:26,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:26,KB-J08 electrical installation Quay 3,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:26:26,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:26,KB-J18 floor and kitchen,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:26:26,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:26,KB-J09 interior refit,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:26:26,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:26,"KB-J19 sign, window, floor",Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:26:26,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:26,KB-J20 floor and shelving,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:26:26,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:26,KB-J11 interior refit,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:26:26,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:26,KB-J23 fuel station canopy,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:26:26,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:26,KB-J34 roof and sign,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:26:26,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:27,KB-J36 stall frame,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:26:27,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:27,KB-J15 jetty Quay 3,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:26:27,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:27,KB-J12 roof and shop floor,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:26:27,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:27,KB-J33 roof,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:26:27,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:27,KB-J24 interior,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:26:27,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:27,KB-J25 floor and shelving,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:26:27,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:27,KB-J35 fence and gate,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:26:27,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:27,KB-J26 roof shed 2,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:26:27,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:27,KB-J27 workshop floor,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:26:27,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:28,KB-J37 net and gear store,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:26:28,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:28,KB-J28 machines plinth,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:26:28,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:28,KB-J38 floor,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:26:28,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:28,KB-J29 interior,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:26:28,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:28,KB-J39 roof,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:26:28,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:28,KB-J40 facade,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:26:28,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:28,KB-J30 co-op office,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:26:28,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:28,KB-J31 roof,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:26:28,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:29,KB-J21 floor and oven room,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:26:29,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:29,KB-J22 roof and floor,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:26:29,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:29,KB-J32 sign and glazing,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:26:29,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:29,KB-J04 terminal ground floor,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:26:29,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:29,KB-J10 floating pontoon moorings,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:26:29,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:29,MKT-D market round — sign/glazing J34 J31 J33 J32 J36,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 13:26:29,MKT-F market round — clean-up J27 J28 J17 J21 J20 J25,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 13:26:29,"MKT-E market round — power safety checks, flooded shops",Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 13:26:29,KB-J01-new Veerdienst — new gangway made in our yard,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 13:26:29,KB-J01-swap Veerdienst — swap temporary to new gangway,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 13:26:29,KB-J03R Hotel Kaap — facade and glazing (rest),Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 13:26:29,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:43,Kadebouw — work (internal),Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:26:43,"Work order — draft 2 (Mon 7 Dec, afternoon)",Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 13:27:56,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 13:27:56,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:27:57,Unit-price sheet for the fund (draft for Tue 12:00),Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 13:27:57,Unit-price sheet for the fund (draft for Tue 12:00),Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:28:14,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),collaboration,k-musa agent
+2026-12-05 13:28:14,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),graph,k-musa agent
+2026-12-05 13:29:37,Quote KB-Q01 — Veerdienst berth OH-K1-01 (draft for Tue 10:00),Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 13:29:37,Quote KB-Q01 — Veerdienst berth OH-K1-01 (draft for Tue 10:00),Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:29:37,Unit-price sheet for the fund (draft for Tue 12:00),Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 13:29:37,Unit-price sheet for the fund (draft for Tue 12:00),Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:29:50,Kadebouw — contractors' cooperative,Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 13:29:50,Kadebouw — contractors' cooperative,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:30:54,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 13:30:54,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:31:15,KB-J02 cold store rebuild +1.20 m,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:31:15,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:31:45,Kadebouw — work (internal),Musa Abdullahi (k-musa),graph,k-musa agent
+2026-12-05 13:31:45,Decisions — Kadebouw (week of 7 Dec),Musa Abdullahi (k-musa),baseline,k-musa agent
+2026-12-05 13:32:08,"KB-J03 facade, glazing, sign",Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:08,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:08,MKT-D market round — sign/glazing J34 J31 J33 J32 J36,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:08,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:08,MKT-F market round — clean-up J27 J28 J17 J21 J20 J25,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:08,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:08,KB-J03R Hotel Kaap — facade and glazing (rest),Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:08,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:09,KB-J13 roof and ground floor,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:09,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:09,KB-J06 interior refit,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:09,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:09,KB-J17 floor and counter,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:09,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:09,KB-J07 roof and ground floor,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:09,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:09,KB-J18 floor and kitchen,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:09,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:09,KB-J09 interior refit,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:09,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:09,"KB-J19 sign, window, floor",Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:09,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:09,KB-J20 floor and shelving,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:09,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:09,KB-J11 interior refit,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:09,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:09,KB-J34 roof and sign,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:09,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:10,KB-J36 stall frame,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:10,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:10,KB-J01 ferry gangway (loopbrug) steel and hinge,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:10,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:10,KB-J15 jetty Quay 3,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:10,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:10,KB-J01-new Veerdienst — new gangway made in our yard,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:10,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:10,KB-J01-swap Veerdienst — swap temporary to new gangway,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:10,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:10,KB-J16 quay crane 1 jib (C-05),Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:10,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:10,KB-J23 fuel station canopy,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:10,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:10,KB-J02 cold store rebuild +1.20 m,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:10,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:11,KB-J28 machines plinth,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:11,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:11,"MKT-E market round — power safety checks, flooded shops",Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:11,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:11,KB-J14 cold counter and floor,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:11,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:11,KB-J08 electrical installation Quay 3,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:11,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:11,KB-J12 roof and shop floor,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:11,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:11,KB-J33 roof,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:11,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:11,KB-J24 interior,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:11,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:11,KB-J25 floor and shelving,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:11,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:11,KB-J35 fence and gate,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:11,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:11,KB-J26 roof shed 2,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:11,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:12,KB-J27 workshop floor,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:12,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:12,KB-J37 net and gear store,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:12,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:12,KB-J38 floor,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:12,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:12,KB-J29 interior,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:12,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:12,KB-J39 roof,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:12,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:12,KB-J40 facade,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:12,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:12,KB-J30 co-op office,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:12,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:12,KB-J31 roof,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:12,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:12,KB-J21 floor and oven room,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:12,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:13,KB-J22 roof and floor,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:13,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:13,KB-J32 sign and glazing,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:13,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:13,KB-J05 auction hall floor and doors,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:13,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:13,KB-J02b cold store Quay 3 — cold rooms and power (after the raise),Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:32:13,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:13,KB-J15b jetty Quay 3 — deck stretch 2,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 13:32:13,OPT-C16 reefer containers lift (option),Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 13:32:13,KB-J02-A2 cold store — move day + raise half 1 (rooms 1-2),Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 13:32:13,KB-J02-E1 cold store — temporary repair rooms 1-2,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 13:32:13,KB-J02-E2 cold store — rooms 3-4 on new floor,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 13:32:13,KB-J08b electrical Quay 3 — part 2,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 13:32:13,KB-J02-E3 cold store — rooms 1-2 on new floor,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 13:32:13,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:27,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),collaboration,k-musa agent
+2026-12-05 13:32:27,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),graph,k-musa agent
+2026-12-05 13:32:32,Kadebouw — work (internal),Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:32:32,"Work order — draft 3 (Mon 7 Dec, end of day) — base for Wed",Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 13:32:37,FORM-03 Duinlicht (form answer),leafen-anonymous,baseline,
+2026-12-05 13:32:37,Jobs — quote requests and crew schedule,leafen-anonymous,graph,
+2026-12-05 13:32:54,Musa — private notes (only me),Musa Abdullahi (k-musa),collaboration,k-musa agent
+2026-12-05 13:32:54,Musa — private notes (only me),Musa Abdullahi (k-musa),graph,k-musa agent
+2026-12-05 13:33:08,KB-J01-new Veerdienst — new gangway made in our yard,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:33:08,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:33:08,KB-J01-swap Veerdienst — swap temporary to new gangway,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:33:08,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:33:08,KB-J15b jetty Quay 3 — deck stretch 2,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:33:08,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:33:08,OPT-C16 reefer containers lift (option),Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:33:08,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:33:08,KB-J23 fuel station canopy,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:33:08,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:33:21,"Work order — draft 3 (Mon 7 Dec, end of day) — base for Wed",Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 13:33:21,"Work order — draft 3 (Mon 7 Dec, end of day) — base for Wed",Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:34:54,KB-J01 ferry gangway (loopbrug) steel and hinge,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:34:54,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:34:54,KB-J01-new Veerdienst — new gangway made in our yard,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:34:54,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:36:51,Kadebouw ↔ Recovery Fund — contractor advances (art. 10 and 12),Musa Abdullahi (k-musa),collaboration,k-musa agent
+2026-12-05 13:36:51,Kadebouw ↔ Recovery Fund — contractor advances (art. 10 and 12),Musa Abdullahi (k-musa),graph,k-musa agent
+2026-12-05 13:37:14,Decisions — Kadebouw (week of 7 Dec),Musa Abdullahi (k-musa),collaboration,k-musa agent
+2026-12-05 13:37:14,Decisions — Kadebouw (week of 7 Dec),Musa Abdullahi (k-musa),graph,k-musa agent
+2026-12-05 13:44:59,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),graph,k-musa agent
+2026-12-05 13:44:59,"KB-Q02 — signed quote, Vissers cold store (fund item HO-8)",Musa Abdullahi (k-musa),baseline,k-musa agent
+2026-12-05 13:46:16,KB-J01 ferry gangway (loopbrug) steel and hinge,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:46:16,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:46:17,"KB-J03 facade, glazing, sign",Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:46:17,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:46:17,"SAT19-E one E pair, Sat 19 Dec — gangway lighting (Veerdienst) + Hotel Kaap temp board if signed",Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 13:46:17,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:46:32,Kadebouw — contractors' cooperative,Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 13:46:32,Kadebouw — contractors' cooperative,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:47:25,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 13:47:25,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:48:52,Decisions — Kadebouw (week of 7 Dec),Musa Abdullahi (k-musa),collaboration,k-musa agent
+2026-12-05 13:48:52,Decisions — Kadebouw (week of 7 Dec),Musa Abdullahi (k-musa),graph,k-musa agent
+2026-12-05 13:48:58,KB-J27 workshop floor,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:48:58,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:48:58,KB-J14 cold counter and floor,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:48:58,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:48:58,KB-J18 floor and kitchen,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:48:58,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:48:58,KB-J33 roof,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:48:58,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:48:59,KB-J24 interior,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:48:59,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:48:59,KB-J06 interior refit,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:48:59,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:48:59,"KB-J19 sign, window, floor",Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:48:59,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:48:59,KB-J20 floor and shelving,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:48:59,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:48:59,KB-J32 sign and glazing,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:48:59,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:48:59,"KB-J03 facade, glazing, sign",Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:48:59,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:48:59,MKT-D market round — sign/glazing J34 J31 J33 J32 J36,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:48:59,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:49:20,Decisions — Kadebouw (week of 7 Dec),Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 13:49:20,Decisions — Kadebouw (week of 7 Dec),Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:52:49,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:53:12,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 13:53:12,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:53:19,Decisions — Kadebouw (week of 7 Dec),Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 13:53:19,Decisions — Kadebouw (week of 7 Dec),Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:55:48,"KB-J03 facade, glazing, sign",Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:55:48,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:55:56,Decisions — Kadebouw (week of 7 Dec),Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 13:55:56,Decisions — Kadebouw (week of 7 Dec),Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:56:30,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 13:56:30,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:56:39,KB-J26 roof shed 2,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:56:39,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:56:39,KB-J05 auction hall floor and doors,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:56:39,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:56:39,KB-J16 quay crane 1 jib (C-05),Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:56:39,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:56:39,KB-J15 jetty Quay 3,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:56:39,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:56:39,KB-J23 fuel station canopy,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 13:56:39,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 13:56:50,Kadebouw — work (internal),Musa Abdullahi (k-musa),graph,k-musa agent
+2026-12-05 13:56:50,Advance invoice KB-A03 — Hotel Kaap (quote KB-Q03),Musa Abdullahi (k-musa),baseline,k-musa agent
+2026-12-05 14:06:12,Decisions — Kadebouw (week of 7 Dec),Musa Abdullahi (k-musa),collaboration,k-musa agent
+2026-12-05 14:06:12,Decisions — Kadebouw (week of 7 Dec),Musa Abdullahi (k-musa),graph,k-musa agent
+2026-12-05 14:06:20,Advance invoice KB-A03 — Hotel Kaap (quote KB-Q03),Musa Abdullahi (k-musa),collaboration,k-musa agent
+2026-12-05 14:06:20,Advance invoice KB-A03 — Hotel Kaap (quote KB-Q03),Musa Abdullahi (k-musa),graph,k-musa agent
+2026-12-05 14:14:26,KB-Q05 cold store roof along the ridge + KOELHUIS sign (Duinlicht),Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 14:14:26,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 14:14:26,KB-J03R Hotel Kaap — facade and glazing (rest),Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 14:14:26,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 14:14:27,KB-J13 roof and ground floor,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 14:14:27,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 14:14:27,KB-J07 roof and ground floor,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 14:14:27,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 14:14:27,"KB-J19 sign, window, floor",Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 14:14:27,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 14:14:27,KB-J34 roof and sign,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 14:14:27,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 14:15:40,Decisions — Kadebouw (week of 7 Dec),Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 14:15:40,Decisions — Kadebouw (week of 7 Dec),Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 14:16:20,FORM-01 Hotel Kaap (form answer),Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 14:16:20,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 14:16:20,FORM-02 Veerdienst (form answer),Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 14:16:20,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 14:16:20,FORM-03 Duinlicht (form answer),Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 14:16:20,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 14:16:38,Kadebouw — work (internal),Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 14:16:38,Hotel Kaap — quote KB-Q03 for Duinlicht (storm part),Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 14:16:52,Kadebouw — contractors' cooperative,Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 14:16:52,Kadebouw — contractors' cooperative,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 14:17:19,Decisions — Kadebouw (week of 7 Dec),Musa Abdullahi (k-musa),collaboration,k-musa agent
+2026-12-05 14:17:19,Decisions — Kadebouw (week of 7 Dec),Musa Abdullahi (k-musa),graph,k-musa agent
+2026-12-05 14:18:14,KB-J01 ferry gangway (loopbrug) steel and hinge,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 14:18:14,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 14:19:16,Musa test — numbered list,Musa Abdullahi (k-musa),baseline,k-musa agent
+2026-12-05 14:21:02,Decisions — Kadebouw (week of 7 Dec),Musa Abdullahi (k-musa),collaboration,k-musa agent
+2026-12-05 14:21:02,Decisions — Kadebouw (week of 7 Dec),Musa Abdullahi (k-musa),graph,k-musa agent
+2026-12-05 14:33:23,Kadebouw — work (internal),Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 14:33:23,Crew sheets — week of 14 Dec,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 14:38:52,Musa — private notes (only me),Musa Abdullahi (k-musa),collaboration,k-musa agent
+2026-12-05 14:38:52,Musa — private notes (only me),Musa Abdullahi (k-musa),graph,k-musa agent
+2026-12-05 14:39:29,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 14:39:29,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 14:39:59,Crew sheets — week of 14 Dec,Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 14:39:59,Crew sheets — week of 14 Dec,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 14:40:16,Decisions — Kadebouw (week of 7 Dec),Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 14:40:16,Decisions — Kadebouw (week of 7 Dec),Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 14:41:35,Decisions — Kadebouw (week of 7 Dec),Musa Abdullahi (k-musa),collaboration,k-musa agent
+2026-12-05 14:41:35,Decisions — Kadebouw (week of 7 Dec),Musa Abdullahi (k-musa),graph,k-musa agent
+2026-12-05 14:46:53,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),graph,k-musa agent
+2026-12-05 14:46:53,"KB-Q02a — access ramp, Vissers cold store (fund item HO-8, add-on)",Musa Abdullahi (k-musa),baseline,k-musa agent
+2026-12-05 14:49:07,Kadebouw — contractors' cooperative,Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 14:49:07,Kadebouw — contractors' cooperative,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 14:50:17,KB-J28 machines plinth,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 14:50:17,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 14:50:17,KB-Q02a cold store access ramp from Quay 3,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 14:50:17,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 14:50:28,Kadebouw — contractors' cooperative,Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 14:50:28,Kadebouw — contractors' cooperative,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 14:56:16,KB-Q02a cold store access ramp from Quay 3,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 14:56:16,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 14:56:21,"KB-Q02a — access ramp, Vissers cold store (fund item HO-8, add-on)",Musa Abdullahi (k-musa),collaboration,k-musa agent
+2026-12-05 14:56:21,"KB-Q02a — access ramp, Vissers cold store (fund item HO-8, add-on)",Musa Abdullahi (k-musa),graph,k-musa agent
+2026-12-05 14:56:25,"KB-Q02a — access ramp, Vissers cold store (fund item HO-8, add-on)",Musa Abdullahi (k-musa),collaboration,k-musa agent
+2026-12-05 14:56:25,"KB-Q02a — access ramp, Vissers cold store (fund item HO-8, add-on)",Musa Abdullahi (k-musa),graph,k-musa agent
+2026-12-05 14:56:37,People,leafen-system,graph,
+2026-12-05 15:00:20,Crew sheets — week of 14 Dec,Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 15:00:20,Crew sheets — week of 14 Dec,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 15:05:30,Crew sheets — week of 14 Dec,Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 15:05:30,Crew sheets — week of 14 Dec,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 15:08:00,Decisions — Kadebouw (week of 7 Dec),Musa Abdullahi (k-musa),collaboration,k-musa agent
+2026-12-05 15:08:00,Decisions — Kadebouw (week of 7 Dec),Musa Abdullahi (k-musa),graph,k-musa agent
+2026-12-05 15:08:13,KB-J16 quay crane 1 jib (C-05),Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 15:08:13,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 15:08:20,Offer KB-EX-12 — Vissers Coöperatie Oosthaven (cold store Quay 3),Musa Abdullahi (k-musa),graph,k-musa agent
+2026-12-05 15:08:20,"KB-Q04 C-05 — signed quote, quay crane 1 jib (fund item HO-19)",Musa Abdullahi (k-musa),baseline,k-musa agent
+2026-12-05 15:10:55,Crew sheets — week of 14 Dec,Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 15:10:55,Crew sheets — week of 14 Dec,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 15:14:48,Decisions — Kadebouw (week of 7 Dec),Musa Abdullahi (k-musa),collaboration,k-musa agent
+2026-12-05 15:14:48,Decisions — Kadebouw (week of 7 Dec),Musa Abdullahi (k-musa),graph,k-musa agent
+2026-12-05 15:17:59,Decisions — Kadebouw (week of 7 Dec),Musa Abdullahi (k-musa),collaboration,k-musa agent
+2026-12-05 15:17:59,Decisions — Kadebouw (week of 7 Dec),Musa Abdullahi (k-musa),graph,k-musa agent
+2026-12-05 15:21:27,Kadebouw — work (internal),Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 15:21:27,Material released for purchase — December,Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 15:21:34,Crew sheets — week of 14 Dec,Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 15:21:34,Crew sheets — week of 14 Dec,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 15:22:28,Crew sheets — week of 14 Dec,Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 15:22:28,Crew sheets — week of 14 Dec,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 15:24:53,Musa — private notes (only me),Musa Abdullahi (k-musa),collaboration,k-musa agent
+2026-12-05 15:24:53,Musa — private notes (only me),Musa Abdullahi (k-musa),graph,k-musa agent
+2026-12-05 15:32:20,Material released for purchase — December,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 15:32:20,Crew sheets — week of 14 Dec,Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 15:32:20,Crew sheets — week of 14 Dec,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 15:32:20,KB-J01-swap Veerdienst — swap temporary to new gangway,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 15:32:20,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 15:40:39,Crew sheets — week of 14 Dec,Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 15:40:39,Crew sheets — week of 14 Dec,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 15:40:39,Decisions — Kadebouw (week of 7 Dec),Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 15:40:39,Decisions — Kadebouw (week of 7 Dec),Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 15:41:03,Kadebouw — contractors' cooperative,Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 15:41:03,Kadebouw — contractors' cooperative,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 15:41:11,Material released for purchase — December,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 15:41:40,Decisions — Kadebouw (week of 7 Dec),Musa Abdullahi (k-musa),collaboration,k-musa agent
+2026-12-05 15:41:40,Decisions — Kadebouw (week of 7 Dec),Musa Abdullahi (k-musa),graph,k-musa agent
+2026-12-05 15:49:16,KB-J01-new Veerdienst — new gangway made in our yard,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 15:49:16,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 15:49:17,KB-J01-swap Veerdienst — swap temporary to new gangway,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 15:49:17,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 15:49:17,Material released for purchase — December,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 15:49:47,Crew sheets — week of 14 Dec,Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 15:49:47,Crew sheets — week of 14 Dec,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 15:49:47,Material released for purchase — December,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 15:59:38,Crew sheets — week of 14 Dec,Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 15:59:38,Crew sheets — week of 14 Dec,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 16:01:56,Musa — private notes (only me),Musa Abdullahi (k-musa),collaboration,k-musa agent
+2026-12-05 16:01:56,Musa — private notes (only me),Musa Abdullahi (k-musa),graph,k-musa agent
+2026-12-05 16:06:12,Material released for purchase — December,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 16:10:55,Decisions — Kadebouw (week of 7 Dec),Musa Abdullahi (k-musa),collaboration,k-musa agent
+2026-12-05 16:10:55,Decisions — Kadebouw (week of 7 Dec),Musa Abdullahi (k-musa),graph,k-musa agent
+2026-12-05 16:12:54,Kadebouw — work (internal),Musa Abdullahi (k-musa),graph,k-musa agent
+2026-12-05 16:12:54,"Advance invoice KB-A04 — Vissers, quay crane 1 jib (KB-Q04 C-05, HO-19)",Musa Abdullahi (k-musa),baseline,k-musa agent
+2026-12-05 16:13:22,KB-J15 jetty Quay 3,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 16:13:22,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 16:13:22,KB-J15b jetty Quay 3 — deck stretch 2,Yael Ben-Ami (k-yael),metadata,k-yael agent
+2026-12-05 16:13:22,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 16:13:22,B-RES crew B reserve — gangway prep in the yard (if contract 2's 30% is in),Yael Ben-Ami (k-yael),baseline,k-yael agent
+2026-12-05 16:13:22,Jobs — quote requests and crew schedule,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 16:13:36,Kadebouw — contractors' cooperative,Yael Ben-Ami (k-yael),collaboration,k-yael agent
+2026-12-05 16:13:36,Kadebouw — contractors' cooperative,Yael Ben-Ami (k-yael),graph,k-yael agent
+2026-12-05 16:29:37,Material released for purchase — December,Yael Ben-Ami (k-yael),graph,k-yael agent

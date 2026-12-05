@@ -1,0 +1,21 @@
+# Journal — Nguyễn Thị Lan (Café Lantaarn, secretary of Ondernemers Oosthaven)
+
+## Sun 6 Dec
+Set up our own Leafen server today: first admin, two workspaces, then handed them to Stefan and Johan. Funny feeling, giving away the keys you just cut. Yutong was quick to join. I let my agent read all 41 member photos and it sorted wind from water in minutes; the picture is clear: most small shops took water and have no cover, while the hotel's photos show wind only — and the hotel has a wind policy. Stefan says it took water too. Maybe. No photo. I wrote it down as his statement and moved on. We agreed to file the seventeen uninsured items first thing Monday. Oosterkade opened a page for us and five deferral requests are in. Tomorrow 08:00: forms, forms, forms.
+
+## Mon 7 Dec
+Forms at eight sharp: sixteen small shops in by 08:35, the rest by eleven. My own café waited for Stefan's and Yutong's votes, as it should. Then the fund wanted square metres — and nobody has them. Not the city, not Kadebouw, not the bank without each member's consent. The fund's photo upload had quietly dropped the pictures of five claims while telling me "received"; Layla caught it. Good news too: all deferrals granted, the city calls our red-zone work repairs, and Kadebouw found a crew free for the market week — twelve small shops get a short job before the 18th. Stefan was honest about the hotel's ground floor. Tomorrow: the board signs off the m², and they go to the fund by three.
+
+## Tue 8 Dec
+A day of square metres. Nobody had them, so we measured what we could from our own photos, rounded down, and the board signed each line — Stefan and Yutong signed mine, which is how it should be. By four o'clock the fund had approved eleven of our items; Getij is out because its insurance pays. Duinlicht let us file honest notices for seven insured members without pretending they asked us. The fund's answer on money was clear and fair: each member is paid straight into their own account, never through us, and a missing account does not lose anyone their share. Thursday I send the signed list. The small shops are still in front.
+
+## Wed 9 Dec
+Twenty of our twenty-four are approved for Friday, each paid straight to the member, never through us. My own café went in on two signatures that are not mine — Stefan even had to sign in to the fund's page himself, and he did within minutes. The bad moment of the day was mine: our contact form had ten unread messages, three from the Ombudsman. I built that form on Sunday and never looked at it. I answered her with counts and an apology. Kadebouw agreed members sign their orders on site on Monday, so twelve small shops get their clean-up and signs before the market. Stefan sent his basement statement; I passed it on word for word and let the assessor decide.
+Evening: Kadebouw's order is firm. Twelve shops get their clean-up, power check and signs in market week; my café's floor waits until 29 December, and that is fine.
+
+## Thu 10 Dec
+The plan went to the committee at a quarter to ten, Yutong's layout, our numbers, Kadebouw's dates. Quiet morning, then the news I wanted: the committee will pay the shops the bank cannot match on Wednesday the 16th, before the market, not on market day. All they need is to type their own account by Tuesday, and I confirm it. I wrote a Monday list, one line per member, of what only they can do. I also had to take back a sentence — "broken windows" for a market stall that has none. Small, but it was mine.
+
+## Fri 11 Dec
+Payment day. Twenty of our twenty-four items are approved in full; five members were paid this morning, the other fifteen will be paid on Wednesday, before the market, as soon as they type their own account. For one hour I thought the bank had sent five payments to contractors — the bank page said so. It was a format code, not a builder; Henrik checked the file and Oosterkade confirmed every line in the members' own names. I am glad I asked rather than assumed. Stefan thanked us as chair. On Monday the zone opens; the list is ready. Small shops first held all week.
+Last thing on Friday: Kadebouw asked once more for our shop list; same twelve, unchanged. The week ends with every member's next step written down for Monday.

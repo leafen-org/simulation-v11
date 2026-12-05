@@ -1,0 +1,31 @@
+payment_ref,claim_item,beneficiary,pay_to,beneficiary_account_ref,amount_eur,approved_by_1,approved_by_2
+HO10-R1-TEST,HO-10,Bar Ankerplaats,contractor,,24640,Ingrid Solbakken,Henrik Damgaard
+HO11-R1-TEST,HO-11,Gallery Noorderlicht,contractor,,1961,Ingrid Solbakken,Henrik Damgaard
+HO12-R1-TEST,HO-12,Vissers Coöperatie Oosthaven,applicant,,234850,Ingrid Solbakken,Henrik Damgaard
+HO13-R1-TEST,HO-13,Hairdresser Golf,contractor,,26880,Ingrid Solbakken,Henrik Damgaard
+HO15-R1-TEST,HO-15,Grocery Oosthaven,contractor,,22680,Ingrid Solbakken,Henrik Damgaard
+HO16-R1-TEST,HO-16,Vissers Coöperatie Oosthaven,applicant,,15030,Ingrid Solbakken,Henrik Damgaard
+HO17-R1-TEST,HO-17,Ice cream Strand,contractor,,28840,Ingrid Solbakken,Henrik Damgaard
+HO18-R1-TEST,HO-18,Café De Boei,contractor,,22540,Ingrid Solbakken,Henrik Damgaard
+HO19-R1-TEST,HO-19,Vissers Coöperatie Oosthaven,applicant,,53920,Ingrid Solbakken,Henrik Damgaard
+HO21-R1-TEST,HO-21,Souvenir shop Vuurtoren,contractor,,2955,Ingrid Solbakken,Henrik Damgaard
+HO22-R1-TEST,HO-22,Laundry Schoon,contractor,,27300,Ingrid Solbakken,Henrik Damgaard
+HO23-R1-TEST,HO-23,Vissers Coöperatie Oosthaven,applicant,,9400,Ingrid Solbakken,Henrik Damgaard
+HO24-R1-TEST,HO-24,Tattoo studio Kompas,contractor,,1961,Ingrid Solbakken,Henrik Damgaard
+HO25-R1-TEST,HO-25,Vissers Coöperatie Oosthaven,applicant,,14560,Ingrid Solbakken,Henrik Damgaard
+HO27-R1-TEST,HO-27,Vissers Coöperatie Oosthaven,applicant,,2500,Ingrid Solbakken,Henrik Damgaard
+HO29-R1-TEST,HO-29,Vissers Coöperatie Oosthaven,applicant,,2070,Ingrid Solbakken,Henrik Damgaard
+HO3-R1-TEST,HO-3,Gasthuis Meeuw,contractor,,20520,Ingrid Solbakken,Henrik Damgaard
+HO30-R1-TEST,HO-30,Guesthouse Zeezicht,contractor,,23940,Ingrid Solbakken,Henrik Damgaard
+HO33-R1-TEST,HO-33,Vissers Coöperatie Oosthaven,applicant,,21530,Ingrid Solbakken,Henrik Damgaard
+HO34-R1-TEST,HO-34,Sailing shop Zeil & Touw,contractor,,28560,Ingrid Solbakken,Henrik Damgaard
+HO36-R1-TEST,HO-36,Guesthouse Havenlicht,contractor,,28000,Ingrid Solbakken,Henrik Damgaard
+HO39-R1-TEST,HO-39,Pharmacy Haven,contractor,,2500,Ingrid Solbakken,Henrik Damgaard
+HO4-R1-TEST,HO-4,Café Nogueira,contractor,,20860,Ingrid Solbakken,Henrik Damgaard
+HO41-R1-TEST,HO-41,Vissers Coöperatie Oosthaven,applicant,,10050,Ingrid Solbakken,Henrik Damgaard
+HO44-R1-TEST,HO-44,Café Lantaarn,contractor,,22680,Ingrid Solbakken,Henrik Damgaard
+HO5-R1-TEST,HO-5,Restaurant De Kotter,contractor,,24500,Ingrid Solbakken,Henrik Damgaard
+HO6-R1-TEST,HO-6,Bakery Brood & Zee,contractor,,20160,Ingrid Solbakken,Henrik Damgaard
+HO7-R1-TEST,HO-7,Bike rental Oost,contractor,,20300,Ingrid Solbakken,Henrik Damgaard
+HO8-R1-TEST,HO-8,Kadebouw,contractor,,710400,Ingrid Solbakken,Henrik Damgaard
+HO9-R1-TEST,HO-9,Fish shop Verse Vangst,contractor,,28560,Ingrid Solbakken,Henrik Damgaard

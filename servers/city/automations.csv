@@ -1,0 +1,2 @@
+id,name,page,trigger,action,status,created by,created KST
+had_848217c961d4bb9d540df572,,Private notes - Sokha (only me),"{""type"":""events"",""mode"":""all"",""conditions"":[{""type"":""row_added""}]}","{""version"":1,""label"":"""",""actions"":[{""id"":""cebf91f6-e76c-4de5-a4ce-231fea5f1864"",""type"":""send_notification"",""value"":{""kind"":""""},""message"":""New complaint in the ombudsman form - give it an OMB-26 number and a due date (10 days)."",""recipientIds"":[""0xew26tb4nwtdqx""],""recipientKind"":""people""}]}",active,Chea Sokha (o-sokha),2026-12-05 14:21:31

@@ -1,0 +1,6 @@
+occurred KST,owner,target,method,phase,outcome,reason
+2026-12-05 12:40:54,Yi-chun Lin,,setup,verify,success,
+2026-12-05 12:49:15,Jure Kastelic (w-jure),w-jure@marrenkust.example,invitation_join,verify,success,
+2026-12-05 13:11:24,Aigerim Sadykova (g-aigerim),g-aigerim@marrenhaven.example,invitation_join,verify,success,
+2026-12-05 13:13:24,Camille Fournier (Duinlicht) (i-camille),i-camille@duinlicht.example,invitation_join,verify,success,
+2026-12-05 13:23:28,Nurul Huda Ismail (Havenbrief) (n-nurul),n-nurul@havenbrief.example,invitation_join,verify,success,

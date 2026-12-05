@@ -1,0 +1,29 @@
+{
+ "updated": "2026-12-05T16:35:48+0900",
+ "now": {
+  "day": 5,
+  "cet": "18:28"
+ },
+ "segments": [
+  {
+   "day": 5,
+   "label": "W1 금",
+   "from": "18:28",
+   "to": "18:00",
+   "real_from": 1796456148.459154,
+   "real_min_per_sim_hour": 2.4,
+   "slow": false,
+   "real_from_hm": "16:35:48"
+  },
+  {
+   "day": 5,
+   "label": "W1 금",
+   "from": "18:00",
+   "to": "18:30",
+   "real_from": 1796456079.7652001,
+   "real_min_per_sim_hour": 2.4,
+   "note": "금 18:00 뒤 — 그다음 마무리",
+   "real_from_hm": "16:34:39"
+  }
+ ]
+}

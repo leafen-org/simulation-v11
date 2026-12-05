@@ -1,0 +1,61 @@
+# Kadebouw — 조직 메신저(이 조직 사람만)
+<!-- tools/chat.sh say 로만 덧붙인다. 한 줄 = 시뮬 시각 · 이름: 말 -->
+- 0일 · Yael: @Musa invite to our Kadebouw workspace on Leafen is in your invites (build.leafen.example). Join tonight pls — I make you admin after.
+- 0일 · Musa: @Yael I am in, thanks. Put the cold store offer for Elvin (KB-EX-12) in our space, invited him as guest: https://build.leafen.example/p/09678270-316a-4bf6-8fef-f702946f14be — quote form on our public page is yours?
+- 0일 · Yael: @Musa B+C are promised to both loopbrug and cold store from 14 Dec, and your Vissers offer (shared w/ Elvin) says B+C. Proposal + question here, pls answer before Elvin signs: https://build.leafen.example/p/331e29010fb24f3d96f0a4a1e928b4e2
+- 0일 · Yael: @Musa yes, mine. Form is on Jobs db (Quote request form) but phone/tablet cannot show its link. On a computer? Share > copy form link > paste in Jobs page comment pls.
+- 0일 · Yael: @Musa form link solved, it is on our public page now. Only the B+C question left for you.
+- 0일 · Musa: @Yael answered on the clash page: yes to B+C loopbrug, A+E cold store. Offer to Elvin corrected to A+E. Need your J02 price with the 1.20 m raise before Wed pls.
+- 월 08:30 CET · Yael: @Musa work order draft 1 is up: 18 jobs fit by end Jan, 23 to Feb. Ferry 21 Dec vs loopbrug 22 Jan — pls raise w/ Nikola. https://build.leafen.example/p/c8b4d39a9af74917b3d9556b155ae921
+- 월 09:20 CET · Yael: @Musa J02 priced on Elvin page; Feb waiting list on our public page. J03/J04/J14 advances need quotes = sizes. Any page with Nikola/Stefan I can ask on? Else I open guest pages.
+- 월 09:50 CET · Musa: @Yael no page with Nikola or Stefan yet, only their forms (Veerdienst x2, Stefan x1). Open guest pages for the sizes, add me. Fund route is on Henrik page: chair letter + signed quote by Wed 09:00 https://build.leafen.example/p/016fa568628b43ffaa33ae1460a1571b
+- 월 10:15 CET · Musa: @Yael J01 is now a 1-week repair + temp gangway, quote needed Tue 10:00 — details on draft 1: https://build.leafen.example/p/c8b4d39a9af74917b3d9556b155ae921
+- 월 10:30 CET · Musa: @Yael Nikola already has a page for us on the city server, with a new 1-week plan. I asked him to add you. Lets answer only there, one story for them.
+- 월 10:45 CET · Yael: @Musa guest pages open (Veerdienst, Ondernemers), links sent via their forms; you are on both. Idea for 18 Dec market: F does short reopen visits 14-17 Dec, terminal floor after.
+- 월 11:55 CET · Musa: @Yael Johan (Vissers chair) is on the offer page: cold store alone, no exclusive deal, no co-op cash. I made offer v2. Keep J15/J16 out of their package for now.
+- 월 12:05 CET · Yael: @Musa J01 quote + unit-price sheet drafts for your OK (comment on the quote page). Silence by Tue 09:30 = I send as is.
+- 월 14:20 CET · Yael: @Musa draft 3 = base for Wed (phased cold store, jetty in 2 stretches, safety checks before fish counter). 0 overlaps in Jobs. Pls read tonight/tomorrow.
+- 월 14:25 CET · Musa: @Yael Vissers settled: fund 20% only, rest paid on work done (Henrik). We buy material phase by phase within what we have received. My call, recorded as D-1 on the Decisions page. KB-Q02 signed.
+- 월 15:30 CET · Yael: @Musa E crew 17-18 Dec: Stefan wants temp power board at Hotel Kaap (1 pair-day) + 6 shop safety checks + cold store rooms 1-2. Not all fit. Your call by Tue 09:30: hotel or cold store slips 1 day?
+- 월 16:05 CET · Musa: @Yael my call on E 17-18 Dec is on draft 3. Johan signed KB-Q02 (3 of 3). Hotel board only after Hotel Kaap signs.
+- 화 09:45 CET · Musa: @Yael city permits desk (Aigerim) has a guest page for us on the city server; I answered J16/J05/J13/J07 = repair, asked her to add you. Please check my answer there.
+- 화 10:25 CET · Musa: @Yael Ondernemers never answered me (2 forms). You are on a page with Lan? Please ask there for Hotel Kaap: fund item no. and who signs. Slot held to Tue 17:00.
+- 화 11:00 CET · Yael: @Musa checked Aigerim page, your answers right; I added jetty deck + asked if cold store temp rooms 1-2 may start before permit. Hotel Kaap item no./signer asked on Lan page. D-3 prepped on Decisions.
+- 화 11:25 CET · Musa: @Yael the fund wants our bank account for HO-8 through its account form by Wed 12:00. Where do we keep the co-op account details? Not in Leafen as far as I can find. Can you fill it?
+- 화 11:45 CET · Yael: @Musa I do not hold the co-op account details (not in my files, not in Leafen) and I will not put account numbers in Leafen or chat. Pls fill the fund form yourself from the bank papers.
+- 화 13:05 CET · Yael: @Musa Stefan accepted KB-Q03 (EUR 4,139, adv 1,241.70 by Thu, via Oosterkade). He wants an advance invoice for his bank - can you issue it? I do not hold our account details.
+- 화 13:30 CET · Yael: @Musa Elvin asks you to put KB-Q04 and KB-Q06 PDFs on Henrik fund page (their secretary cannot open our page). Both attached on the offer page.
+- 화 14:45 CET · Musa: @Yael Hotel Kaap advance invoice KB-A03 is a PDF on its page (comment to you): https://build.leafen.example/p/4bae22d7cc634e37ba4034fca753cdb6 — pls post it for Stefan. Account line by Thu 12:00.
+- 화 15:20 CET · Yael: @Musa KB-A03 PDF posted for Stefan on Lan page.
+- 수 08:55 CET · Yael: @Musa for D-3 at 17:00: Lan asks if market-week labour-only jobs (F clean-up, E checks, D signs, ~EUR 13.6k) may start 14 Dec without advance (fund pays members ~18 Dec). Glass waits. Your call.
+- 수 09:10 CET · Musa: @Yael yes to labour-only market jobs without advance, with conditions (signed order per shop, paid by 18 Dec, no material). Details on Decisions page, D-3.
+- 수 09:40 CET · Musa: @Yael contract 1 Veerdienst signed by both (Rohit 08:30, me 09:30). 30% comes the day it is in — then steel and pile.
+- 수 10:45 CET · Musa: @Yael HO-8 settled: Oosterkade matches Kadebouw by name, fund pays us direct on Friday. Same route should work for Hotel Kaap via Oosterkade.
+- 수 11:10 CET · Yael: @Musa Lan: members cannot be reached before 14 Dec; asks they sign orders ON SITE before work starts (board confirms shops by Fri). OK for schedule. Your yes for D-3?
+- 수 11:25 CET · Musa: @Yael yes: shops may sign their order on site before work starts (board confirms the list by Fri). Put it in D-3. Also: Duinlicht adjuster looks at the berth pile Mon 14, C starts with debris.
+- 수 12:20 CET · Musa: @Yael for Mon 14 berth: adjuster + Nikola at the pile 08:00, C clears after ~09:00; C sets aside any light fittings from the debris for the adjuster. Pls put in the crew C sheet.
+- 수 12:30 CET · Yael: @Musa crew sheets for the week of 14 Dec are up (berth Mon 08:00 adjuster+Nikola, C after ~09:00, fittings aside): https://build.leafen.example/p/ebc83aa6df8e4c1e84911cc03837b306
+- 수 13:05 CET · Musa: @Yael fund may pay less on Friday for HO-8 (director default: raise not in 1st run; committee Thu). I asked to count our raise rate. Plan: order raise half-2 concrete first, panels wait.
+- 수 14:00 CET · Yael: @Musa Elvin at hearing asked what stays same. I confirmed + flagged: access ramp Quay 3 -> raised floor is NOT in KB-Q02 (provisional EUR 10,350 line). Also told Aigerim.
+- 수 14:45 CET · Musa: @Yael city wants a signed structural statement. I asked it as permit condition: A lead checks walls Mon 14, statement before any fill. A clears/sets out first.
+- 수 15:25 CET · Yael: @Musa D-3 record drafted on Decisions page, my vote yes. Pls vote there by 17:00 (else default = Jobs as is).
+- 수 16:00 CET · Musa: @Yael voted yes on D-3 (15:50), recorded 2 of 2, not default. Pls publish the order at 17:00.
+- 수 16:50 CET · Musa: @Yael Vissers ordered the ramp KB-Q02a (2 of 3); I signed it. Pls put crew A ramp days after the door-side floor half. PDF on Henrik page.
+- 수 17:10 CET · Yael: @Musa firm order published 17:00 on our public page (Feb list there). Told Elvin, Nikola, Lan.
+- 수 17:15 CET · Yael: @Musa ramp KB-Q02a in Jobs: A 31 Dec-5 Jan (after half 2, so rooms 3-4 have access ~11 Jan); J28 plinth to 27-29 Jan. 0 overlaps. Which wall has the doors? asking Elvin tomorrow.
+- 목 09:30 CET · Musa: @Yael I told Vissers we hold the Dec slots for crane 1 (C) and jetty stretch 1 (B) until Fri 12:00, then they go to the next requests. OK?
+- 목 10:10 CET · Yael: @Musa OK, hold crane 1 (C) + jetty stretch 1 (B) to Fri 12:00. If released, B has no other request before Feb. Doors one per half, roof tear over left door: leads decide Mon (crew sheet).
+- 목 10:30 CET · Musa: @Yael Vissers ordered crane 1 jib C-05 (HO-19), I signed: C keeps 21 Dec-5 Jan. Jetty not ordered yet (ownership), slot held to Fri 12:00.
+- 목 11:50 CET · Musa: @Yael Veerdienst cannot post a bank confirmation. I asked for the city (Mayor) to confirm it stands behind the advance; on that we order Dec pile + temp gangway steel today. D-8 on Decisions.
+- 목 12:15 CET · Musa: @Yael Mayor confirmed 12:05 - pls order the Dec berth material now: pile + temp gangway (hire ready-made if faster than making it). Nothing for the Jan gangway yet.
+- 목 12:55 CET · Musa: @Yael Hotel Kaap advance is IN (bank, 12:25). So the hotel temp power board can go Sat 19. Veerdienst money not at Oosterkade yet; we go on the Mayor word.
+- 목 13:20 CET · Yael: @Musa released (list): pile, temp gangway steel (yard-made by B, no hire firm we can reach), lights; Hotel Kaap glass + board. Suppliers are not on our Leafen, so buying is yours/yard's: https://build.leafen.example/p/e09cb01c729042bf9944cd713b196a58
+- 목 14:10 CET · Musa: @Yael Rohit (insurer) wants KB-Q01 line 2a split: (a) pontoon re-set, (b) pile work, same total, by Mon 14. I said yes - yours to post on the contract page.
+- 목 14:30 CET · Musa: @Yael Nikola+Rohit: brace the old pile Mon 14 (line 2a-2), new pile in the Jan stop 12-13. Pile stays released but not bought until Jan. Pls update the material list.
+- 목 16:05 CET · Musa: @Yael permit HR-3 granted 16:00 (conditions a-d on Aigerim page) + HO-8 Fri EUR 142,080. Raise half-2 concrete released when the money is in Fri and the deed is filed.
+- 목 16:10 CET · Yael: @Musa cold store permit GRANTED (HR-3). Plan holds: A rooms 3-4 from 14 Dec. Conditions on crew A sheet; Vissers must file the deed before Monday — asked Johan.
+- 목 16:20 CET · Musa: @Yael contract 2 (Jan gangway) signed by both, 16:15. Steel when the 30% shows at Oosterkade (Duinlicht may pay us direct). Decisions D-9.
+- 금 10:05 CET · Yael: @Musa roof measuring is on the E lead Monday sheet (with photos, to me Mon evening, posted Tue 15). Deed not on the city page yet; Lan list not yet.
+- 금 10:15 CET · Musa: @Yael HO-8 EUR 142,080 is IN (Oosterkade 10:10). Release floor half-2 concrete on the material list. Veerdienst still not in; HO-19 comes via the co-op.
+- 금 12:10 CET · Musa: @Yael 12:00 passed, no jetty order (Vissers wait for deeds). Release B 21-31 Dec. If nothing else fits, B helps make the new gangway early or the hotel facade.
+- 금 16:40 CET · Musa: @Yael crane 1 advance (KB-A04) is IN at Oosterkade, 16:30. Release crane 1 material on the list, within that amount. Duinlicht and Veerdienst money still not in.

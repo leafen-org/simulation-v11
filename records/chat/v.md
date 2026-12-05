@@ -1,0 +1,28 @@
+# Veerdienst Marrenhaven — 조직 메신저(이 조직 사람만)
+<!-- tools/chat.sh say 로만 덧붙인다. 한 줄 = 시뮬 시각 · 이름: 말 -->
+- 0일 · Rohit: @Nikola I am in Veerdienst on city. Rules page for this week: https://city.leafen.example/p/904c2ac7aca1491c810bdab8c1ee52eb — I take the fund application + Duinlicht claim. Need your damage list for the loopbrug when you are in.
+- 0일 · Nikola: @Rohit damage list + 8 photos (4 Dec) up, answered your 4 points in your draft: https://city.leafen.example/p/2e37b76d0904424a9985db957defd3f2
+- 월 08:25 CET · Nikola: @Rohit shareholder page for Maarten (route A/B, no amounts on it — guest page): https://city.leafen.example/p/0fd1bf991c3b4b19806c86ec94e605ff — Kadebouw quote request sent 08:00.
+- 월 09:55 CET · Nikola: @Rohit Maarten is on the shareholder page — needs by Tue 10:00: share register %, Duinlicht cover of the berth, fund form yes/no. I said you answer 1-2. Recommendation A/B Tue 11:00 together.
+- 월 10:00 CET · Rohit: @Nikola fund claims V-01 + V-03 filed (amount to follow with the Kadebouw quote, photos blocked by upload limit). Duinlicht asked for our policy number. Ping me when the quote is in, then wind/water.
+- 월 10:10 CET · Nikola: @Rohit drafted recommendation B on the shareholder page (no amounts) — check reasons 1-3 when you can. Quote not in yet; I ping you when it is.
+- 월 10:30 CET · Nikola: @Rohit important: Kadebouw wants 30% advance on signing; fund max 20% and only via 9.3. Comment on your draft page — please look before Tue 11:00.
+- 월 11:20 CET · Rohit: @Nikola Duinlicht gave our 3 policy numbers (all with flood add-on); 3 claims filed with photos, classed water per your read — decision by Thu. Answered Maarten (1)-(3) on the shareholder page.
+- 월 12:50 CET · Rohit: @Nikola Maarten leans A now (fund deducts insured part anyway). Fund: HO-46 gangway needs quote + Duinlicht result, HO-49 pontoon in review, photos added. Settle A/B Tue 10:30 with the quote?
+- 월 12:55 CET · Nikola: @Rohit yes — Tue 10:30, on the shareholder page, with Yael's quote. My view: A is fine if the advance/bridge and art. 15 spend are approved in the same 12:00 decision.
+- 월 13:25 CET · Nikola: @Rohit quote KB-Q01 in (424,770, advance 127,431) — but only 48,070 is December. Proposal: 2 contracts, Dec now / Jan after Duinlicht. Details + table on the repair page: https://city.leafen.example/p/d482249581834888a986bd1dff668b49
+- 월 13:50 CET · Rohit: @Nikola agreed, two contracts. Terms to Yael/Musa on the Kadebouw page; early answer to Maarten (Dec advance from own cash). Drawings: none I can give — measure the pile on site 14 Dec.
+- 월 14:55 CET · Rohit: @Nikola Duinlicht decides V-01 gangway only after the 20 May 2025 inspection photos (by Thu 17:00). Can you add them to the damage list page today? I pass them to Duinlicht.
+- 월 15:30 CET · Nikola: @Rohit 2025 inspection photos are on the damage list page (bottom): https://city.leafen.example/p/2e37b76d0904424a9985db957defd3f2
+- 화 08:35 CET · Nikola: @Rohit our 10:30: revised recommendation (A + contract 1 now, items a-d) is on the shareholder page — please confirm and add figures by 11:00.
+- 화 08:50 CET · Rohit: @Nikola Duinlicht asks why the guide pile is straight in V-01-1 (07:50) but bent in V-03-1 (07:57). Need your original phone files + when the bent pile was first seen — see damage list page.
+- 화 09:15 CET · Nikola: @Rohit pile question answered on the damage list page — files attached unchanged; I cannot explain the 7 minutes, offered a joint look on site 14 Dec.
+- 화 10:25 CET · Rohit: @Nikola fund claims + 9.3 withdrawn (10:10), link on the shareholder page. I sign contract 1 with Musa Thu and pay the advance.
+- 수 09:40 CET · Rohit: @Nikola I signed contract 1 for us (page under the Kadebouw guest page); advance goes out when Musa countersigns. Told him today is fine if it gets the steel ordered earlier.
+- 수 11:25 CET · Rohit: @Nikola two Duinlicht questions on the damage list page: did the old gangway have lighting, and what time Mon 14 Dec for the pile look (Shirin comes). Pile + pontoon untouched until then.
+- 목 11:45 CET · Rohit: @Nikola heads-up: Musa wants a bank proof of our advance before ordering steel. None in Leafen; offered his treasurer check or a shareholder commitment from Maarten. May delay the pile.
+- 목 14:35 CET · Nikola: @Rohit Kadebouw agreed: pile braced 14 Dec, new pile in the January stop, same price — pile steel not bought yet, waits for January. Link: https://city.leafen.example/p/d3192f0d861d4d44b6ead9ae025cd1b2
+- 금 13:45 CET · Rohit: @Nikola Duinlicht now pays straight to Kadebouw: 710 + 1,510 now, 3b and contract 2 interim after Monday measuring. Our contract 1 advance still not seen; Mayor takes it up Mon 08:00.
+- 금 14:20 CET · Rohit: @Nikola Duinlicht invites you to their claims page — please add one confirmation line for my payment instruction (text on our finance page comment). Needed before they pay Kadebouw.
+- 금 14:25 CET · Nikola: @Rohit read your instruction on the finance page — fine by me. I add the confirmation line on Duinlicht's page as soon as Camille's invite reaches me, after checking the text there matches.
+- 금 14:55 CET · Nikola: @Rohit done — my confirmation line is under Camille's request on the Duinlicht page (checked it against our finance page first).

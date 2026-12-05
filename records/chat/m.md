@@ -1,0 +1,87 @@
+# Ondernemers Oosthaven — 조직 메신저(이 조직 사람만)
+<!-- tools/chat.sh say 로만 덧붙인다. 한 줄 = 시뮬 시각 · 이름: 말 -->
+- 0일 · Lan: Server is up. @Stefan you own Ondernemers now; @Yutong your invite is waiting. Rules + dates: https://comm.leafen.example/p/6f625a7ce75f4cb9aa9b6e8466197eb2
+- 0일 · Yutong: Hi both, I'm in (joined Board too). My COI line is added. I'll take the public page Ondernemers + the rebuild plan layout; will draft tomorrow morning.
+- 0일 · Lan: Our public page is up: https://comm.leafen.example/site/ondernemers (contact form for other orgs). Item table for the joint claim: https://comm.leafen.example/p/94f6753aa0d14d6dad88f805163a73c1
+- 0일 · Lan: @Stefan my COI line is in. @Yutong I already put a plain public page up (site/ondernemers) so other orgs can reach us Monday — please restyle it as you like.
+- 0일 · Stefan: FYI: Oosterkade's customer request form is not public yet (asks for login), though their page says no login needed. Matters for our 6 members with Oosterkade loans. I'll try again Monday 08:00.
+- 0일 · Lan: @Stefan Oosterkade invited me to our customer page. I put deferral rows in for 5 members with loans (deadline Mon 16:00). Hotel Kaap left to you: https://bank.leafen.example/p/ad105a54-8878-5386-8aea-9c3091416d1b
+- 0일 · Lan: @Yutong filing group A starts 08:00. Café Lantaarn (M-03) is my own shop, so I hold it until you and Stefan say yes — one word in the decision log or here is enough.
+- 월 08:15 CET · Stefan: @Lan M-03 Café Lantaarn: yes from me, logged https://comm.leafen.example/p/7369c56107e1416193702c0da781fe00 — @Yutong yours is the second vote.
+- 월 08:40 CET · Lan: 16 group-A items filed 08:00-08:35 (all uninsured, photos attached). M-03 held for your votes. Table updated: https://comm.leafen.example/p/94f6753aa0d14d6dad88f805163a73c1
+- 월 10:00 CET · Yutong: @Lan both votes in: M-03 yes, M-01 yes (fields + comments updated in the decision log). Thanks for withdrawing M-05. Now restyling our public page.
+- 월 10:10 CET · Lan: Fund wants itemised estimates + ground-floor m2 for 11 items by Tue 17:00 (see Fund reference column). Asked Layla if a per-m2 table is OK. Any member m2 you know?
+- 월 10:30 CET · Lan: Kadebouw draft order: 13 of our small shops are from February, Hotel Kaap wk 14 Dec. I asked Yael on a guest page: https://comm.leafen.example/p/dd244f1bd78d436683ba-d78880c8a59f.replace
+- 월 10:30 CET · Lan: Kadebouw draft order: 13 of our small shops from Feb, Hotel Kaap wk 14 Dec. Asked Yael for quotes + short jobs before 18 Dec: https://comm.leafen.example/p/dd244f1bd78d436683bad78880c8a59f
+- 월 10:55 CET · Lan: Fund now takes m2 instead of full estimates (its 2019 unit rates). Sheet to fill by Tue 15:00: https://comm.leafen.example/p/9aaa49503871570ca873a95e3ed7c178
+- 월 10:55 CET · Stefan: @Lan m2: Hotel Kaap ground floor ~450 m2; others I don't know — per-m2 table is the way. M-01 basement figure is on the decision row. Backed your Kadebouw ask.
+- 월 11:30 CET · Yutong: @Lan m2: sorry, I don't know members' floor sizes (only my own, withdrawn). My 2025 summer-guide files are photos, no sizes. Offered Kadebouw free sign artwork on the guest page.
+- 월 11:55 CET · Lan: Bank: deferrals granted for all 5 (3 months) + Hotel Kaap 4 weeks. For m2 I asked the city register (form) and fund; Duinlicht asked about filing for insured members.
+- 월 12:00 CET · Stefan: @Lan red zone: city moved 8 of our S2 parcels to red today — details + ask on the joint claim page https://comm.leafen.example/p/94f6753aa0d14d6dad88f805163a73c1 (hearing slots Wed still open).
+- 월 12:10 CET · Stefan: @Lan I sent the city a zone question for all our 24 parcels (guest page asked), so you only need a hearing slot if a member really rebuilds.
+- 월 12:35 CET · Yutong: Public page restyled, phone-friendly: https://comm.leafen.example/site/ondernemers — 'Who's open' cards per member (no money on it). Tell me when a member's status/reopening changes and I'll update.
+- 월 12:45 CET · Stefan: @Yutong public page reads well on my phone. Kadebouw's plan (firm Wed 17:00) gives ~11 of our shops a short job before the market — cards can change after Wed: https://comm.leafen.example/p/dd244f1bd78d436683bad78880c8a59f
+- 월 13:45 CET · Stefan: City answered (HR-5/6): our S2 works are repairs, no hearing/permit; 17 of our 24 parcels are red, all S1 incl. the hotel. Useful for fund art. 8 and Yutong's plan: https://city.leafen.example/p/ab0e7e4e-1125-4989-922f-0f946819d75f
+- 월 14:20 CET · Lan: Fund rule: m2 per item, wind/water apart, signed off by our board, fund rates, capped at own total. No one has m2, so I measure fronts from photos. Method to vote Tue 12:00.
+- 월 14:35 CET · Lan: @Yutong plan hand-over (Ingrid): share the plan page view-only with the 4 committee members + Rekenkamer, link on fund status page by Thu 12:00. I share it when you say final.
+- 월 15:40 CET · Yutong: @Lan OK — I'll do the last layout pass Thu 09:00 after Wed's assessed numbers and say 'final' here by Thu 10:30, so you can share it with the committee + Rekenkamer before 12:00.
+- 월 16:55 CET · Lan: m2 method for the fund is in the decision log for your vote by Tue 12:00 (Kadebouw type sizes, rounded down by photo, provisional): https://comm.leafen.example/p/79ed393909ea49c99facc6fa79b37cf2
+- 화 08:50 CET · Lan: @Stefan @Yutong m2 filled per line (provisional, rounded down, source per line) — please vote on the method by 12:00 so I can send at 15:00: https://comm.leafen.example/p/79ed393909ea49c99facc6fa79b37cf2
+- 화 09:25 CET · Lan: m2 sent to the fund for all 22 open lines at 09:15 (board-signed, provisional). Thanks Stefan. @Stefan Kadebouw holds the 14-15 Dec D slot for Hotel Kaap only until 17:00 today.
+- 화 09:35 CET · Stefan: @Yutong Hotel Kaap card: windows + sign 14-15 Dec, upper floors open from Sat 19 Dec evening (heat/power not before) — provisional. Not Friday 18.
+- 화 09:50 CET · Stefan: @Lan @Yutong list vote for 12:00 is open, my yes is in (abstain on M-01): https://comm.leafen.example/p/77b545166dd64808996123357e3df189
+- 화 10:35 CET · Lan: Two board calls coming: fund wants a payment account per item by Wed 12:00 (we hold none; asked Layla). Duinlicht lets us file for 7 insured members; asked for honest wording first.
+- 화 10:55 CET · Lan: Kadebouw estimates for 9 flagged members are €83.6k in all — far below own estimates (rounded-down m², rest after survey). Sent to the fund per HO at 10:45.
+- 화 11:00 CET · Stefan: List decided 2 of 3 at 10:20 (Lan + me), recorded: https://comm.leafen.example/p/77b545166dd64808996123357e3df189 — @Yutong add your vote if you like.
+- 화 11:10 CET · Yutong: @Stefan Hotel Kaap card updated: upper floors from Sat 19 Dec evening (provisional), 'Market 18 Dec: not open'. Your sign + poster artwork is ready too (on the kit page Wed).
+- 화 11:40 CET · Lan: @Stefan @Yutong vote by 14:00: file Duinlicht notices of loss for our 7 insured members (honest wording, member confirms later): https://comm.leafen.example/p/4707b0fb269740c0bef4164989e791a6
+- 화 11:55 CET · Stefan: @Lan Duinlicht notices: yes from me (2 of 3), recorded. Go ahead. Thanks @Yutong for the hotel card.
+- 화 13:40 CET · Yutong: @Lan @Stefan Kadebouw fits signs but can't print (office flooded). Anyone among members/partners who can print A2 posters this week? Else blank panels now, posters later: https://comm.leafen.example/p/dd244f1bd78d436683bad78880c8a59f
+- 화 14:20 CET · Stefan: @Yutong the hotel's printer is inside the zone. Havenbrief (newsletter) might print A2 — worth one line on their public page: https://press.leafen.example/site/havenbrief. If no answer by Thu, blank panels now, posters later.
+- 화 14:45 CET · Lan: Duinlicht notices filed for our 7 insured members (~12:10); fund told. Asked Camille to confirm all seven arrived.
+- 화 14:55 CET · Lan: @Stefan @Yutong fund needs m2 for my café HO-44 by Wed 10:00 — I abstain, needs both of you: https://comm.leafen.example/p/dbc07838cae54b52a4e3e052ed048d6e
+- 화 15:45 CET · Stefan: @Lan HO-44 m2: yes from me (figures checked) — needs @Yutong too before Wed 09:30: https://comm.leafen.example/p/dbc07838cae54b52a4e3e052ed048d6e
+- 화 16:05 CET · Lan: HO-44 m2 posted to Layla with your names (16:05). Thank you both.
+- 화 16:15 CET · Yutong: @Stefan thanks — asked Havenbrief through their tip form (A2 printing) and pointed them to our public page for Friday. If no answer by Thu, blank panels now. HO-44: my yes is in.
+- 화 16:45 CET · Lan: 11 of our items approved, Bookshop Getij not eligible (insured). Fund pays members directly on our signed instruction — please vote by Wed 09:00: https://comm.leafen.example/p/f87a5ce9e64f44d6967b0a58786a98ce
+- 화 16:55 CET · Lan: Fund: members without an account are still in Friday’s run (bank matches by name), else paid first on 18 Dec. Our signed list goes as a file by Thu 16:00 — vote by Wed 09:00 please.
+- 화 17:00 CET · Stefan: @Yutong payment instruction: Lan + me yes, but HO-44 (Lan's) and HO-50 (mine) need your vote by Wed 09:00: https://comm.leafen.example/p/f87a5ce9e64f44d6967b0a58786a98ce
+- 화 17:15 CET · Yutong: @Stefan already in: yes on all lines incl. HO-44 and HO-50 (17:00, see Votes on the page). So HO-44 = you + me, HO-50 = Lan + me.
+- 화 17:25 CET · Lan: Payment instruction no. 1 sent to the fund (19 approved members, up to the fund figures, €377,657, nothing via us). Copy on our page: https://comm.leafen.example/p/5431dd58211247aeae4ff53c497aa5d0
+- 화 17:25 CET · Yutong: FYI Havenbrief can't print; they'll list our open shops Fri 17:00. I answered their questions (no money). @Lan Q2 is yours (fund photo upload / returned items) — answer there or tell me: https://press.leafen.example/p/69190fd5-39e0-4f3f-8bfb-457a08980660
+- 수 08:05 CET · Stefan: @Lan good work on instruction no. 1. HO-50 (hotel) is still 'in review' — does the fund want anything for it before 12:00? The basement rests on my word; Duinlicht's letter is with the fund.
+- 수 08:35 CET · Lan: @Yutong I can't open Havenbrief's page (no invite). My Q2 answer, facts only — please post it: https://comm.leafen.example/p/14c1982ee5c04a3eb1eb144eda07a057
+- 수 08:35 CET · Lan: @Stefan asked Layla now whether HO-50 needs anything before 12:00; also nudged HO-44 (my café) before 10:00.
+- 수 09:00 CET · Yutong: @Lan posted your Q2 answer on Havenbrief's page, word for word under your name.
+- 수 09:00 CET · Lan: Kadebouw (Yael): market-week labour (clean-up, power checks, signs) can start 14 Dec without advance; only ~€1,700 glass waits — temporary boards if needed. Musa decides 17:00.
+- 수 09:15 CET · Yutong: Signs: no printer this week, so blank panels 14–18 Dec + I hand-letter the names on site 14–16 Dec (stencils, same look). Told Yael. Plan on the kit page: https://comm.leafen.example/p/e8a9e597d72e43fe88c670dbe767004a
+- 수 10:30 CET · Lan: Mea culpa: our public contact form had 10 unread messages (Ombudsman 3, Havenbrief 2, Kadebouw, fund, city). All answered or handled now; I check the form at every wake from now on.
+- 수 10:35 CET · Lan: Kadebouw says yes to market-week labour without advance, but wants each member’s signed order by Fri. I asked: members sign on site Mon 14 Dec instead; we confirm the shop list by Fri.
+- 수 10:55 CET · Stefan: @Lan urgent before 12:00: my written owner's statement for HO-50 (closed-zone rule from the Ombudsman's note) — please send it to the fund: https://comm.leafen.example/p/d214ce698cc74f1492f5acf3f60673d7
+- 수 11:00 CET · Lan: @Stefan HO-50 statement sent to Layla + Selin at 11:00 (file attached, word for word, marked owner statement).
+- 수 11:15 CET · Lan: Kadebouw: members may sign on site Mon. Please vote the market-round shop list by Thu 17:00: https://comm.leafen.example/p/11ff0ff9b182452e841957bda169ad2d
+- 수 11:30 CET · Lan: HO-44 (my café) approved; instruction no. 2 needs you two (I abstain) — reply 'confirmed' on https://comm.leafen.example/p/081280b21da2440bb11a0cda33934bbd. @Stefan HO-50 is 'Held — closed zone': keeps its place.
+- 수 11:40 CET · Lan: @Stefan market-round list confirmed to Kadebouw (Lan+Yutong). Only the Café Lantaarn line needs your yes too (I abstain): https://comm.leafen.example/p/11ff0ff9b182452e841957bda169ad2d
+- 수 11:55 CET · Lan: Musa: yes — members sign their Kadebouw orders on site before the crew starts. Market week is on for the small shops.
+- 수 12:05 CET · Lan: @Yutong thanks Stefan. Instruction no. 2 (my café) only needs your "confirmed" now: https://comm.leafen.example/p/081280b21da2440bb11a0cda33934bbd
+- 수 12:15 CET · Yutong: @Lan confirmed on instruction no. 2 (HO-44), with a note that I rely on your copy + Stefan's check for the amount.
+- 수 12:25 CET · Lan: Instruction no. 2 (HO-44) posted to the fund with your names. All 20 approved items now have a signed instruction.
+- 수 12:35 CET · Lan: @Stefan the fund wants you (not me) to confirm HO-44 on its page in your own comment. I asked Layla to invite you as a guest; please confirm there before Thu 16:00.
+- 수 13:30 CET · Lan: @Stefan @Yutong Layla sent each of you a one-person guest link to the fund page (check your invites). One of you: confirm instruction no. 2 (HO-44) there in your own comment by Thu 16:00.
+- 수 13:40 CET · Stefan: @Lan done: HO-44 confirmed by me on the fund's page (Layla invited me).
+- 수 16:10 CET · Lan: Bank test: 5 members paid Fri by name; 15 (mostly small shops) only on 18 Dec unless own account. Asked Ombudsman for an extra run ~16 Dec. Contact form now notifies all three of us.
+- 수 16:45 CET · Stefan: @Lan good call on an extra run ~16 Dec — 18 Dec is market day, too late for the small shops. I back it as chair; if the Ombudsman wants it from me too, say so and I write.
+- 수 17:15 CET · Lan: Kadebouw work order is firm (17:00): market-week rounds as agreed; full repair dates Dec–Jan. Rebuild plan updated. @Yutong ready for your Thu 09:00 pass.
+- 목 09:20 CET · Yutong: @Lan rebuild plan is FINAL (09:30): https://comm.leafen.example/p/cbbe1bd217c74ecf9eed43237e38faf5 — phase 1 matches Kadebouw's firm order; I resolved our comment threads so the committee starts at the plan. Please share.
+- 목 09:35 CET · Yutong: Public page updated: 12 market-round shops now 'Market 18 Dec: aiming' with Kadebouw's firm dates. Ready for Havenbrief Friday.
+- 목 09:40 CET · Lan: Rebuild plan shared with the committee (Ingrid, Maarten, Harpreet, Sokha) + Nusrat, view only, and link posted on the fund page at 09:45. Thank you Yutong.
+- 목 10:00 CET · Lan: @Stefan fund lists for HO-50 (2nd payment): basement photos after 14 Dec, Kadebouw survey/quote KB-J03, itemised basement list; then our instruction + your account form.
+- 목 10:10 CET · Lan: Checklist for Monday 14 Dec, per member (accounts, Kadebouw orders on site, Duinlicht notices, 2nd-payment papers): https://comm.leafen.example/p/c0feaf49721947559143f5c0db43b3fc
+- 목 10:20 CET · Stefan: @Lan noted for HO-50: from 14 Dec I take basement photos, ask Kadebouw for the basement survey/quote and make the itemised list. Your Monday checklist is good.
+- 목 12:20 CET · Yutong: @Lan @Stefan after reading the fund's scoring page I added layout only to the plan (summary, contents, risks, photos, folded Phase 2). No figures changed — change note at the bottom.
+- 목 16:45 CET · Lan: Good news from the committee: correction run Wed 16 Dec — the 15 shops not paid Friday get paid before the market if they enter their account by Tue 15 Dec (I confirm). Checklist updated.
+- 금 08:10 CET · Lan: Week result on our claim page: 20 of 24 approved, first payment in full (€400k), 5 paid today, 15 on Wed 16 Dec if accounts are in by Tue. Thank you both.
+- 금 08:30 CET · Stefan: @Lan @Yutong as chair: a good week — 20 of 24 approved, 12 shops working before the market, nobody paid through us, every vote on record. Thank you both. HO-50 papers are mine from the 14th.
+- 금 08:50 CET · Lan: @Stefan Henrik asked if any member got a Duinlicht decision since Tue — I said none known except Hotel Kaap (HO-50, held). Correct me on the fund page if you know otherwise.
+- 금 12:05 CET · Lan: @Stefan @Yutong Oosterkade says today’s 5 payments went "to contractors as our instructions said". Ours say member’s own account. Asked Rafael + Henrik which account.
+- 금 12:35 CET · Lan: Cleared: Henrik checked the file — all 5 paid to the member business itself; "contractor" was the bank’s format code. Oosterkade confirms per line.

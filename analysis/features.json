@@ -1,0 +1,4621 @@
+{
+ "generated": "2026-12-05T22:02:12+09:00",
+ "root": "$SIM_ROOT",
+ "events": 4709,
+ "features": {
+  "automation": {
+   "count": 1,
+   "people": [
+    "m-lan"
+   ],
+   "by_company": {
+    "M": 1
+   },
+   "field": 0,
+   "keyword": 1
+  },
+  "view:board": {
+   "count": 0,
+   "people": [],
+   "by_company": {},
+   "field": 0,
+   "keyword": 0
+  },
+  "view:calendar": {
+   "count": 0,
+   "people": [],
+   "by_company": {},
+   "field": 0,
+   "keyword": 0
+  },
+  "view:timeline": {
+   "count": 0,
+   "people": [],
+   "by_company": {},
+   "field": 0,
+   "keyword": 0
+  },
+  "view:gallery": {
+   "count": 0,
+   "people": [],
+   "by_company": {},
+   "field": 0,
+   "keyword": 0
+  },
+  "view:list": {
+   "count": 0,
+   "people": [],
+   "by_company": {},
+   "field": 0,
+   "keyword": 0
+  },
+  "view:chart": {
+   "count": 0,
+   "people": [],
+   "by_company": {},
+   "field": 0,
+   "keyword": 0
+  },
+  "view": {
+   "count": 0,
+   "people": [],
+   "by_company": {},
+   "field": 0,
+   "keyword": 0
+  },
+  "filter": {
+   "count": 1,
+   "people": [
+    "i-shirin"
+   ],
+   "by_company": {
+    "I": 1
+   },
+   "field": 0,
+   "keyword": 1
+  },
+  "sort": {
+   "count": 0,
+   "people": [],
+   "by_company": {},
+   "field": 0,
+   "keyword": 0
+  },
+  "group": {
+   "count": 0,
+   "people": [],
+   "by_company": {},
+   "field": 0,
+   "keyword": 0
+  },
+  "formula": {
+   "count": 6,
+   "people": [
+    "f-henrik",
+    "f-ingrid",
+    "g-aigerim",
+    "i-lorenzo",
+    "m-yutong"
+   ],
+   "by_company": {
+    "F": 3,
+    "G": 1,
+    "I": 1,
+    "M": 1
+   },
+   "field": 0,
+   "keyword": 6
+  },
+  "rollup": {
+   "count": 7,
+   "people": [
+    "a-nusrat",
+    "f-henrik"
+   ],
+   "by_company": {
+    "A": 1,
+    "F": 6
+   },
+   "field": 2,
+   "keyword": 5
+  },
+  "relation": {
+   "count": 0,
+   "people": [],
+   "by_company": {},
+   "field": 0,
+   "keyword": 0
+  },
+  "template": {
+   "count": 2,
+   "people": [
+    "k-musa",
+    "m-lan"
+   ],
+   "by_company": {
+    "K": 1,
+    "M": 1
+   },
+   "field": 0,
+   "keyword": 2
+  },
+  "form": {
+   "count": 283,
+   "people": [
+    "a-nusrat",
+    "b-misaki",
+    "b-rafael",
+    "c-elvin",
+    "c-johan",
+    "c-nadia",
+    "f-dimitris",
+    "f-henrik",
+    "f-ingrid",
+    "f-layla",
+    "f-selin",
+    "g-aigerim",
+    "g-maarten",
+    "i-camille",
+    "i-lorenzo",
+    "i-shirin",
+    "k-musa",
+    "k-yael",
+    "m-lan",
+    "m-stefan",
+    "m-yutong",
+    "n-nurul",
+    "o-sokha",
+    "r-harpreet",
+    "v-nikola",
+    "v-rohit",
+    "w-jure",
+    "w-yijun"
+   ],
+   "by_company": {
+    "A": 6,
+    "B": 7,
+    "C": 78,
+    "F": 39,
+    "G": 12,
+    "I": 10,
+    "K": 33,
+    "M": 40,
+    "N": 15,
+    "O": 9,
+    "R": 8,
+    "V": 19,
+    "W": 7
+   },
+   "field": 63,
+   "keyword": 220
+  },
+  "form:created": {
+   "count": 96,
+   "people": [
+    "a-nusrat",
+    "b-misaki",
+    "b-rafael",
+    "c-elvin",
+    "c-johan",
+    "c-nadia",
+    "f-henrik",
+    "f-layla",
+    "g-aigerim",
+    "i-camille",
+    "i-shirin",
+    "k-musa",
+    "k-yael",
+    "m-lan",
+    "m-stefan",
+    "m-yutong",
+    "n-nurul",
+    "o-sokha",
+    "r-harpreet",
+    "v-nikola",
+    "v-rohit",
+    "w-yijun"
+   ],
+   "by_company": {
+    "A": 2,
+    "B": 2,
+    "C": 38,
+    "F": 6,
+    "G": 3,
+    "I": 3,
+    "K": 7,
+    "M": 15,
+    "N": 2,
+    "O": 4,
+    "R": 3,
+    "V": 6,
+    "W": 5
+   },
+   "field": 57,
+   "keyword": 39
+  },
+  "form:submitted": {
+   "count": 20,
+   "people": [
+    "a-nusrat",
+    "b-rafael",
+    "c-johan",
+    "c-nadia",
+    "f-henrik",
+    "f-ingrid",
+    "k-musa",
+    "m-yutong",
+    "n-nurul",
+    "o-sokha",
+    "r-harpreet",
+    "v-nikola"
+   ],
+   "by_company": {
+    "A": 1,
+    "B": 1,
+    "C": 4,
+    "F": 3,
+    "K": 3,
+    "M": 1,
+    "N": 3,
+    "O": 1,
+    "R": 2,
+    "V": 1
+   },
+   "field": 0,
+   "keyword": 20
+  },
+  "form:failed": {
+   "count": 21,
+   "people": [
+    "c-johan",
+    "f-henrik",
+    "f-selin",
+    "g-aigerim",
+    "k-musa",
+    "k-yael",
+    "m-lan",
+    "n-nurul",
+    "r-harpreet",
+    "w-yijun"
+   ],
+   "by_company": {
+    "C": 1,
+    "F": 3,
+    "G": 1,
+    "K": 4,
+    "M": 6,
+    "N": 3,
+    "R": 2,
+    "W": 1
+   },
+   "field": 5,
+   "keyword": 16
+  },
+  "database": {
+   "count": 50,
+   "people": [
+    "a-nusrat",
+    "b-kyaw",
+    "b-misaki",
+    "b-rafael",
+    "c-elvin",
+    "c-nadia",
+    "f-dimitris",
+    "f-henrik",
+    "f-ingrid",
+    "f-layla",
+    "f-oksana",
+    "g-aigerim",
+    "i-camille",
+    "i-lorenzo",
+    "i-shirin",
+    "k-yael",
+    "m-lan",
+    "m-stefan",
+    "m-yutong",
+    "n-nurul",
+    "v-nikola",
+    "w-jure",
+    "w-yijun"
+   ],
+   "by_company": {
+    "A": 3,
+    "B": 4,
+    "C": 3,
+    "F": 6,
+    "G": 4,
+    "I": 11,
+    "K": 4,
+    "M": 6,
+    "N": 2,
+    "V": 1,
+    "W": 6
+   },
+   "field": 10,
+   "keyword": 40
+  },
+  "database:created": {
+   "count": 10,
+   "people": [
+    "a-nusrat",
+    "b-misaki",
+    "b-rafael",
+    "f-layla",
+    "i-camille",
+    "k-yael",
+    "m-lan",
+    "n-nurul"
+   ],
+   "by_company": {
+    "A": 1,
+    "B": 3,
+    "F": 1,
+    "I": 2,
+    "K": 1,
+    "M": 1,
+    "N": 1
+   },
+   "field": 9,
+   "keyword": 1
+  },
+  "guest": {
+   "count": 239,
+   "people": [
+    "a-nusrat",
+    "b-kyaw",
+    "b-misaki",
+    "b-rafael",
+    "c-elvin",
+    "c-johan",
+    "c-nadia",
+    "f-henrik",
+    "f-ingrid",
+    "f-layla",
+    "g-aigerim",
+    "g-maarten",
+    "i-camille",
+    "i-lorenzo",
+    "i-shirin",
+    "k-musa",
+    "k-yael",
+    "m-lan",
+    "m-stefan",
+    "m-yutong",
+    "n-nurul",
+    "o-sokha",
+    "r-harpreet",
+    "v-nikola",
+    "v-rohit",
+    "w-jure",
+    "w-yijun"
+   ],
+   "by_company": {
+    "A": 1,
+    "B": 22,
+    "C": 10,
+    "F": 17,
+    "G": 12,
+    "I": 72,
+    "K": 9,
+    "M": 21,
+    "N": 9,
+    "O": 13,
+    "R": 2,
+    "V": 20,
+    "W": 31
+   },
+   "field": 0,
+   "keyword": 239
+  },
+  "guest-share": {
+   "count": 16,
+   "people": [
+    "b-misaki",
+    "b-rafael",
+    "f-ingrid",
+    "f-layla",
+    "g-aigerim",
+    "g-maarten",
+    "w-jure",
+    "w-yijun"
+   ],
+   "by_company": {
+    "B": 5,
+    "F": 4,
+    "G": 4,
+    "W": 3
+   },
+   "field": 4,
+   "keyword": 12
+  },
+  "publish-web": {
+   "count": 86,
+   "people": [
+    "a-nusrat",
+    "b-misaki",
+    "b-rafael",
+    "c-elvin",
+    "c-johan",
+    "f-dimitris",
+    "f-ingrid",
+    "f-layla",
+    "g-aigerim",
+    "g-maarten",
+    "i-lorenzo",
+    "i-shirin",
+    "k-musa",
+    "k-yael",
+    "m-stefan",
+    "m-yutong",
+    "n-nurul",
+    "r-harpreet",
+    "v-nikola",
+    "v-rohit",
+    "w-jure",
+    "w-yijun"
+   ],
+   "by_company": {
+    "A": 1,
+    "B": 5,
+    "C": 4,
+    "F": 5,
+    "G": 8,
+    "I": 3,
+    "K": 15,
+    "M": 12,
+    "N": 6,
+    "R": 7,
+    "V": 7,
+    "W": 13
+   },
+   "field": 0,
+   "keyword": 86
+  },
+  "version-history": {
+   "count": 7,
+   "people": [
+    "a-nusrat",
+    "b-rafael",
+    "g-aigerim",
+    "m-stefan",
+    "w-yijun"
+   ],
+   "by_company": {
+    "A": 1,
+    "B": 1,
+    "G": 1,
+    "M": 3,
+    "W": 1
+   },
+   "field": 4,
+   "keyword": 3
+  },
+  "sql": {
+   "count": 2,
+   "people": [
+    "f-henrik"
+   ],
+   "by_company": {
+    "F": 2
+   },
+   "field": 0,
+   "keyword": 2
+  },
+  "export": {
+   "count": 48,
+   "people": [
+    "a-nusrat",
+    "b-misaki",
+    "b-rafael",
+    "c-elvin",
+    "c-johan",
+    "c-nadia",
+    "f-dimitris",
+    "f-henrik",
+    "f-ingrid",
+    "k-musa",
+    "k-yael",
+    "m-stefan",
+    "o-sokha"
+   ],
+   "by_company": {
+    "A": 4,
+    "B": 4,
+    "C": 11,
+    "F": 17,
+    "K": 10,
+    "M": 1,
+    "O": 1
+   },
+   "field": 0,
+   "keyword": 48
+  },
+  "approval-app": {
+   "count": 0,
+   "people": [],
+   "by_company": {},
+   "field": 0,
+   "keyword": 0
+  },
+  "access-request": {
+   "count": 1,
+   "people": [
+    "c-johan"
+   ],
+   "by_company": {
+    "C": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "add-device": {
+   "count": 2,
+   "people": [
+    "r-harpreet"
+   ],
+   "by_company": {
+    "R": 2
+   },
+   "field": 2,
+   "keyword": 0
+  },
+  "agent-approval": {
+   "count": 3,
+   "people": [
+    "c-johan",
+    "g-aigerim",
+    "i-camille"
+   ],
+   "by_company": {
+    "C": 1,
+    "G": 1,
+    "I": 1
+   },
+   "field": 3,
+   "keyword": 0
+  },
+  "agent-code-exchange": {
+   "count": 10,
+   "people": [
+    "c-elvin",
+    "f-dimitris",
+    "f-ingrid",
+    "f-layla",
+    "f-oksana",
+    "i-lorenzo",
+    "i-shirin",
+    "v-rohit",
+    "w-jure"
+   ],
+   "by_company": {
+    "C": 1,
+    "F": 5,
+    "I": 2,
+    "V": 1,
+    "W": 1
+   },
+   "field": 10,
+   "keyword": 0
+  },
+  "agent-connect": {
+   "count": 7,
+   "people": [
+    "b-misaki",
+    "c-johan",
+    "i-camille",
+    "k-yael",
+    "n-nurul",
+    "v-nikola"
+   ],
+   "by_company": {
+    "B": 1,
+    "C": 1,
+    "I": 1,
+    "K": 1,
+    "N": 2,
+    "V": 1
+   },
+   "field": 7,
+   "keyword": 0
+  },
+  "agent-connect-code": {
+   "count": 9,
+   "people": [
+    "f-henrik",
+    "g-maarten",
+    "m-lan",
+    "m-stefan",
+    "w-yijun"
+   ],
+   "by_company": {
+    "F": 2,
+    "G": 2,
+    "M": 4,
+    "W": 1
+   },
+   "field": 9,
+   "keyword": 0
+  },
+  "agent-connect-code-exchange": {
+   "count": 3,
+   "people": [
+    "a-nusrat",
+    "g-aigerim"
+   ],
+   "by_company": {
+    "A": 2,
+    "G": 1
+   },
+   "field": 3,
+   "keyword": 0
+  },
+  "agent-connect-dialog": {
+   "count": 1,
+   "people": [
+    "b-kyaw"
+   ],
+   "by_company": {
+    "B": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "agent-connect-guest": {
+   "count": 1,
+   "people": [
+    "m-stefan"
+   ],
+   "by_company": {
+    "M": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "agent-create-database": {
+   "count": 1,
+   "people": [
+    "f-ingrid"
+   ],
+   "by_company": {
+    "F": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "agent-create-page": {
+   "count": 1,
+   "people": [
+    "f-ingrid"
+   ],
+   "by_company": {
+    "F": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "agent-device-code": {
+   "count": 5,
+   "people": [
+    "b-rafael",
+    "c-nadia",
+    "r-harpreet"
+   ],
+   "by_company": {
+    "B": 2,
+    "C": 2,
+    "R": 1
+   },
+   "field": 5,
+   "keyword": 0
+  },
+  "agent-device-code-guest": {
+   "count": 2,
+   "people": [
+    "r-harpreet"
+   ],
+   "by_company": {
+    "R": 2
+   },
+   "field": 2,
+   "keyword": 0
+  },
+  "agent-file-upload": {
+   "count": 5,
+   "people": [
+    "k-musa"
+   ],
+   "by_company": {
+    "K": 5
+   },
+   "field": 5,
+   "keyword": 0
+  },
+  "agent-fill-check": {
+   "count": 1,
+   "people": [
+    "f-ingrid"
+   ],
+   "by_company": {
+    "F": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "agent-key": {
+   "count": 4,
+   "people": [
+    "k-musa"
+   ],
+   "by_company": {
+    "K": 4
+   },
+   "field": 4,
+   "keyword": 0
+  },
+  "agent-read-comments": {
+   "count": 1,
+   "people": [
+    "g-maarten"
+   ],
+   "by_company": {
+    "G": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "agent-script": {
+   "count": 6,
+   "people": [
+    "f-layla"
+   ],
+   "by_company": {
+    "F": 6
+   },
+   "field": 6,
+   "keyword": 0
+  },
+  "agent-sql": {
+   "count": 1,
+   "people": [
+    "f-dimitris"
+   ],
+   "by_company": {
+    "F": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "agent-update-content": {
+   "count": 2,
+   "people": [
+    "g-aigerim",
+    "w-jure"
+   ],
+   "by_company": {
+    "G": 1,
+    "W": 1
+   },
+   "field": 2,
+   "keyword": 0
+  },
+  "agent-update-page": {
+   "count": 1,
+   "people": [
+    "i-lorenzo"
+   ],
+   "by_company": {
+    "I": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "approval": {
+   "count": 12,
+   "people": [
+    "f-selin"
+   ],
+   "by_company": {
+    "F": 12
+   },
+   "field": 12,
+   "keyword": 0
+  },
+  "assessment": {
+   "count": 17,
+   "people": [
+    "f-selin"
+   ],
+   "by_company": {
+    "F": 17
+   },
+   "field": 17,
+   "keyword": 0
+  },
+  "audit": {
+   "count": 1,
+   "people": [
+    "f-selin"
+   ],
+   "by_company": {
+    "F": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "audit-log": {
+   "count": 5,
+   "people": [
+    "a-nusrat",
+    "b-misaki",
+    "i-camille",
+    "n-nurul",
+    "w-yijun"
+   ],
+   "by_company": {
+    "A": 1,
+    "B": 1,
+    "I": 1,
+    "N": 1,
+    "W": 1
+   },
+   "field": 5,
+   "keyword": 0
+  },
+  "audit-log-settings": {
+   "count": 1,
+   "people": [
+    "f-layla"
+   ],
+   "by_company": {
+    "F": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "audit-read-log": {
+   "count": 2,
+   "people": [
+    "g-aigerim",
+    "m-lan"
+   ],
+   "by_company": {
+    "G": 1,
+    "M": 1
+   },
+   "field": 2,
+   "keyword": 0
+  },
+  "audit-retention": {
+   "count": 1,
+   "people": [
+    "k-yael"
+   ],
+   "by_company": {
+    "K": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "automation-notify": {
+   "count": 1,
+   "people": [
+    "o-sokha"
+   ],
+   "by_company": {
+    "O": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "block-comment": {
+   "count": 1,
+   "people": [
+    "i-shirin"
+   ],
+   "by_company": {
+    "I": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "callout": {
+   "count": 1,
+   "people": [
+    "r-harpreet"
+   ],
+   "by_company": {
+    "R": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "chart-view": {
+   "count": 1,
+   "people": [
+    "w-yijun"
+   ],
+   "by_company": {
+    "W": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "column-description": {
+   "count": 1,
+   "people": [
+    "f-henrik"
+   ],
+   "by_company": {
+    "F": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "comment": {
+   "count": 12,
+   "people": [
+    "i-camille"
+   ],
+   "by_company": {
+    "I": 12
+   },
+   "field": 12,
+   "keyword": 0
+  },
+  "comment-attachment": {
+   "count": 23,
+   "people": [
+    "c-johan",
+    "i-lorenzo",
+    "k-musa",
+    "k-yael",
+    "m-lan",
+    "m-stefan",
+    "m-yutong",
+    "v-rohit"
+   ],
+   "by_company": {
+    "C": 5,
+    "I": 3,
+    "K": 4,
+    "M": 6,
+    "V": 5
+   },
+   "field": 23,
+   "keyword": 0
+  },
+  "comment-attachments": {
+   "count": 5,
+   "people": [
+    "c-elvin",
+    "c-nadia"
+   ],
+   "by_company": {
+    "C": 5
+   },
+   "field": 5,
+   "keyword": 0
+  },
+  "comment-mention": {
+   "count": 9,
+   "people": [
+    "c-elvin",
+    "c-johan",
+    "f-dimitris",
+    "m-yutong",
+    "o-sokha"
+   ],
+   "by_company": {
+    "C": 2,
+    "F": 5,
+    "M": 1,
+    "O": 1
+   },
+   "field": 9,
+   "keyword": 0
+  },
+  "comment-mention-guest": {
+   "count": 1,
+   "people": [
+    "f-ingrid"
+   ],
+   "by_company": {
+    "F": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "comment-mentions": {
+   "count": 1,
+   "people": [
+    "r-harpreet"
+   ],
+   "by_company": {
+    "R": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "comment-reply": {
+   "count": 2,
+   "people": [
+    "o-sokha",
+    "w-jure"
+   ],
+   "by_company": {
+    "O": 1,
+    "W": 1
+   },
+   "field": 2,
+   "keyword": 0
+  },
+  "comment-thread": {
+   "count": 1,
+   "people": [
+    "f-selin"
+   ],
+   "by_company": {
+    "F": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "comments": {
+   "count": 1,
+   "people": [
+    "k-yael"
+   ],
+   "by_company": {
+    "K": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "comments-panel": {
+   "count": 1,
+   "people": [
+    "g-maarten"
+   ],
+   "by_company": {
+    "G": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "contact-form": {
+   "count": 1,
+   "people": [
+    "f-layla"
+   ],
+   "by_company": {
+    "F": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "create-database": {
+   "count": 1,
+   "people": [
+    "i-lorenzo"
+   ],
+   "by_company": {
+    "I": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "csv-import": {
+   "count": 2,
+   "people": [
+    "m-yutong"
+   ],
+   "by_company": {
+    "M": 2
+   },
+   "field": 2,
+   "keyword": 0
+  },
+  "customize-page-discussions": {
+   "count": 1,
+   "people": [
+    "f-ingrid"
+   ],
+   "by_company": {
+    "F": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "database-automation": {
+   "count": 1,
+   "people": [
+    "m-lan"
+   ],
+   "by_company": {
+    "M": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "database-comments": {
+   "count": 1,
+   "people": [
+    "f-dimitris"
+   ],
+   "by_company": {
+    "F": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "database-create": {
+   "count": 1,
+   "people": [
+    "c-elvin"
+   ],
+   "by_company": {
+    "C": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "database-create-import": {
+   "count": 1,
+   "people": [
+    "g-aigerim"
+   ],
+   "by_company": {
+    "G": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "database-description": {
+   "count": 1,
+   "people": [
+    "g-aigerim"
+   ],
+   "by_company": {
+    "G": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "database-files": {
+   "count": 1,
+   "people": [
+    "c-nadia"
+   ],
+   "by_company": {
+    "C": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "database-guest-share": {
+   "count": 2,
+   "people": [
+    "g-aigerim"
+   ],
+   "by_company": {
+    "G": 2
+   },
+   "field": 2,
+   "keyword": 0
+  },
+  "database-import": {
+   "count": 1,
+   "people": [
+    "b-misaki"
+   ],
+   "by_company": {
+    "B": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "database-lock": {
+   "count": 3,
+   "people": [
+    "w-yijun"
+   ],
+   "by_company": {
+    "W": 3
+   },
+   "field": 3,
+   "keyword": 0
+  },
+  "database-properties": {
+   "count": 4,
+   "people": [
+    "f-selin",
+    "m-yutong"
+   ],
+   "by_company": {
+    "F": 3,
+    "M": 1
+   },
+   "field": 4,
+   "keyword": 0
+  },
+  "database-property": {
+   "count": 2,
+   "people": [
+    "b-kyaw",
+    "c-johan"
+   ],
+   "by_company": {
+    "B": 1,
+    "C": 1
+   },
+   "field": 2,
+   "keyword": 0
+  },
+  "database-relation": {
+   "count": 1,
+   "people": [
+    "f-henrik"
+   ],
+   "by_company": {
+    "F": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "database-row": {
+   "count": 8,
+   "people": [
+    "c-johan",
+    "f-dimitris",
+    "f-oksana",
+    "f-selin",
+    "g-maarten",
+    "r-harpreet"
+   ],
+   "by_company": {
+    "C": 2,
+    "F": 3,
+    "G": 1,
+    "R": 2
+   },
+   "field": 8,
+   "keyword": 0
+  },
+  "database-rows-bulk": {
+   "count": 2,
+   "people": [
+    "f-henrik"
+   ],
+   "by_company": {
+    "F": 2
+   },
+   "field": 2,
+   "keyword": 0
+  },
+  "database-schema": {
+   "count": 1,
+   "people": [
+    "c-nadia"
+   ],
+   "by_company": {
+    "C": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "database-select": {
+   "count": 8,
+   "people": [
+    "c-johan",
+    "c-nadia"
+   ],
+   "by_company": {
+    "C": 8
+   },
+   "field": 8,
+   "keyword": 0
+  },
+  "database-view": {
+   "count": 2,
+   "people": [
+    "b-kyaw"
+   ],
+   "by_company": {
+    "B": 2
+   },
+   "field": 2,
+   "keyword": 0
+  },
+  "db-automation": {
+   "count": 1,
+   "people": [
+    "i-camille"
+   ],
+   "by_company": {
+    "I": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "db-query": {
+   "count": 1,
+   "people": [
+    "m-stefan"
+   ],
+   "by_company": {
+    "M": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "db-row-file-upload": {
+   "count": 1,
+   "people": [
+    "f-henrik"
+   ],
+   "by_company": {
+    "F": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "db-row-sidepeek": {
+   "count": 1,
+   "people": [
+    "m-stefan"
+   ],
+   "by_company": {
+    "M": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "db-schema-ddl": {
+   "count": 1,
+   "people": [
+    "i-lorenzo"
+   ],
+   "by_company": {
+    "I": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "db-update-properties": {
+   "count": 1,
+   "people": [
+    "f-oksana"
+   ],
+   "by_company": {
+    "F": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "decision-log": {
+   "count": 14,
+   "people": [
+    "f-ingrid",
+    "f-selin",
+    "k-musa",
+    "m-lan",
+    "m-stefan"
+   ],
+   "by_company": {
+    "F": 6,
+    "K": 1,
+    "M": 7
+   },
+   "field": 14,
+   "keyword": 0
+  },
+  "decision-log-row": {
+   "count": 1,
+   "people": [
+    "i-lorenzo"
+   ],
+   "by_company": {
+    "I": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "decision-record": {
+   "count": 13,
+   "people": [
+    "b-misaki",
+    "b-rafael",
+    "g-aigerim",
+    "k-yael",
+    "r-harpreet",
+    "v-rohit"
+   ],
+   "by_company": {
+    "B": 3,
+    "G": 3,
+    "K": 2,
+    "R": 3,
+    "V": 2
+   },
+   "field": 13,
+   "keyword": 0
+  },
+  "disable-account": {
+   "count": 1,
+   "people": [
+    "f-layla"
+   ],
+   "by_company": {
+    "F": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "discussion-resolve": {
+   "count": 1,
+   "people": [
+    "c-elvin"
+   ],
+   "by_company": {
+    "C": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "discussions-panel": {
+   "count": 1,
+   "people": [
+    "o-sokha"
+   ],
+   "by_company": {
+    "O": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "editor-select-all": {
+   "count": 1,
+   "people": [
+    "g-maarten"
+   ],
+   "by_company": {
+    "G": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "export-pdf": {
+   "count": 6,
+   "people": [
+    "c-johan",
+    "k-musa"
+   ],
+   "by_company": {
+    "C": 1,
+    "K": 5
+   },
+   "field": 6,
+   "keyword": 0
+  },
+  "file-attachment": {
+   "count": 1,
+   "people": [
+    "v-nikola"
+   ],
+   "by_company": {
+    "V": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "file-block": {
+   "count": 3,
+   "people": [
+    "c-nadia",
+    "f-selin",
+    "i-camille"
+   ],
+   "by_company": {
+    "C": 1,
+    "F": 1,
+    "I": 1
+   },
+   "field": 3,
+   "keyword": 0
+  },
+  "file-download": {
+   "count": 9,
+   "people": [
+    "b-kyaw",
+    "c-johan",
+    "f-henrik",
+    "f-oksana",
+    "i-camille",
+    "i-shirin",
+    "k-musa",
+    "m-stefan"
+   ],
+   "by_company": {
+    "B": 1,
+    "C": 1,
+    "F": 3,
+    "I": 2,
+    "K": 1,
+    "M": 1
+   },
+   "field": 9,
+   "keyword": 0
+  },
+  "file-preview": {
+   "count": 1,
+   "people": [
+    "b-kyaw"
+   ],
+   "by_company": {
+    "B": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "file-upload": {
+   "count": 21,
+   "people": [
+    "c-elvin",
+    "f-henrik",
+    "f-layla",
+    "k-yael",
+    "m-lan",
+    "m-yutong",
+    "v-nikola",
+    "w-yijun"
+   ],
+   "by_company": {
+    "C": 1,
+    "F": 14,
+    "K": 2,
+    "M": 2,
+    "V": 1,
+    "W": 1
+   },
+   "field": 21,
+   "keyword": 0
+  },
+  "first-run": {
+   "count": 1,
+   "people": [
+    "k-musa"
+   ],
+   "by_company": {
+    "K": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "first-run-setup": {
+   "count": 2,
+   "people": [
+    "m-yutong",
+    "o-sokha"
+   ],
+   "by_company": {
+    "M": 1,
+    "O": 1
+   },
+   "field": 2,
+   "keyword": 0
+  },
+  "first-setup": {
+   "count": 9,
+   "people": [
+    "a-nusrat",
+    "b-misaki",
+    "g-aigerim",
+    "i-camille",
+    "k-yael",
+    "m-lan",
+    "n-nurul",
+    "w-yijun"
+   ],
+   "by_company": {
+    "A": 1,
+    "B": 1,
+    "G": 1,
+    "I": 1,
+    "K": 1,
+    "M": 1,
+    "N": 1,
+    "W": 2
+   },
+   "field": 9,
+   "keyword": 0
+  },
+  "form-builder": {
+   "count": 1,
+   "people": [
+    "m-lan"
+   ],
+   "by_company": {
+    "M": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "form-choice": {
+   "count": 1,
+   "people": [
+    "o-sokha"
+   ],
+   "by_company": {
+    "O": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "form-editor": {
+   "count": 2,
+   "people": [
+    "f-layla"
+   ],
+   "by_company": {
+    "F": 2
+   },
+   "field": 2,
+   "keyword": 0
+  },
+  "form-file-upload": {
+   "count": 2,
+   "people": [
+    "v-rohit"
+   ],
+   "by_company": {
+    "V": 2
+   },
+   "field": 2,
+   "keyword": 0
+  },
+  "form-notify": {
+   "count": 1,
+   "people": [
+    "o-sokha"
+   ],
+   "by_company": {
+    "O": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "form-public-link": {
+   "count": 1,
+   "people": [
+    "o-sokha"
+   ],
+   "by_company": {
+    "O": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "form-response": {
+   "count": 1,
+   "people": [
+    "n-nurul"
+   ],
+   "by_company": {
+    "N": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "form-responses": {
+   "count": 2,
+   "people": [
+    "i-camille"
+   ],
+   "by_company": {
+    "I": 2
+   },
+   "field": 2,
+   "keyword": 0
+  },
+  "form-share": {
+   "count": 3,
+   "people": [
+    "b-misaki",
+    "k-yael",
+    "n-nurul"
+   ],
+   "by_company": {
+    "B": 1,
+    "K": 1,
+    "N": 1
+   },
+   "field": 3,
+   "keyword": 0
+  },
+  "form-submit": {
+   "count": 3,
+   "people": [
+    "i-camille",
+    "k-yael"
+   ],
+   "by_company": {
+    "I": 1,
+    "K": 2
+   },
+   "field": 3,
+   "keyword": 0
+  },
+  "form-submit-upload": {
+   "count": 1,
+   "people": [
+    "v-nikola"
+   ],
+   "by_company": {
+    "V": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "form-view": {
+   "count": 3,
+   "people": [
+    "f-layla",
+    "v-nikola"
+   ],
+   "by_company": {
+    "F": 2,
+    "V": 1
+   },
+   "field": 3,
+   "keyword": 0
+  },
+  "form-web": {
+   "count": 2,
+   "people": [
+    "i-camille"
+   ],
+   "by_company": {
+    "I": 2
+   },
+   "field": 2,
+   "keyword": 0
+  },
+  "format-change": {
+   "count": 1,
+   "people": [
+    "b-misaki"
+   ],
+   "by_company": {
+    "B": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "formula-column": {
+   "count": 1,
+   "people": [
+    "g-aigerim"
+   ],
+   "by_company": {
+    "G": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "gallery-view": {
+   "count": 1,
+   "people": [
+    "m-yutong"
+   ],
+   "by_company": {
+    "M": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "guest-comment": {
+   "count": 1,
+   "people": [
+    "f-ingrid"
+   ],
+   "by_company": {
+    "F": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "guest-invite": {
+   "count": 53,
+   "people": [
+    "a-nusrat",
+    "b-misaki",
+    "b-rafael",
+    "c-elvin",
+    "c-johan",
+    "c-nadia",
+    "f-henrik",
+    "f-ingrid",
+    "f-oksana",
+    "f-selin",
+    "g-maarten",
+    "k-musa",
+    "m-lan",
+    "m-stefan",
+    "m-yutong",
+    "n-nurul",
+    "r-harpreet",
+    "w-yijun"
+   ],
+   "by_company": {
+    "A": 2,
+    "B": 5,
+    "C": 13,
+    "F": 7,
+    "G": 2,
+    "K": 4,
+    "M": 11,
+    "N": 4,
+    "R": 3,
+    "W": 2
+   },
+   "field": 53,
+   "keyword": 0
+  },
+  "guest-invite-email": {
+   "count": 5,
+   "people": [
+    "g-aigerim"
+   ],
+   "by_company": {
+    "G": 5
+   },
+   "field": 5,
+   "keyword": 0
+  },
+  "guest-invite-join": {
+   "count": 1,
+   "people": [
+    "g-aigerim"
+   ],
+   "by_company": {
+    "G": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "guest-invite-link": {
+   "count": 21,
+   "people": [
+    "a-nusrat",
+    "c-elvin",
+    "c-nadia",
+    "f-layla",
+    "o-sokha",
+    "v-nikola"
+   ],
+   "by_company": {
+    "A": 4,
+    "C": 7,
+    "F": 5,
+    "O": 2,
+    "V": 3
+   },
+   "field": 21,
+   "keyword": 0
+  },
+  "guest-join": {
+   "count": 10,
+   "people": [
+    "i-camille",
+    "i-shirin",
+    "k-musa",
+    "k-yael"
+   ],
+   "by_company": {
+    "I": 3,
+    "K": 7
+   },
+   "field": 10,
+   "keyword": 0
+  },
+  "guest-link": {
+   "count": 1,
+   "people": [
+    "k-yael"
+   ],
+   "by_company": {
+    "K": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "guest-link-join": {
+   "count": 1,
+   "people": [
+    "f-layla"
+   ],
+   "by_company": {
+    "F": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "guest-mention": {
+   "count": 1,
+   "people": [
+    "m-stefan"
+   ],
+   "by_company": {
+    "M": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "guest-page": {
+   "count": 5,
+   "people": [
+    "f-selin",
+    "i-shirin",
+    "v-rohit"
+   ],
+   "by_company": {
+    "F": 2,
+    "I": 1,
+    "V": 2
+   },
+   "field": 5,
+   "keyword": 0
+  },
+  "guest-page-comment": {
+   "count": 1,
+   "people": [
+    "i-lorenzo"
+   ],
+   "by_company": {
+    "I": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "guest-page-mention": {
+   "count": 1,
+   "people": [
+    "w-jure"
+   ],
+   "by_company": {
+    "W": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "guest-permissions": {
+   "count": 1,
+   "people": [
+    "k-musa"
+   ],
+   "by_company": {
+    "K": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "guest-view-only": {
+   "count": 1,
+   "people": [
+    "f-henrik"
+   ],
+   "by_company": {
+    "F": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "hearing": {
+   "count": 2,
+   "people": [
+    "c-elvin",
+    "c-johan"
+   ],
+   "by_company": {
+    "C": 2
+   },
+   "field": 2,
+   "keyword": 0
+  },
+  "hearing-by-comments": {
+   "count": 1,
+   "people": [
+    "g-aigerim"
+   ],
+   "by_company": {
+    "G": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "home-my-tasks": {
+   "count": 3,
+   "people": [
+    "f-dimitris",
+    "o-sokha"
+   ],
+   "by_company": {
+    "F": 2,
+    "O": 1
+   },
+   "field": 3,
+   "keyword": 0
+  },
+  "home-tasks": {
+   "count": 1,
+   "people": [
+    "f-oksana"
+   ],
+   "by_company": {
+    "F": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "image-block": {
+   "count": 1,
+   "people": [
+    "f-selin"
+   ],
+   "by_company": {
+    "F": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "inbox": {
+   "count": 2,
+   "people": [
+    "f-dimitris",
+    "f-selin"
+   ],
+   "by_company": {
+    "F": 2
+   },
+   "field": 2,
+   "keyword": 0
+  },
+  "inline-comment": {
+   "count": 2,
+   "people": [
+    "r-harpreet"
+   ],
+   "by_company": {
+    "R": 2
+   },
+   "field": 2,
+   "keyword": 0
+  },
+  "invite-by-name": {
+   "count": 2,
+   "people": [
+    "c-johan"
+   ],
+   "by_company": {
+    "C": 2
+   },
+   "field": 2,
+   "keyword": 0
+  },
+  "invite-join": {
+   "count": 20,
+   "people": [
+    "b-kyaw",
+    "f-dimitris",
+    "f-henrik",
+    "f-ingrid",
+    "f-layla",
+    "f-oksana",
+    "f-selin",
+    "g-maarten",
+    "i-lorenzo",
+    "i-shirin",
+    "k-musa",
+    "m-stefan",
+    "m-yutong",
+    "o-sokha",
+    "r-harpreet",
+    "v-nikola",
+    "v-rohit",
+    "w-jure"
+   ],
+   "by_company": {
+    "B": 1,
+    "F": 7,
+    "G": 1,
+    "I": 2,
+    "K": 1,
+    "M": 2,
+    "O": 1,
+    "R": 1,
+    "V": 3,
+    "W": 1
+   },
+   "field": 20,
+   "keyword": 0
+  },
+  "invite-link": {
+   "count": 7,
+   "people": [
+    "b-rafael",
+    "c-elvin",
+    "c-johan",
+    "c-nadia",
+    "g-aigerim",
+    "m-lan"
+   ],
+   "by_company": {
+    "B": 1,
+    "C": 3,
+    "G": 2,
+    "M": 1
+   },
+   "field": 7,
+   "keyword": 0
+  },
+  "invite-only-signup": {
+   "count": 1,
+   "people": [
+    "o-sokha"
+   ],
+   "by_company": {
+    "O": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "invite-request": {
+   "count": 1,
+   "people": [
+    "c-johan"
+   ],
+   "by_company": {
+    "C": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "language-pick": {
+   "count": 3,
+   "people": [
+    "f-ingrid",
+    "f-selin",
+    "g-maarten"
+   ],
+   "by_company": {
+    "F": 2,
+    "G": 1
+   },
+   "field": 3,
+   "keyword": 0
+  },
+  "language-picker": {
+   "count": 2,
+   "people": [
+    "o-sokha"
+   ],
+   "by_company": {
+    "O": 2
+   },
+   "field": 2,
+   "keyword": 0
+  },
+  "legal-hold": {
+   "count": 2,
+   "people": [
+    "f-layla"
+   ],
+   "by_company": {
+    "F": 2
+   },
+   "field": 2,
+   "keyword": 0
+  },
+  "linked-view": {
+   "count": 1,
+   "people": [
+    "w-yijun"
+   ],
+   "by_company": {
+    "W": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "linked-view-filter": {
+   "count": 1,
+   "people": [
+    "f-ingrid"
+   ],
+   "by_company": {
+    "F": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "login-with-ai": {
+   "count": 2,
+   "people": [
+    "k-musa",
+    "k-yael"
+   ],
+   "by_company": {
+    "K": 2
+   },
+   "field": 2,
+   "keyword": 0
+  },
+  "markdown-list": {
+   "count": 1,
+   "people": [
+    "k-musa"
+   ],
+   "by_company": {
+    "K": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "member-invite": {
+   "count": 6,
+   "people": [
+    "b-misaki",
+    "f-layla",
+    "i-camille",
+    "k-yael"
+   ],
+   "by_company": {
+    "B": 2,
+    "F": 2,
+    "I": 1,
+    "K": 1
+   },
+   "field": 6,
+   "keyword": 0
+  },
+  "member-role": {
+   "count": 1,
+   "people": [
+    "f-ingrid"
+   ],
+   "by_company": {
+    "F": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "mention": {
+   "count": 8,
+   "people": [
+    "f-henrik",
+    "f-selin",
+    "i-camille",
+    "i-lorenzo",
+    "k-yael",
+    "o-sokha"
+   ],
+   "by_company": {
+    "F": 2,
+    "I": 2,
+    "K": 3,
+    "O": 1
+   },
+   "field": 8,
+   "keyword": 0
+  },
+  "mention-guest": {
+   "count": 2,
+   "people": [
+    "g-aigerim",
+    "w-yijun"
+   ],
+   "by_company": {
+    "G": 1,
+    "W": 1
+   },
+   "field": 2,
+   "keyword": 0
+  },
+  "mention-invite": {
+   "count": 1,
+   "people": [
+    "c-nadia"
+   ],
+   "by_company": {
+    "C": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "mobile-view": {
+   "count": 1,
+   "people": [
+    "v-nikola"
+   ],
+   "by_company": {
+    "V": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "move-page": {
+   "count": 7,
+   "people": [
+    "b-misaki",
+    "b-rafael",
+    "c-johan",
+    "f-henrik",
+    "f-selin",
+    "o-sokha"
+   ],
+   "by_company": {
+    "B": 3,
+    "C": 1,
+    "F": 2,
+    "O": 1
+   },
+   "field": 7,
+   "keyword": 0
+  },
+  "move-page-into-site": {
+   "count": 1,
+   "people": [
+    "g-aigerim"
+   ],
+   "by_company": {
+    "G": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "onboarding-language": {
+   "count": 1,
+   "people": [
+    "m-stefan"
+   ],
+   "by_company": {
+    "M": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "owner-transfer": {
+   "count": 4,
+   "people": [
+    "f-ingrid",
+    "m-lan",
+    "v-nikola"
+   ],
+   "by_company": {
+    "F": 1,
+    "M": 2,
+    "V": 1
+   },
+   "field": 4,
+   "keyword": 0
+  },
+  "page": {
+   "count": 5,
+   "people": [
+    "i-lorenzo",
+    "o-sokha"
+   ],
+   "by_company": {
+    "I": 1,
+    "O": 4
+   },
+   "field": 5,
+   "keyword": 0
+  },
+  "page-columns-toggles-toc": {
+   "count": 1,
+   "people": [
+    "c-elvin"
+   ],
+   "by_company": {
+    "C": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "page-comment": {
+   "count": 11,
+   "people": [
+    "b-kyaw",
+    "f-henrik",
+    "f-selin",
+    "m-stefan",
+    "o-sokha"
+   ],
+   "by_company": {
+    "B": 1,
+    "F": 2,
+    "M": 1,
+    "O": 7
+   },
+   "field": 11,
+   "keyword": 0
+  },
+  "page-comment-mention": {
+   "count": 3,
+   "people": [
+    "b-kyaw",
+    "g-maarten",
+    "r-harpreet"
+   ],
+   "by_company": {
+    "B": 1,
+    "G": 1,
+    "R": 1
+   },
+   "field": 3,
+   "keyword": 0
+  },
+  "page-comments-mobile": {
+   "count": 2,
+   "people": [
+    "r-harpreet"
+   ],
+   "by_company": {
+    "R": 2
+   },
+   "field": 2,
+   "keyword": 0
+  },
+  "page-guest-invite": {
+   "count": 2,
+   "people": [
+    "o-sokha"
+   ],
+   "by_company": {
+    "O": 2
+   },
+   "field": 2,
+   "keyword": 0
+  },
+  "page-inherit-share": {
+   "count": 1,
+   "people": [
+    "v-rohit"
+   ],
+   "by_company": {
+    "V": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "page-lock": {
+   "count": 1,
+   "people": [
+    "w-yijun"
+   ],
+   "by_company": {
+    "W": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "page-notifications": {
+   "count": 2,
+   "people": [
+    "i-camille"
+   ],
+   "by_company": {
+    "I": 2
+   },
+   "field": 2,
+   "keyword": 0
+  },
+  "page-share": {
+   "count": 4,
+   "people": [
+    "b-misaki",
+    "c-elvin",
+    "f-layla",
+    "w-yijun"
+   ],
+   "by_company": {
+    "B": 1,
+    "C": 1,
+    "F": 1,
+    "W": 1
+   },
+   "field": 4,
+   "keyword": 0
+  },
+  "page-share-email": {
+   "count": 2,
+   "people": [
+    "m-lan"
+   ],
+   "by_company": {
+    "M": 2
+   },
+   "field": 2,
+   "keyword": 0
+  },
+  "page-share-people": {
+   "count": 1,
+   "people": [
+    "g-aigerim"
+   ],
+   "by_company": {
+    "G": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "page-tree": {
+   "count": 1,
+   "people": [
+    "v-rohit"
+   ],
+   "by_company": {
+    "V": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "page-verification": {
+   "count": 1,
+   "people": [
+    "i-lorenzo"
+   ],
+   "by_company": {
+    "I": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "payment-check": {
+   "count": 3,
+   "people": [
+    "b-misaki",
+    "f-selin"
+   ],
+   "by_company": {
+    "B": 2,
+    "F": 1
+   },
+   "field": 3,
+   "keyword": 0
+  },
+  "payment-instruction": {
+   "count": 1,
+   "people": [
+    "v-rohit"
+   ],
+   "by_company": {
+    "V": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "permission": {
+   "count": 1,
+   "people": [
+    "b-rafael"
+   ],
+   "by_company": {
+    "B": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "person-property": {
+   "count": 1,
+   "people": [
+    "f-oksana"
+   ],
+   "by_company": {
+    "F": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "photo-compare": {
+   "count": 1,
+   "people": [
+    "f-selin"
+   ],
+   "by_company": {
+    "F": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "private-page": {
+   "count": 31,
+   "people": [
+    "a-nusrat",
+    "b-kyaw",
+    "b-misaki",
+    "b-rafael",
+    "c-elvin",
+    "c-johan",
+    "c-nadia",
+    "f-dimitris",
+    "f-henrik",
+    "f-ingrid",
+    "f-layla",
+    "f-oksana",
+    "f-selin",
+    "g-aigerim",
+    "g-maarten",
+    "i-camille",
+    "i-lorenzo",
+    "i-shirin",
+    "k-musa",
+    "k-yael",
+    "m-lan",
+    "m-stefan",
+    "m-yutong",
+    "n-nurul",
+    "o-sokha",
+    "r-harpreet",
+    "v-nikola",
+    "v-rohit",
+    "w-jure",
+    "w-yijun"
+   ],
+   "by_company": {
+    "A": 1,
+    "B": 3,
+    "C": 4,
+    "F": 6,
+    "G": 2,
+    "I": 3,
+    "K": 2,
+    "M": 3,
+    "N": 1,
+    "O": 1,
+    "R": 1,
+    "V": 2,
+    "W": 2
+   },
+   "field": 31,
+   "keyword": 0
+  },
+  "private-page-table": {
+   "count": 1,
+   "people": [
+    "m-stefan"
+   ],
+   "by_company": {
+    "M": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "public-form": {
+   "count": 57,
+   "people": [
+    "a-nusrat",
+    "b-rafael",
+    "c-elvin",
+    "c-nadia",
+    "f-henrik",
+    "f-layla",
+    "g-aigerim",
+    "i-shirin",
+    "k-musa",
+    "m-stefan",
+    "m-yutong",
+    "n-nurul",
+    "o-sokha",
+    "r-harpreet",
+    "v-nikola",
+    "v-rohit"
+   ],
+   "by_company": {
+    "A": 1,
+    "B": 1,
+    "C": 25,
+    "F": 4,
+    "G": 1,
+    "I": 2,
+    "K": 3,
+    "M": 4,
+    "N": 7,
+    "O": 3,
+    "R": 2,
+    "V": 4
+   },
+   "field": 57,
+   "keyword": 0
+  },
+  "public-form-submit": {
+   "count": 3,
+   "people": [
+    "g-aigerim",
+    "v-nikola"
+   ],
+   "by_company": {
+    "G": 2,
+    "V": 1
+   },
+   "field": 3,
+   "keyword": 0
+  },
+  "public-form-upload": {
+   "count": 2,
+   "people": [
+    "c-nadia",
+    "m-stefan"
+   ],
+   "by_company": {
+    "C": 1,
+    "M": 1
+   },
+   "field": 2,
+   "keyword": 0
+  },
+  "public-site": {
+   "count": 19,
+   "people": [
+    "b-rafael",
+    "c-elvin",
+    "c-johan",
+    "c-nadia",
+    "f-dimitris",
+    "f-layla",
+    "g-maarten",
+    "i-lorenzo",
+    "m-lan",
+    "m-stefan",
+    "m-yutong",
+    "o-sokha",
+    "r-harpreet",
+    "v-rohit"
+   ],
+   "by_company": {
+    "B": 1,
+    "C": 3,
+    "F": 3,
+    "G": 1,
+    "I": 2,
+    "M": 4,
+    "O": 1,
+    "R": 2,
+    "V": 2
+   },
+   "field": 19,
+   "keyword": 0
+  },
+  "public-site-mobile": {
+   "count": 1,
+   "people": [
+    "m-stefan"
+   ],
+   "by_company": {
+    "M": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "publish-site": {
+   "count": 19,
+   "people": [
+    "a-nusrat",
+    "b-misaki",
+    "c-johan",
+    "g-aigerim",
+    "i-camille",
+    "k-yael",
+    "n-nurul",
+    "v-nikola",
+    "w-yijun"
+   ],
+   "by_company": {
+    "A": 3,
+    "B": 2,
+    "C": 1,
+    "G": 1,
+    "I": 2,
+    "K": 2,
+    "N": 3,
+    "V": 1,
+    "W": 4
+   },
+   "field": 19,
+   "keyword": 0
+  },
+  "read-log": {
+   "count": 3,
+   "people": [
+    "b-misaki",
+    "m-stefan"
+   ],
+   "by_company": {
+    "B": 2,
+    "M": 1
+   },
+   "field": 3,
+   "keyword": 0
+  },
+  "reassign": {
+   "count": 1,
+   "people": [
+    "f-selin"
+   ],
+   "by_company": {
+    "F": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "request-access": {
+   "count": 4,
+   "people": [
+    "a-nusrat",
+    "o-sokha",
+    "r-harpreet"
+   ],
+   "by_company": {
+    "A": 2,
+    "O": 1,
+    "R": 1
+   },
+   "field": 4,
+   "keyword": 0
+  },
+  "resolve-comments": {
+   "count": 1,
+   "people": [
+    "m-yutong"
+   ],
+   "by_company": {
+    "M": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "role-owner-transfer": {
+   "count": 1,
+   "people": [
+    "g-aigerim"
+   ],
+   "by_company": {
+    "G": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "row-comment": {
+   "count": 2,
+   "people": [
+    "m-stefan",
+    "o-sokha"
+   ],
+   "by_company": {
+    "M": 1,
+    "O": 1
+   },
+   "field": 2,
+   "keyword": 0
+  },
+  "row-comment-vote": {
+   "count": 6,
+   "people": [
+    "o-sokha"
+   ],
+   "by_company": {
+    "O": 6
+   },
+   "field": 6,
+   "keyword": 0
+  },
+  "row-page": {
+   "count": 1,
+   "people": [
+    "f-selin"
+   ],
+   "by_company": {
+    "F": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "search": {
+   "count": 1,
+   "people": [
+    "c-johan"
+   ],
+   "by_company": {
+    "C": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "server-admin-role": {
+   "count": 1,
+   "people": [
+    "f-layla"
+   ],
+   "by_company": {
+    "F": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "server-settings": {
+   "count": 1,
+   "people": [
+    "n-nurul"
+   ],
+   "by_company": {
+    "N": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "share": {
+   "count": 1,
+   "people": [
+    "b-rafael"
+   ],
+   "by_company": {
+    "B": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "share-general-access": {
+   "count": 1,
+   "people": [
+    "c-elvin"
+   ],
+   "by_company": {
+    "C": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "share-guest": {
+   "count": 11,
+   "people": [
+    "i-camille",
+    "i-shirin",
+    "v-nikola"
+   ],
+   "by_company": {
+    "I": 10,
+    "V": 1
+   },
+   "field": 11,
+   "keyword": 0
+  },
+  "share-guest-comment": {
+   "count": 1,
+   "people": [
+    "v-rohit"
+   ],
+   "by_company": {
+    "V": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "share-invite": {
+   "count": 2,
+   "people": [
+    "n-nurul"
+   ],
+   "by_company": {
+    "N": 2
+   },
+   "field": 2,
+   "keyword": 0
+  },
+  "share-linked-closed": {
+   "count": 1,
+   "people": [
+    "f-ingrid"
+   ],
+   "by_company": {
+    "F": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "share-page": {
+   "count": 1,
+   "people": [
+    "g-maarten"
+   ],
+   "by_company": {
+    "G": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "share-role": {
+   "count": 1,
+   "people": [
+    "i-camille"
+   ],
+   "by_company": {
+    "I": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "share-workspace": {
+   "count": 3,
+   "people": [
+    "b-rafael",
+    "f-ingrid",
+    "v-rohit"
+   ],
+   "by_company": {
+    "B": 1,
+    "F": 1,
+    "V": 1
+   },
+   "field": 3,
+   "keyword": 0
+  },
+  "sign-by-comment": {
+   "count": 1,
+   "people": [
+    "m-stefan"
+   ],
+   "by_company": {
+    "M": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "sign-on-page": {
+   "count": 3,
+   "people": [
+    "k-musa"
+   ],
+   "by_company": {
+    "K": 3
+   },
+   "field": 3,
+   "keyword": 0
+  },
+  "site-address": {
+   "count": 1,
+   "people": [
+    "c-johan"
+   ],
+   "by_company": {
+    "C": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "site-embedded-form": {
+   "count": 1,
+   "people": [
+    "o-sokha"
+   ],
+   "by_company": {
+    "O": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "site-publish": {
+   "count": 3,
+   "people": [
+    "o-sokha"
+   ],
+   "by_company": {
+    "O": 3
+   },
+   "field": 3,
+   "keyword": 0
+  },
+  "sql-query": {
+   "count": 1,
+   "people": [
+    "k-musa"
+   ],
+   "by_company": {
+    "K": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "status-option": {
+   "count": 1,
+   "people": [
+    "f-dimitris"
+   ],
+   "by_company": {
+    "F": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "sub-page": {
+   "count": 1,
+   "people": [
+    "m-stefan"
+   ],
+   "by_company": {
+    "M": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "sub-page-table": {
+   "count": 1,
+   "people": [
+    "f-ingrid"
+   ],
+   "by_company": {
+    "F": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "subpage": {
+   "count": 2,
+   "people": [
+    "b-kyaw",
+    "f-selin"
+   ],
+   "by_company": {
+    "B": 1,
+    "F": 1
+   },
+   "field": 2,
+   "keyword": 0
+  },
+  "table": {
+   "count": 1,
+   "people": [
+    "c-johan"
+   ],
+   "by_company": {
+    "C": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "table-edit": {
+   "count": 2,
+   "people": [
+    "g-maarten",
+    "v-rohit"
+   ],
+   "by_company": {
+    "G": 1,
+    "V": 1
+   },
+   "field": 2,
+   "keyword": 0
+  },
+  "teamspace": {
+   "count": 5,
+   "people": [
+    "c-johan",
+    "i-camille",
+    "m-lan",
+    "m-yutong",
+    "w-yijun"
+   ],
+   "by_company": {
+    "C": 1,
+    "I": 1,
+    "M": 2,
+    "W": 1
+   },
+   "field": 5,
+   "keyword": 0
+  },
+  "teamspace-join": {
+   "count": 3,
+   "people": [
+    "c-elvin",
+    "i-lorenzo",
+    "i-shirin"
+   ],
+   "by_company": {
+    "C": 1,
+    "I": 2
+   },
+   "field": 3,
+   "keyword": 0
+  },
+  "teamspace-pages": {
+   "count": 1,
+   "people": [
+    "g-aigerim"
+   ],
+   "by_company": {
+    "G": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "teamspace-private": {
+   "count": 1,
+   "people": [
+    "c-johan"
+   ],
+   "by_company": {
+    "C": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "timeline-view": {
+   "count": 1,
+   "people": [
+    "k-yael"
+   ],
+   "by_company": {
+    "K": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "toc-toggle-cover": {
+   "count": 1,
+   "people": [
+    "m-yutong"
+   ],
+   "by_company": {
+    "M": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "todo-blocks": {
+   "count": 1,
+   "people": [
+    "c-elvin"
+   ],
+   "by_company": {
+    "C": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "todo-checklist": {
+   "count": 1,
+   "people": [
+    "g-aigerim"
+   ],
+   "by_company": {
+    "G": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "two-approver-payment": {
+   "count": 1,
+   "people": [
+    "f-ingrid"
+   ],
+   "by_company": {
+    "F": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "two-person-approval": {
+   "count": 3,
+   "people": [
+    "b-misaki"
+   ],
+   "by_company": {
+    "B": 3
+   },
+   "field": 3,
+   "keyword": 0
+  },
+  "unique-id": {
+   "count": 2,
+   "people": [
+    "f-layla",
+    "i-camille"
+   ],
+   "by_company": {
+    "F": 1,
+    "I": 1
+   },
+   "field": 2,
+   "keyword": 0
+  },
+  "vote-by-comment": {
+   "count": 3,
+   "people": [
+    "f-ingrid"
+   ],
+   "by_company": {
+    "F": 3
+   },
+   "field": 3,
+   "keyword": 0
+  },
+  "vote-by-row-comment": {
+   "count": 2,
+   "people": [
+    "r-harpreet"
+   ],
+   "by_company": {
+    "R": 2
+   },
+   "field": 2,
+   "keyword": 0
+  },
+  "workspace-create": {
+   "count": 2,
+   "people": [
+    "g-aigerim",
+    "m-lan"
+   ],
+   "by_company": {
+    "G": 1,
+    "M": 1
+   },
+   "field": 2,
+   "keyword": 0
+  },
+  "workspace-invite": {
+   "count": 1,
+   "people": [
+    "w-yijun"
+   ],
+   "by_company": {
+    "W": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "workspace-members": {
+   "count": 2,
+   "people": [
+    "o-sokha",
+    "r-harpreet"
+   ],
+   "by_company": {
+    "O": 1,
+    "R": 1
+   },
+   "field": 2,
+   "keyword": 0
+  },
+  "workspace-owner": {
+   "count": 1,
+   "people": [
+    "w-yijun"
+   ],
+   "by_company": {
+    "W": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "workspace-ownership": {
+   "count": 1,
+   "people": [
+    "m-stefan"
+   ],
+   "by_company": {
+    "M": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "workspace-rename": {
+   "count": 1,
+   "people": [
+    "a-nusrat"
+   ],
+   "by_company": {
+    "A": 1
+   },
+   "field": 1,
+   "keyword": 0
+  },
+  "workspace-settings": {
+   "count": 4,
+   "people": [
+    "i-camille",
+    "k-yael",
+    "n-nurul",
+    "w-yijun"
+   ],
+   "by_company": {
+    "I": 1,
+    "K": 1,
+    "N": 1,
+    "W": 1
+   },
+   "field": 4,
+   "keyword": 0
+  },
+  "zip-import": {
+   "count": 1,
+   "people": [
+    "c-elvin"
+   ],
+   "by_company": {
+    "C": 1
+   },
+   "field": 1,
+   "keyword": 0
+  }
+ },
+ "what": {
+  "login": 16,
+  "agent": 32,
+  "i18n": 118,
+  "setup": 55,
+  "create": 166,
+  "publish": 40,
+  "incident": 58,
+  "join": 94,
+  "defect": 56,
+  "invite": 46,
+  "ask": 355,
+  "other": 430,
+  "answer": 1195,
+  "form": 80,
+  "reply": 321,
+  "comment": 172,
+  "decision": 163,
+  "permission": 28,
+  "share": 42,
+  "notify": 65,
+  "search": 67,
+  "edit": 481,
+  "vote": 90,
+  "chat": 134,
+  "mention": 119,
+  "approve": 80,
+  "download": 34,
+  "import": 6,
+  "pay": 9,
+  "refused": 13,
+  "upload": 64,
+  "delete": 4,
+  "fix": 4,
+  "update": 2,
+  "check": 6,
+  "write": 14,
+  "export": 2,
+  "confirm": 2,
+  "close": 1,
+  "interview": 2,
+  "note": 2,
+  "pass_on": 3,
+  "journal": 2,
+  "restart": 1,
+  "record": 6,
+  "post": 1,
+  "public_page": 2,
+  "read": 21,
+  "day_end": 1,
+  "report": 1,
+  "wake": 1,
+  "money": 1,
+  "end": 1
+ },
+ "via": {
+  "screen": 2167,
+  "agent": 1685,
+  "chat": 270,
+  "script": 103,
+  "phone": 384,
+  "tablet": 100
+ },
+ "by": {
+  "사람": 3277,
+  "에이전트": 1432
+ },
+ "ok_false": 177,
+ "per_person": {
+  "a-nusrat": {
+   "first-setup": 1,
+   "agent-connect-code-exchange": 2,
+   "what:agent": 2,
+   "workspace-rename": 1,
+   "audit-log": 1,
+   "private-page": 1,
+   "database:created": 1,
+   "database": 3,
+   "publish-site": 3,
+   "what:publish": 2,
+   "form:created": 2,
+   "form": 6,
+   "guest-invite": 2,
+   "what:join": 4,
+   "guest": 1,
+   "guest-invite-link": 4,
+   "what:invite": 2,
+   "what:ask": 11,
+   "what:answer": 27,
+   "public-form": 1,
+   "what:form": 1,
+   "what:reply": 2,
+   "what:comment": 4,
+   "what:decision": 2,
+   "export": 4,
+   "rollup": 1,
+   "version-history": 1,
+   "form:submitted": 1,
+   "request-access": 2,
+   "what:permission": 1,
+   "what:share": 1,
+   "publish-web": 1
+  },
+  "b-kyaw": {
+   "invite-join": 1,
+   "what:join": 1,
+   "private-page": 1,
+   "agent-connect-dialog": 1,
+   "what:search": 6,
+   "subpage": 1,
+   "page-comment-mention": 1,
+   "what:ask": 6,
+   "what:reply": 3,
+   "guest": 2,
+   "what:answer": 13,
+   "what:vote": 2,
+   "what:decision": 5,
+   "database-view": 2,
+   "what:mention": 1,
+   "file-preview": 1,
+   "what:approve": 3,
+   "page-comment": 1,
+   "database": 1,
+   "file-download": 1,
+   "what:download": 1,
+   "database-property": 1
+  },
+  "b-misaki": {
+   "first-setup": 1,
+   "agent-connect": 1,
+   "what:agent": 1,
+   "member-invite": 2,
+   "what:invite": 5,
+   "audit-log": 1,
+   "private-page": 1,
+   "publish-site": 2,
+   "what:publish": 1,
+   "form:created": 1,
+   "form-share": 1,
+   "form": 2,
+   "what:form": 1,
+   "guest-invite": 3,
+   "database:created": 1,
+   "database": 1,
+   "page-share": 1,
+   "what:share": 2,
+   "database-import": 1,
+   "what:import": 1,
+   "what:answer": 32,
+   "what:ask": 5,
+   "decision-record": 2,
+   "what:vote": 2,
+   "what:comment": 7,
+   "publish-web": 1,
+   "what:search": 1,
+   "what:permission": 3,
+   "two-person-approval": 3,
+   "what:approve": 5,
+   "what:download": 4,
+   "payment-check": 2,
+   "what:decision": 3,
+   "read-log": 2,
+   "move-page": 1,
+   "guest": 1,
+   "guest-share": 1,
+   "format-change": 1,
+   "export": 1
+  },
+  "b-rafael": {
+   "public-site": 1,
+   "publish-web": 4,
+   "invite-link": 1,
+   "what:join": 2,
+   "agent-device-code": 2,
+   "private-page": 1,
+   "database:created": 2,
+   "database": 2,
+   "share-workspace": 1,
+   "what:share": 4,
+   "guest-invite": 2,
+   "what:invite": 4,
+   "guest": 19,
+   "guest-share": 4,
+   "what:reply": 15,
+   "what:answer": 85,
+   "decision-record": 1,
+   "what:decision": 5,
+   "what:ask": 29,
+   "what:vote": 2,
+   "form:created": 1,
+   "form": 5,
+   "public-form": 1,
+   "what:form": 1,
+   "form:submitted": 1,
+   "what:comment": 6,
+   "what:permission": 4,
+   "export": 3,
+   "permission": 1,
+   "what:download": 4,
+   "what:approve": 2,
+   "version-history": 1,
+   "what:search": 1,
+   "move-page": 2,
+   "share": 1
+  },
+  "c-elvin": {
+   "publish-web": 1,
+   "public-site": 1,
+   "what:search": 4,
+   "invite-link": 1,
+   "what:join": 7,
+   "guest-invite": 5,
+   "agent-code-exchange": 1,
+   "private-page": 1,
+   "teamspace-join": 1,
+   "what:mention": 9,
+   "comment-mention": 1,
+   "what:ask": 23,
+   "export": 9,
+   "what:download": 2,
+   "zip-import": 1,
+   "what:import": 1,
+   "page-share": 1,
+   "what:share": 4,
+   "database-create": 1,
+   "what:vote": 9,
+   "what:reply": 17,
+   "database": 2,
+   "what:decision": 5,
+   "page-columns-toggles-toc": 1,
+   "what:answer": 30,
+   "form": 6,
+   "form:created": 4,
+   "public-form": 3,
+   "what:form": 3,
+   "file-upload": 1,
+   "what:upload": 6,
+   "comment-attachments": 4,
+   "share-general-access": 1,
+   "guest-invite-link": 5,
+   "discussion-resolve": 1,
+   "guest": 4,
+   "what:approve": 3,
+   "hearing": 1,
+   "what:invite": 1,
+   "what:permission": 1,
+   "todo-blocks": 1
+  },
+  "c-johan": {
+   "public-site": 1,
+   "invite-link": 1,
+   "what:join": 6,
+   "private-page": 2,
+   "agent-connect": 1,
+   "invite-request": 1,
+   "what:permission": 3,
+   "invite-by-name": 2,
+   "what:invite": 1,
+   "teamspace": 1,
+   "publish-site": 1,
+   "what:publish": 3,
+   "site-address": 1,
+   "agent-approval": 1,
+   "what:approve": 12,
+   "guest-invite": 5,
+   "comment-mention": 1,
+   "what:reply": 8,
+   "what:answer": 27,
+   "table": 1,
+   "database-select": 7,
+   "what:vote": 6,
+   "what:ask": 9,
+   "database-row": 2,
+   "what:mention": 9,
+   "form": 19,
+   "publish-web": 3,
+   "move-page": 1,
+   "what:share": 2,
+   "what:comment": 5,
+   "database-property": 1,
+   "search": 1,
+   "what:search": 2,
+   "guest": 3,
+   "what:decision": 2,
+   "form:created": 2,
+   "teamspace-private": 1,
+   "comment-attachment": 5,
+   "what:upload": 5,
+   "export-pdf": 1,
+   "export": 1,
+   "form:submitted": 3,
+   "what:form": 1,
+   "form:failed": 1,
+   "file-download": 1,
+   "hearing": 1,
+   "access-request": 1
+  },
+  "c-nadia": {
+   "public-site": 1,
+   "form": 53,
+   "invite-link": 1,
+   "what:join": 5,
+   "private-page": 1,
+   "file-block": 1,
+   "what:upload": 6,
+   "mention-invite": 1,
+   "what:share": 2,
+   "export": 1,
+   "what:comment": 6,
+   "what:ask": 15,
+   "agent-device-code": 2,
+   "what:agent": 2,
+   "what:answer": 62,
+   "what:reply": 31,
+   "database-select": 1,
+   "what:vote": 9,
+   "what:decision": 2,
+   "form:created": 32,
+   "public-form": 22,
+   "what:form": 31,
+   "database-files": 1,
+   "database": 1,
+   "guest-invite": 3,
+   "database-schema": 1,
+   "what:mention": 4,
+   "public-form-upload": 1,
+   "guest": 3,
+   "what:publish": 1,
+   "form:submitted": 1,
+   "comment-attachments": 1,
+   "guest-invite-link": 2,
+   "what:invite": 1
+  },
+  "f-dimitris": {
+   "public-site": 2,
+   "publish-web": 1,
+   "invite-join": 2,
+   "what:join": 2,
+   "home-my-tasks": 2,
+   "agent-code-exchange": 2,
+   "what:agent": 2,
+   "private-page": 1,
+   "database-row": 1,
+   "inbox": 1,
+   "what:answer": 20,
+   "comment-mention": 5,
+   "what:reply": 1,
+   "form": 1,
+   "what:search": 3,
+   "what:ask": 3,
+   "what:mention": 9,
+   "agent-sql": 1,
+   "database": 1,
+   "database-comments": 1,
+   "what:decision": 6,
+   "what:comment": 6,
+   "export": 2,
+   "what:download": 2,
+   "status-option": 1
+  },
+  "f-henrik": {
+   "invite-join": 1,
+   "what:join": 3,
+   "agent-connect-code": 2,
+   "private-page": 1,
+   "database-rows-bulk": 2,
+   "what:import": 2,
+   "page-comment": 1,
+   "what:comment": 15,
+   "mention": 1,
+   "what:mention": 3,
+   "public-form": 1,
+   "what:ask": 26,
+   "form:created": 2,
+   "form": 16,
+   "what:form": 1,
+   "form:failed": 2,
+   "guest-invite": 2,
+   "what:answer": 79,
+   "guest": 3,
+   "move-page": 1,
+   "what:reply": 14,
+   "form:submitted": 2,
+   "database-relation": 1,
+   "rollup": 6,
+   "database": 1,
+   "file-download": 2,
+   "what:download": 2,
+   "guest-view-only": 1,
+   "export": 13,
+   "what:approve": 7,
+   "formula": 1,
+   "column-description": 1,
+   "file-upload": 4,
+   "what:upload": 6,
+   "sql": 2,
+   "db-row-file-upload": 1,
+   "what:export": 1
+  },
+  "f-ingrid": {
+   "invite-join": 1,
+   "what:join": 4,
+   "language-pick": 1,
+   "private-page": 1,
+   "owner-transfer": 1,
+   "what:permission": 2,
+   "member-role": 1,
+   "guest": 9,
+   "what:ask": 19,
+   "agent-code-exchange": 1,
+   "agent-create-page": 1,
+   "agent-create-database": 1,
+   "share-workspace": 1,
+   "what:share": 4,
+   "decision-log": 4,
+   "guest-share": 2,
+   "what:answer": 65,
+   "what:reply": 20,
+   "publish-web": 1,
+   "what:search": 2,
+   "share-linked-closed": 1,
+   "what:decision": 20,
+   "what:approve": 10,
+   "linked-view-filter": 1,
+   "comment-mention-guest": 1,
+   "form": 4,
+   "form:submitted": 1,
+   "guest-invite": 3,
+   "what:comment": 7,
+   "sub-page-table": 1,
+   "customize-page-discussions": 1,
+   "formula": 2,
+   "vote-by-comment": 3,
+   "what:vote": 2,
+   "agent-fill-check": 1,
+   "two-approver-payment": 1,
+   "guest-comment": 1,
+   "export": 2,
+   "database": 1
+  },
+  "f-layla": {
+   "invite-join": 1,
+   "what:join": 2,
+   "agent-code-exchange": 1,
+   "what:agent": 7,
+   "private-page": 1,
+   "audit-log-settings": 1,
+   "server-admin-role": 1,
+   "what:permission": 3,
+   "disable-account": 1,
+   "what:decision": 4,
+   "form:created": 4,
+   "form": 16,
+   "public-form": 3,
+   "what:form": 2,
+   "member-invite": 2,
+   "what:invite": 7,
+   "database:created": 1,
+   "database": 2,
+   "unique-id": 1,
+   "guest-invite-link": 5,
+   "page-share": 1,
+   "what:share": 2,
+   "public-site": 1,
+   "what:publish": 2,
+   "guest": 5,
+   "guest-share": 2,
+   "what:reply": 24,
+   "what:answer": 65,
+   "what:ask": 10,
+   "agent-script": 6,
+   "form-editor": 2,
+   "guest-link-join": 1,
+   "legal-hold": 2,
+   "what:comment": 32,
+   "contact-form": 1,
+   "publish-web": 3,
+   "form-view": 2,
+   "file-upload": 10,
+   "what:search": 1,
+   "what:upload": 9
+  },
+  "f-oksana": {
+   "invite-join": 1,
+   "what:join": 2,
+   "home-tasks": 1,
+   "database-row": 1,
+   "database": 1,
+   "what:reply": 2,
+   "what:ask": 4,
+   "private-page": 1,
+   "person-property": 1,
+   "what:answer": 12,
+   "guest-invite": 1,
+   "agent-code-exchange": 1,
+   "what:comment": 10,
+   "file-download": 1,
+   "db-update-properties": 1
+  },
+  "f-selin": {
+   "invite-join": 1,
+   "what:join": 2,
+   "language-pick": 1,
+   "private-page": 1,
+   "file-block": 1,
+   "what:upload": 2,
+   "database-row": 1,
+   "database-properties": 3,
+   "inbox": 1,
+   "what:answer": 13,
+   "page-comment": 1,
+   "what:reply": 10,
+   "what:decision": 9,
+   "mention": 1,
+   "what:mention": 6,
+   "subpage": 1,
+   "image-block": 1,
+   "what:ask": 7,
+   "row-page": 1,
+   "assessment": 17,
+   "form": 2,
+   "form:failed": 1,
+   "guest-page": 2,
+   "what:search": 1,
+   "move-page": 1,
+   "comment-thread": 1,
+   "guest-invite": 1,
+   "approval": 12,
+   "what:approve": 11,
+   "decision-log": 2,
+   "photo-compare": 1,
+   "audit": 1,
+   "what:comment": 1,
+   "reassign": 1,
+   "payment-check": 1
+  },
+  "g-aigerim": {
+   "first-setup": 1,
+   "agent-connect-code-exchange": 1,
+   "form": 9,
+   "workspace-create": 1,
+   "invite-link": 2,
+   "what:invite": 7,
+   "audit-read-log": 1,
+   "private-page": 1,
+   "teamspace-pages": 1,
+   "database-create-import": 1,
+   "form:created": 3,
+   "public-form": 1,
+   "what:form": 2,
+   "database": 4,
+   "publish-site": 1,
+   "what:publish": 7,
+   "role-owner-transfer": 1,
+   "what:permission": 1,
+   "agent-approval": 1,
+   "what:agent": 1,
+   "page-share-people": 1,
+   "what:share": 4,
+   "what:mention": 3,
+   "public-form-submit": 2,
+   "what:ask": 4,
+   "guest-invite-join": 1,
+   "what:join": 2,
+   "what:answer": 21,
+   "guest-share": 3,
+   "guest": 9,
+   "publish-web": 6,
+   "what:search": 5,
+   "what:reply": 8,
+   "decision-record": 3,
+   "what:decision": 6,
+   "guest-invite-email": 5,
+   "formula-column": 1,
+   "form:failed": 1,
+   "database-guest-share": 2,
+   "database-description": 1,
+   "formula": 1,
+   "what:comment": 2,
+   "mention-guest": 1,
+   "hearing-by-comments": 1,
+   "version-history": 1,
+   "agent-update-content": 1,
+   "move-page-into-site": 1,
+   "todo-checklist": 1
+  },
+  "g-maarten": {
+   "publish-web": 2,
+   "invite-join": 1,
+   "what:join": 4,
+   "language-pick": 1,
+   "private-page": 1,
+   "agent-connect-code": 2,
+   "guest-invite": 2,
+   "guest": 3,
+   "guest-share": 1,
+   "page-comment-mention": 1,
+   "what:ask": 8,
+   "what:answer": 33,
+   "what:mention": 1,
+   "form": 3,
+   "database-row": 1,
+   "what:reply": 1,
+   "what:comment": 2,
+   "comments-panel": 1,
+   "table-edit": 1,
+   "what:decision": 3,
+   "what:approve": 2,
+   "what:vote": 13,
+   "share-page": 1,
+   "what:share": 1,
+   "agent-read-comments": 1,
+   "editor-select-all": 1,
+   "public-site": 1,
+   "what:publish": 1
+  },
+  "i-camille": {
+   "first-setup": 1,
+   "agent-connect": 1,
+   "what:agent": 2,
+   "workspace-settings": 1,
+   "audit-log": 1,
+   "member-invite": 1,
+   "what:invite": 2,
+   "private-page": 1,
+   "teamspace": 1,
+   "database:created": 2,
+   "database": 2,
+   "form-web": 2,
+   "what:publish": 3,
+   "form:created": 1,
+   "form": 2,
+   "agent-approval": 1,
+   "publish-site": 2,
+   "what:decision": 6,
+   "form-submit": 1,
+   "what:ask": 8,
+   "comment": 12,
+   "what:answer": 65,
+   "guest-join": 2,
+   "what:join": 2,
+   "mention": 1,
+   "form-responses": 2,
+   "share-guest": 9,
+   "what:share": 9,
+   "file-block": 1,
+   "what:upload": 1,
+   "guest": 22,
+   "what:reply": 5,
+   "share-role": 1,
+   "what:permission": 1,
+   "what:mention": 4,
+   "unique-id": 1,
+   "db-automation": 1,
+   "page-notifications": 2,
+   "file-download": 1,
+   "what:download": 1
+  },
+  "i-lorenzo": {
+   "publish-web": 1,
+   "public-site": 2,
+   "invite-join": 1,
+   "what:join": 2,
+   "private-page": 1,
+   "agent-code-exchange": 1,
+   "teamspace-join": 1,
+   "page": 1,
+   "mention": 1,
+   "what:ask": 11,
+   "what:answer": 52,
+   "agent-update-page": 1,
+   "what:reply": 26,
+   "db-schema-ddl": 1,
+   "database": 7,
+   "what:search": 6,
+   "what:mention": 6,
+   "decision-log-row": 1,
+   "what:decision": 15,
+   "guest": 17,
+   "what:approve": 6,
+   "guest-page-comment": 1,
+   "comment-attachment": 3,
+   "what:download": 3,
+   "form": 2,
+   "formula": 1,
+   "page-verification": 1,
+   "create-database": 1
+  },
+  "i-shirin": {
+   "publish-web": 2,
+   "invite-join": 1,
+   "what:join": 3,
+   "private-page": 1,
+   "agent-code-exchange": 1,
+   "teamspace-join": 1,
+   "block-comment": 1,
+   "what:answer": 35,
+   "what:mention": 11,
+   "database": 2,
+   "what:search": 6,
+   "file-download": 1,
+   "what:download": 12,
+   "what:reply": 14,
+   "what:ask": 10,
+   "guest": 33,
+   "form:created": 2,
+   "form": 6,
+   "public-form": 2,
+   "what:form": 2,
+   "guest-page": 1,
+   "share-guest": 1,
+   "what:share": 1,
+   "what:invite": 1,
+   "filter": 1,
+   "guest-join": 1
+  },
+  "k-musa": {
+   "first-run": 1,
+   "invite-join": 1,
+   "what:join": 5,
+   "private-page": 1,
+   "guest-invite": 4,
+   "what:invite": 3,
+   "agent-key": 4,
+   "form": 25,
+   "publish-web": 3,
+   "what:search": 3,
+   "what:reply": 30,
+   "what:answer": 90,
+   "guest": 7,
+   "form:created": 4,
+   "public-form": 3,
+   "what:form": 4,
+   "what:ask": 15,
+   "form:submitted": 3,
+   "login-with-ai": 1,
+   "what:comment": 19,
+   "guest-join": 4,
+   "template": 1,
+   "what:approve": 5,
+   "what:decision": 19,
+   "decision-log": 1,
+   "sign-on-page": 3,
+   "what:upload": 9,
+   "export": 6,
+   "export-pdf": 5,
+   "what:export": 1,
+   "comment-attachment": 3,
+   "form:failed": 1,
+   "file-download": 1,
+   "what:download": 1,
+   "agent-file-upload": 5,
+   "markdown-list": 1,
+   "guest-permissions": 1,
+   "sql-query": 1,
+   "what:vote": 1
+  },
+  "k-yael": {
+   "first-setup": 1,
+   "agent-connect": 1,
+   "what:agent": 1,
+   "workspace-settings": 1,
+   "member-invite": 1,
+   "what:invite": 2,
+   "private-page": 1,
+   "audit-retention": 1,
+   "database:created": 1,
+   "database": 4,
+   "form": 8,
+   "form:failed": 3,
+   "login-with-ai": 1,
+   "form-share": 1,
+   "publish-site": 2,
+   "what:publish": 9,
+   "what:mention": 9,
+   "what:ask": 13,
+   "form:created": 3,
+   "what:form": 3,
+   "what:answer": 42,
+   "what:reply": 17,
+   "timeline-view": 1,
+   "publish-web": 12,
+   "what:search": 3,
+   "what:comment": 14,
+   "form-submit": 2,
+   "guest-join": 3,
+   "what:join": 3,
+   "mention": 3,
+   "guest": 2,
+   "comments": 1,
+   "export": 4,
+   "file-upload": 2,
+   "what:upload": 3,
+   "comment-attachment": 1,
+   "guest-link": 1,
+   "decision-record": 2,
+   "what:vote": 1,
+   "what:decision": 1
+  },
+  "m-lan": {
+   "first-setup": 1,
+   "agent-connect-code": 3,
+   "what:agent": 9,
+   "workspace-create": 1,
+   "invite-link": 1,
+   "what:invite": 2,
+   "owner-transfer": 2,
+   "what:permission": 2,
+   "audit-read-log": 1,
+   "private-page": 1,
+   "teamspace": 1,
+   "database:created": 1,
+   "database": 3,
+   "form": 29,
+   "what:join": 6,
+   "public-site": 1,
+   "what:publish": 1,
+   "form:created": 11,
+   "form-builder": 1,
+   "what:form": 10,
+   "what:mention": 4,
+   "guest-invite": 5,
+   "what:ask": 23,
+   "file-upload": 1,
+   "what:upload": 5,
+   "what:reply": 22,
+   "decision-log": 1,
+   "what:decision": 9,
+   "what:answer": 53,
+   "form:failed": 6,
+   "what:vote": 6,
+   "guest": 10,
+   "page-share-email": 2,
+   "comment-attachment": 1,
+   "database-automation": 1,
+   "automation": 1,
+   "what:share": 1,
+   "template": 1
+  },
+  "m-stefan": {
+   "public-site": 1,
+   "publish-web": 5,
+   "invite-join": 1,
+   "what:join": 5,
+   "onboarding-language": 1,
+   "private-page": 1,
+   "agent-connect-code": 1,
+   "workspace-ownership": 1,
+   "what:permission": 1,
+   "what:mention": 5,
+   "db-query": 1,
+   "what:search": 3,
+   "page-comment": 1,
+   "what:comment": 14,
+   "what:ask": 13,
+   "public-form": 3,
+   "form": 8,
+   "what:answer": 71,
+   "row-comment": 1,
+   "what:vote": 8,
+   "guest-invite": 4,
+   "db-row-sidepeek": 1,
+   "database": 2,
+   "decision-log": 6,
+   "what:decision": 8,
+   "file-download": 1,
+   "what:download": 2,
+   "form:created": 3,
+   "public-form-upload": 1,
+   "what:form": 3,
+   "agent-connect-guest": 1,
+   "guest": 4,
+   "guest-mention": 1,
+   "private-page-table": 1,
+   "public-site-mobile": 1,
+   "what:reply": 5,
+   "what:approve": 7,
+   "export": 1,
+   "comment-attachment": 4,
+   "what:upload": 2,
+   "sub-page": 1,
+   "version-history": 3,
+   "read-log": 1,
+   "sign-by-comment": 1
+  },
+  "m-yutong": {
+   "publish-web": 7,
+   "first-run-setup": 1,
+   "invite-join": 1,
+   "what:join": 4,
+   "private-page": 1,
+   "teamspace": 1,
+   "comment-mention": 1,
+   "what:mention": 6,
+   "public-site": 2,
+   "database-properties": 1,
+   "what:vote": 9,
+   "csv-import": 2,
+   "what:import": 1,
+   "guest": 7,
+   "what:ask": 7,
+   "database": 1,
+   "gallery-view": 1,
+   "what:publish": 1,
+   "what:answer": 7,
+   "what:reply": 5,
+   "formula": 1,
+   "what:decision": 4,
+   "file-upload": 1,
+   "what:upload": 3,
+   "comment-attachment": 1,
+   "form:created": 1,
+   "form": 3,
+   "public-form": 1,
+   "what:form": 1,
+   "form:submitted": 1,
+   "guest-invite": 2,
+   "what:comment": 3,
+   "what:approve": 1,
+   "resolve-comments": 1,
+   "toc-toggle-cover": 1
+  },
+  "n-nurul": {
+   "first-setup": 1,
+   "agent-connect": 2,
+   "what:agent": 1,
+   "workspace-settings": 1,
+   "audit-log": 1,
+   "private-page": 1,
+   "database:created": 1,
+   "database": 2,
+   "form:created": 2,
+   "form-share": 1,
+   "form": 15,
+   "what:form": 1,
+   "publish-site": 3,
+   "what:publish": 2,
+   "public-form": 7,
+   "publish-web": 6,
+   "share-invite": 2,
+   "what:ask": 13,
+   "form:failed": 3,
+   "guest-invite": 4,
+   "what:join": 3,
+   "what:answer": 19,
+   "what:mention": 9,
+   "guest": 9,
+   "form:submitted": 3,
+   "form-response": 1,
+   "what:share": 1,
+   "what:invite": 1,
+   "server-settings": 1,
+   "what:decision": 1
+  },
+  "o-sokha": {
+   "first-run-setup": 1,
+   "language-picker": 2,
+   "public-site": 1,
+   "what:search": 12,
+   "invite-only-signup": 1,
+   "invite-join": 1,
+   "what:join": 3,
+   "home-my-tasks": 1,
+   "private-page": 1,
+   "form-choice": 1,
+   "form:created": 4,
+   "form": 9,
+   "form-public-link": 1,
+   "site-embedded-form": 1,
+   "move-page": 1,
+   "site-publish": 3,
+   "what:publish": 2,
+   "page-guest-invite": 2,
+   "what:answer": 20,
+   "workspace-members": 1,
+   "what:permission": 2,
+   "page": 4,
+   "page-comment": 7,
+   "what:comment": 12,
+   "mention": 1,
+   "what:mention": 3,
+   "public-form": 3,
+   "what:form": 3,
+   "form:submitted": 1,
+   "what:ask": 13,
+   "guest-invite-link": 2,
+   "what:invite": 2,
+   "guest": 13,
+   "comment-mention": 1,
+   "what:reply": 4,
+   "comment-reply": 1,
+   "discussions-panel": 1,
+   "row-comment-vote": 6,
+   "what:vote": 6,
+   "what:decision": 4,
+   "automation-notify": 1,
+   "form-notify": 1,
+   "export": 1,
+   "row-comment": 1,
+   "request-access": 1
+  },
+  "r-harpreet": {
+   "public-site": 2,
+   "invite-join": 1,
+   "what:join": 4,
+   "agent-device-code": 1,
+   "what:agent": 2,
+   "private-page": 1,
+   "guest-invite": 3,
+   "page-comment-mention": 1,
+   "what:ask": 14,
+   "agent-device-code-guest": 2,
+   "publish-web": 7,
+   "what:answer": 40,
+   "workspace-members": 1,
+   "what:permission": 1,
+   "guest": 2,
+   "inline-comment": 2,
+   "database-row": 2,
+   "what:mention": 1,
+   "comment-mentions": 1,
+   "form:created": 3,
+   "form": 8,
+   "public-form": 2,
+   "what:form": 2,
+   "form:submitted": 2,
+   "add-device": 2,
+   "page-comments-mobile": 2,
+   "what:approve": 2,
+   "what:comment": 5,
+   "decision-record": 3,
+   "vote-by-row-comment": 2,
+   "what:vote": 13,
+   "what:decision": 2,
+   "callout": 1,
+   "form:failed": 2,
+   "request-access": 1
+  },
+  "v-nikola": {
+   "publish-web": 3,
+   "invite-join": 2,
+   "what:join": 2,
+   "agent-connect": 1,
+   "private-page": 1,
+   "publish-site": 1,
+   "what:publish": 2,
+   "form-view": 1,
+   "public-form": 1,
+   "database": 1,
+   "file-upload": 1,
+   "what:upload": 3,
+   "what:answer": 37,
+   "form:created": 2,
+   "form": 8,
+   "form-submit-upload": 1,
+   "what:form": 2,
+   "form:submitted": 1,
+   "what:ask": 12,
+   "owner-transfer": 1,
+   "what:permission": 1,
+   "public-form-submit": 1,
+   "guest": 7,
+   "guest-invite-link": 3,
+   "what:invite": 2,
+   "what:reply": 7,
+   "what:decision": 4,
+   "mobile-view": 1,
+   "file-attachment": 1,
+   "share-guest": 1,
+   "what:share": 1,
+   "what:approve": 1
+  },
+  "v-rohit": {
+   "public-site": 2,
+   "form": 11,
+   "publish-web": 4,
+   "invite-join": 1,
+   "what:join": 3,
+   "private-page": 1,
+   "agent-code-exchange": 1,
+   "what:agent": 1,
+   "share-workspace": 1,
+   "page-tree": 1,
+   "what:mention": 4,
+   "what:ask": 15,
+   "what:answer": 45,
+   "what:reply": 16,
+   "form:created": 4,
+   "public-form": 3,
+   "what:form": 4,
+   "form-file-upload": 2,
+   "guest-page": 2,
+   "guest": 13,
+   "what:upload": 4,
+   "what:decision": 5,
+   "comment-attachment": 5,
+   "what:vote": 1,
+   "decision-record": 2,
+   "page-inherit-share": 1,
+   "what:approve": 3,
+   "table-edit": 1,
+   "what:comment": 1,
+   "share-guest-comment": 1,
+   "what:share": 1,
+   "payment-instruction": 1
+  },
+  "w-jure": {
+   "publish-web": 9,
+   "invite-join": 1,
+   "what:join": 3,
+   "private-page": 1,
+   "agent-code-exchange": 1,
+   "what:search": 8,
+   "agent-update-content": 1,
+   "what:answer": 22,
+   "comment-reply": 1,
+   "what:reply": 9,
+   "what:ask": 1,
+   "form": 1,
+   "guest": 21,
+   "what:decision": 11,
+   "guest-page-mention": 1,
+   "database": 4,
+   "what:mention": 2,
+   "guest-share": 2,
+   "what:publish": 1
+  },
+  "w-yijun": {
+   "first-setup": 2,
+   "agent-connect-code": 1,
+   "what:agent": 1,
+   "workspace-settings": 1,
+   "audit-log": 1,
+   "private-page": 1,
+   "workspace-invite": 1,
+   "what:invite": 3,
+   "teamspace": 1,
+   "database": 2,
+   "what:import": 1,
+   "chart-view": 1,
+   "form:created": 5,
+   "form": 6,
+   "publish-site": 4,
+   "what:publish": 2,
+   "workspace-owner": 1,
+   "what:permission": 2,
+   "what:share": 2,
+   "what:mention": 10,
+   "what:ask": 8,
+   "publish-web": 4,
+   "what:answer": 13,
+   "form:failed": 1,
+   "linked-view": 1,
+   "what:form": 2,
+   "guest-invite": 2,
+   "guest": 10,
+   "what:comment": 1,
+   "what:decision": 2,
+   "what:reply": 5,
+   "page-share": 1,
+   "mention-guest": 1,
+   "file-upload": 1,
+   "page-lock": 1,
+   "database-lock": 3,
+   "version-history": 1,
+   "guest-share": 1
+  }
+ }
+}

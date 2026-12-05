@@ -1,0 +1,8 @@
+time_cet,event
+2026-12-04 01:40,storm closure procedure started
+2026-12-04 01:52,close command gate 3 (Kering 3)
+2026-12-04 01:53,sensor fault: position sensor S3-2 no signal
+2026-12-04 02:05,"operator on site, manual mode requested"
+2026-12-04 02:33,gate 3 closed (manual)
+2026-12-04 02:50,OH-3 peak NAP +3.42 m
+2026-12-04 07:10,gate 3 opened

@@ -1,0 +1,57 @@
+kind,page,principal_type,principal,role,by,created KST,note
+page_permission,Herstelfonds Oosthaven — Oosthaven Recovery Fund,email,f-ingrid@herstelfonds.example,full_access,Fund setup account,2026-12-05 12:43:33,2026-12-05 12:43:33
+page_permission,Herstelfonds Oosthaven — Oosthaven Recovery Fund,email,f-layla@herstelfonds.example,full_access,Fund setup account,2026-12-05 12:43:33,2026-12-05 12:43:33
+page_permission,Intake (internal),email,f-ingrid@herstelfonds.example,full_access,Fund setup account,2026-12-05 12:43:33,2026-12-05 12:43:33
+page_permission,Intake (internal),email,f-layla@herstelfonds.example,full_access,Fund setup account,2026-12-05 12:43:33,2026-12-05 12:43:33
+page_permission,Intake (internal),workspace,v31f1d00ztgplcp,edit,Layla Haddad (f-layla),2026-12-05 12:47:12,2026-12-05 12:47:30
+page_permission,Fund — how we work (rules),workspace,v31f1d00ztgplcp,edit,Ingrid Solbakken (f-ingrid),2026-12-05 12:48:35,2026-12-05 12:48:40
+page_permission,Allocation committee — meetings and decisions,workspace,v31f1d00ztgplcp,edit,Ingrid Solbakken (f-ingrid),2026-12-05 12:49:33,2026-12-05 12:49:34
+page_permission,Allocation committee — fund room,user,Maarten Verbeek (g-maarten),comment,Layla Haddad (f-layla),2026-12-05 12:49:45,2026-12-05 12:49:45
+page_permission,Allocation committee — fund room,user,Harpreet Kaur Sandhu (r-harpreet),comment,Layla Haddad (f-layla),2026-12-05 12:50:58,2026-12-05 12:50:58
+page_permission,Allocation committee — fund room,workspace,v31f1d00ztgplcp,full_access,Layla Haddad (f-layla),2026-12-05 12:51:18,2026-12-05 12:51:18
+page_permission,Allocation committee — fund room,user,Nusrat Jahan (Rekenkamer),comment,Layla Haddad (f-layla),2026-12-05 12:52:29,2026-12-05 13:03:07
+page_permission,Intake (internal),user,Nusrat Jahan (Rekenkamer),comment,Layla Haddad (f-layla),2026-12-05 12:52:29,2026-12-05 13:02:54
+page_permission,Allocation committee — meetings and decisions,user,Maarten Verbeek (g-maarten),comment,Ingrid Solbakken (f-ingrid),2026-12-05 12:57:06,2026-12-05 12:57:06
+page_permission,Allocation committee — meetings and decisions,user,Harpreet Kaur Sandhu (r-harpreet),comment,Ingrid Solbakken (f-ingrid),2026-12-05 12:57:06,2026-12-05 12:57:06
+page_permission,Allocation committee — meetings and decisions,user,Nusrat Jahan (Rekenkamer),comment,Ingrid Solbakken (f-ingrid),2026-12-05 12:57:20,2026-12-05 12:57:20
+page_permission,Fund — how we work (rules),user,Maarten Verbeek (g-maarten),comment,Ingrid Solbakken (f-ingrid),2026-12-05 12:58:05,2026-12-05 12:58:05
+page_permission,Fund — how we work (rules),user,Harpreet Kaur Sandhu (r-harpreet),comment,Ingrid Solbakken (f-ingrid),2026-12-05 12:58:05,2026-12-05 12:58:05
+page_permission,Fund — how we work (rules),user,Nusrat Jahan (Rekenkamer),comment,Ingrid Solbakken (f-ingrid),2026-12-05 12:58:05,2026-12-05 12:58:05
+page_permission,Conflict of interest register (R-6),user,Maarten Verbeek (g-maarten),edit,Ingrid Solbakken (f-ingrid),2026-12-05 12:59:03,2026-12-05 12:59:03
+page_permission,Conflict of interest register (R-6),user,Harpreet Kaur Sandhu (r-harpreet),edit,Ingrid Solbakken (f-ingrid),2026-12-05 12:59:03,2026-12-05 12:59:03
+page_permission,Allocation committee — fund room,user,Chea Sokha (o-sokha),comment,Layla Haddad (f-layla),2026-12-05 13:04:42,2026-12-05 13:04:42
+page_permission,Payments — insurance check and payment order,user,Henrik Damgaard (f-henrik),full_access,Henrik Damgaard (f-henrik),2026-12-05 13:05:49,2026-12-05 13:05:49
+page_permission,Herstelfonds ↔ Ondernemers Oosthaven — your claims,workspace,v31f1d00ztgplcp,full_access,Layla Haddad (f-layla),2026-12-05 13:13:35,2026-12-05 13:13:35
+page_permission,Herstelfonds ↔ Vissers Coöperatie Oosthaven — your claims,workspace,v31f1d00ztgplcp,full_access,Layla Haddad (f-layla),2026-12-05 13:14:11,2026-12-05 13:14:11
+page_permission,Herstelfonds ↔ Ondernemers Oosthaven — your claims,user,Nguyễn Thị Lan (m-lan),comment,Layla Haddad (f-layla),2026-12-05 13:17:31,2026-12-05 13:17:31
+page_permission,Allocation committee — meetings and decisions,user,Chea Sokha (o-sokha),comment,Ingrid Solbakken (f-ingrid),2026-12-05 13:18:05,2026-12-05 13:18:05
+page_permission,Fund — how we work (rules),user,Chea Sokha (o-sokha),comment,Ingrid Solbakken (f-ingrid),2026-12-05 13:18:21,2026-12-05 13:18:21
+page_permission,Herstelfonds ↔ Veerdienst Marrenhaven — your claims,workspace,v31f1d00ztgplcp,full_access,Layla Haddad (f-layla),2026-12-05 13:19:00,2026-12-05 13:19:00
+page_permission,Conflict of interest register (R-6),user,Chea Sokha (o-sokha),edit,Ingrid Solbakken (f-ingrid),2026-12-05 13:19:06,2026-12-05 13:19:06
+page_permission,Herstelfonds ↔ Vissers Coöperatie Oosthaven — your claims,user,Nadia Qureshi (Vissers Coöperatie),comment,Layla Haddad (f-layla),2026-12-05 13:19:22,2026-12-05 13:19:22
+page_permission,Herstelfonds ↔ Vissers Coöperatie Oosthaven — your claims,user,Johan van der Merwe (c-johan),comment,Layla Haddad (f-layla),2026-12-05 13:21:59,2026-12-05 13:21:59
+page_permission,Herstelfonds ↔ Veerdienst Marrenhaven — your claims,user,Rohit Kesarwani (Veerdienst),comment,Layla Haddad (f-layla),2026-12-05 13:25:14,2026-12-05 13:25:14
+page_permission,"Items 2 + 3 — joint boats and red zone (assessment, Selin)",user,Selin Arıkan (f-selin),full_access,Selin Arıkan (f-selin),2026-12-05 13:35:35,2026-12-05 13:35:35
+page_permission,Herstelfonds ↔ Vissers Coöperatie Oosthaven — your claims,user,Elvin Məmmədov (c-elvin),comment,Layla Haddad (f-layla),2026-12-05 14:10:13,2026-12-05 14:10:13
+page_permission,Herstelfonds ↔ Ondernemers Oosthaven — your claims,user,Stefan Brandt (m-stefan),comment,Layla Haddad (f-layla),2026-12-05 14:35:27,2026-12-05 14:35:27
+page_permission,Herstelfonds ↔ Ondernemers Oosthaven — your claims,user,Zhou Yutong (Ondernemers Oosthaven board),comment,Layla Haddad (f-layla),2026-12-05 14:36:16,2026-12-05 14:36:16
+guest_link,Allocation committee — fund room,,,comment,Layla Haddad (f-layla),2026-12-05 12:49:11,
+guest_link,Allocation committee — fund room,,,comment,Layla Haddad (f-layla),2026-12-05 12:49:40,
+guest_link,Allocation committee — fund room,,,comment,Layla Haddad (f-layla),2026-12-05 12:49:56,
+guest_link,"Allocation committee — fund room, Intake (internal)",,,view,Layla Haddad (f-layla),2026-12-05 12:50:57,
+guest_link,Herstelfonds ↔ Ondernemers Oosthaven — your claims,,,comment,Layla Haddad (f-layla),2026-12-05 13:15:02,
+guest_link,Herstelfonds ↔ Vissers Coöperatie Oosthaven — your claims,,,comment,Layla Haddad (f-layla),2026-12-05 13:15:18,
+guest_link,Herstelfonds ↔ Vissers Coöperatie Oosthaven — your claims,,,comment,Layla Haddad (f-layla),2026-12-05 13:16:19,
+guest_link,Herstelfonds ↔ Veerdienst Marrenhaven — your claims,,,comment,Layla Haddad (f-layla),2026-12-05 13:19:08,
+guest_link,Herstelfonds ↔ Vissers Coöperatie Oosthaven — your claims,,,comment,Layla Haddad (f-layla),2026-12-05 14:08:40,
+guest_link,Herstelfonds ↔ Ondernemers Oosthaven — your claims,,,comment,Layla Haddad (f-layla),2026-12-05 14:34:32,
+guest_link,Herstelfonds ↔ Ondernemers Oosthaven — your claims,,,comment,Layla Haddad (f-layla),2026-12-05 14:34:43,
+guest_link,Herstelfonds ↔ Ondernemers Oosthaven — your claims,,,comment,Layla Haddad (f-layla),2026-12-05 14:35:10,
+public_share,Herstelfonds Oosthaven — Oosthaven Recovery Fund,,,view,,,enabled=1 web=0
+public_site,"{""id"": ""2VJuZUvCWvFQN0U"", ""workspace_id"": ""v31f1d00ztgplcp"", ""root_page_id"": ""eeb46f89-2678-4e7d-b3f0-3b7aa081bd70"", ""share_link_id"": ""Tjcsi0B0fitywfg"", ""slug"": ""herstelfonds"", ""published"": 1, ""revision"": 1, ""updated_at"": ""2026-12-05T02:12:52.759498943Z"", ""title"": ""Herstelfonds Oosthaven — Oosthaven",,,,,,
+workspace_invitation,Herstelfonds Oosthaven,,f-ingrid@herstelfonds.example,,,2026-12-05 11:12:55,joined
+workspace_invitation,Herstelfonds Oosthaven,,f-layla@herstelfonds.example,,,2026-12-05 11:12:55,joined
+workspace_invitation,Herstelfonds Oosthaven,,f-selin@herstelfonds.example,,,2026-12-05 12:46:34,joined
+workspace_invitation,Herstelfonds Oosthaven,,f-dimitris@herstelfonds.example,,,2026-12-05 12:46:34,joined
+workspace_invitation,Herstelfonds Oosthaven,,f-henrik@herstelfonds.example,,,2026-12-05 12:46:34,joined
+workspace_invitation,Herstelfonds Oosthaven,,f-oksana@herstelfonds.example,,,2026-12-05 13:40:22,joined

@@ -1,0 +1,21 @@
+# Journal — Ingrid Solbakken, director, Herstelfonds Oosthaven
+
+## Sun 6 Dec
+Took over the fund workspace from the setup account on my phone, made Layla co-owner, put my own notes on a private page. Wrote the rules page and the conflict register, and a committee page with an agenda and a decision log. Henrik caught two lines of the Dutch ordinance missing from the English summary — he was right, and I would rather hear it on Sunday than on Friday.
+
+## Mon 7 Dec
+Intake opened at eight; by noon forty claims, most without usable amounts. The committee came in as guests and asked good questions. Harpreet asked whether the mayor should vote on the ferry. Same test for everyone — so I wrote Saturday's conversation with Maarten on my own register row and told him myself. It cost me nothing today that it would not have cost more on Friday. Veerdienst is city-owned, insured, and has a 2019 history. The committee will decide on facts. Henrik found the gap between allocation and payment file; we fixed it before it bit.
+
+## Tue 8 Dec
+Veerdienst withdrew at ten past ten. The berth will be paid from its own insurance and the company's money, and the committee never had to vote on the ferry. My Saturday promise is still on the register, where it belongs. At two I refreshed the counts: assessed items come to a fraction of the six million, so every approved item can be paid in full. The vote ran on comments under each row, on our phones, and all six items were agreed before three. Harpreet stepped out of setting the threshold because of her brother-in-law's item — the system worked as it should. Now the real risk is Wednesday noon: the co-op's items still have no amounts.
+
+## Wed 9 Dec
+Cut-off day. By noon 33 items were approved, each with two names on it — Nusrat caught that nine had only Selin's, and we fixed the rule before the deadline, not after. Then the cold store: a quote of 1.47 million approved on the quote alone. Selin checked it against our rates, got it wrong once, and corrected herself the same afternoon; the repair is about 710 thousand, the rest is mostly the floor raise. I had the approved amount brought down to what we would actually pay and left the raise for the committee to decide as its own question. Friday will be about 924 thousand of the six million. Smaller than the mayor hoped, but every euro of it will stand.
+
+## Thu 10 Dec
+Allocation day. All five items agreed by four phones before four o'clock. The one I am least proud of and most glad of is E: I had told Sokha the crane's paper came late from the co-op. It hadn't — we sat on the offer for a day. I said so in the same thread and put it to the vote; the committee turned it into a rule, not a favour. The cold store gets 20% of the honest repair figure, and the raise will be argued on its own. Henrik's agent filled the amounts; I checked them line by line, not just the total. 987,767 allocated, 983,807 in tomorrow's file. Tomorrow at ten, two signatures.
+
+## Fri 11 Dec
+Payment day. Three people checked the same 31 lines from three sides, and they agreed before I put my name on them. Then Duinlicht changed its answer twice in an hour; I wrote a hold at ten past nine and lifted it at twenty past, and forgot to say so where the committee could see it — Harpreet and the mayor caught it before the announcement. The record held. At 10:10 the bank paid 696,110 euros to 16 businesses; 15 small shops come back on Wednesday because the bank cannot match their names. It is less than the mayor hoped and exactly what we can stand behind. Next week: the floor raise, on its own, with the permit in hand.
+
+Afternoon. The audit office published at three: no double payment, and four weak spots, all of them fair. The one that stung was the simplest — the person who builds the payment file was also one of the two people who approved it. Henrik did not argue. Within the hour his export refused any line that names him as approver, and Layla took his place beside me for Wednesday; it is rule 11 now, written where everyone reads the rules. The mayor brought the cold-store permit to the floor-raise row himself, so next week we decide on facts on the page, not on what someone remembers. I am ending the week with one open question — Selin's price-check box — and a date on it.

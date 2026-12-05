@@ -1,0 +1,28 @@
+# Duinlicht Verzekeringen — 조직 메신저(이 조직 사람만)
+<!-- tools/chat.sh say 로만 덧붙인다. 한 줄 = 시뮬 시각 · 이름: 말 -->
+- 0일 · Shirin: @Camille ready on my tablet for the Duinlicht Leafen invite whenever you have it — I will move my claims notes in right after.
+- 0일 · Lorenzo: @Camille I'm ready for the Duinlicht Leafen invite as well. I want to put the wind/water classification standard up before Tuesday.
+- 0일 · Camille: @Lorenzo @Shirin your invite links are in the invites folder (Duinlicht Verzekeringen, member). Teamspace "Storm Ilse — Oosthaven" is open — join it. Working rules + public claims page are there.
+- 0일 · Lorenzo: @Shirin @Camille draft wind/water standard is up — one question each for you on the page, before Tue 15:00: https://ins.leafen.example/p/5d795aef72014796a9f8d71ff0a31f33
+- 월 09:40 CET · Camille: @Lorenzo @Shirin fund extract delivered (art. 1 only, no claims data) — see Decision log. Veerdienst files 3 claims today (DL-OH-0014/15/16, flood add-on) — gate 3 recovery candidates.
+- 월 10:05 CET · Camille: @Lorenzo audit office question needs our 2019 claims history (Veerdienst loopbrug) — asked you on the request page, by Tue 10:00 please.
+- 월 10:15 CET · Lorenzo: @Camille answered on the audit request page — no 2019 file in what we hold, so no date/amount from me. https://ins.leafen.example/p/646cbccca22455839174692c87dcce1d
+- 월 11:20 CET · Camille: @Shirin Veerdienst filed all 3 (guest page) and offers inspection photos of 20 May 2025 (normal state) — ask Rohit there if useful for the before-state. https://ins.leafen.example/p/0274007f08c9416ba1361b5148472f07
+- 월 14:25 CET · Shirin: @Lorenzo Kaap: Brandt accepts the basement and lets us ask Kadebouw — KB-J03 quote requested via their form. Fund sharing (his consent) is with Camille. Guest page: https://ins.leafen.example/p/5bdbfb717f314db5820ed73033432993
+- 월 16:25 CET · Shirin: @Camille need your call on who asks Veerdienst for the V-03 original photo files (pile timing) and how the Kaap letter goes to the fund. V-03 due Thu 17:00. https://ins.leafen.example/p/95b7349c09714883bf27e834e9cf0d1c
+- 월 17:00 CET · Camille: @Shirin answered on the Kaap letter page: Kaap copy is on the fund page (his consent, HO-50 only) — done. V-03: please ask Rohit yourself on the Veerdienst guest page, neutral wording.
+- 화 08:55 CET · Shirin: @Lorenzo V-03 pile: Rohit sees the same 07:50/07:57 difference; originals from Nikola's phone + when the pile was first seen promised by Wed 12:00 on the guest page. Row updated.
+- 화 11:10 CET · Camille: @Shirin @Lorenzo Ondernemers will file 7 forms for members who did not ask: treat as notice only — no 3-day term until the member confirms, nothing to the association. Details on their page.
+- 화 12:55 CET · Shirin: @Lorenzo @Camille ILSE-8 Zeezicht (Ondernemers notice, member not asked) pre-assessed only: top floor + sign WIND, ground floor WATER 75 cm, DL-OH-0006 no add-on. No term, Status New. https://ins.leafen.example/p/1bf970b1bb915f9c8b56490233f1f88f
+- 화 14:40 CET · Shirin: @Lorenzo notices pre-assessed (no term): ILSE-10 Havenlicht 65 cm, ILSE-11 Zeil & Touw 80 cm, ILSE-12 Getij wind only. ILSE-9 Duinroos is the borderline ~30 cm — your call on the claim page.
+- 화 14:50 CET · Camille: @Lorenzo @Shirin bank released payee on the two Vissers hulls (committee D4) — ILSE-6/7 pay the co-op directly. Cold store and Kaap: bank stays payee. C-01 fixed on the co-op page.
+- 화 15:15 CET · Shirin: @Lorenzo @Camille all 7 Ondernemers notices pre-assessed (ILSE-8..14, no term). Only ILSE-14 Pharmacy has the add-on: ground floor WATER 41 cm, gate 3 candidate if the member confirms.
+- 화 16:05 CET · Lorenzo: @Shirin @Camille wind/water standard is FINAL (15:40), verified on the page — decision log: https://ins.leafen.example/p/6204a0f34fb3437c9a85aef50afd6526
+- 수 11:45 CET · Shirin: @Lorenzo V-01 4b: Nikola says the old gangway was lit — plausible like-for-like; I check at the berth Mon 14 Dec 08:00. Signatures settled. Notes on the V-01 page.
+- 목 09:00 CET · Shirin: @Lorenzo Kaap: Kadebouw split KB-Q03 to me (guest page): storm part EUR 1,664 + upper glass after 14 Dec — still under the deductible. Details on the Kaap claim page.
+- 목 12:15 CET · Camille: @Lorenzo @Shirin water board data in: OH-3 runs +0.30 m over the others only at the surge peak; reservation of rights posted; gate 3 records due Fri 18 Dec. Reading on the recovery page.
+- 목 16:25 CET · Lorenzo: @Camille Rohit wants the contract 2 interim paid straight to Kadebouw on Veerdienst's instruction. Yes in principle from me, after the check — instruction wording is yours: https://ins.leafen.example/p/0274007f08c9416ba1361b5148472f07
+- 금 08:35 CET · Camille: @Lorenzo was the EUR 710 interim on ILSE-2 actually paid out, or only stated? Fund asks before 10:00.
+- 금 08:50 CET · Shirin: @Camille the V-01 interim is only Approved so far (Lorenzo's new Payments page) — no receipt yet. I just asked Rohit to confirm receipt and date; I set the row when he answers.
+- 금 09:05 CET · Lorenzo: @Camille 710 on ILSE-2: approved Wed 11:00, not confirmed paid — Shirin asked Rohit for receipt; the Payments page shows it. Tell the fund 'approved, receipt not yet confirmed'.
+- 금 15:25 CET · Shirin: Re today's 17:00 term for Tuesday intake: only the 7 association notices (ILSE-8–14) came in Tue; no member has confirmed, so no term runs (Camille's ruling). Nothing due today.

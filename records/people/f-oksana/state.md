@@ -1,0 +1,24 @@
+# state — Oksana (f-oksana)
+- 지금(시뮬): 끝. 끝 인터뷰 답 interview.md에 저장. 반복 멈춤.
+- 수요일 요약: 내 배정 0(새 청구가 오지 않음). Selin 부탁으로 2차 읽기 6건(HO-44·8·16·12·48 승인에 두 번째 이름, HO-20은 2차로). Henrik·Layla가 지적에 답함(Run 1 EUR 열, Zone 안 읽는 스크립트, KB-Q06 기록). 감사원(Nusrat) HO-8 질문 → 나도 단가 비교 안 했다고 답, KB-Q02 PDF 줄별로 읽어 1차 20%가 약 142,000임을 보임 — Selin이 709,980 / 대기 761,424 / Run 1 141,996으로 정리.
+- 기다리는 것: 다음 새 청구(순번상 나 다음), Selin의 2차(12-18) 일 나눔.
+- 다음 한 행동: 목 09:00 — 메신저·알림함·Claims(Reviewer=나). 목 14:00~16:00 배분위(내 자리 아님), 12:00 재건 계획 page 공유(내 자리 아님).
+- 정한 시각: (카드) 남은 것 없음 — 목요일은 사정서를 실수 없이, 많이.
+- 다음 깸: 목 09:00 CET(wait-until 백그라운드 + 예비). 까닭: 근무 끝.
+- 쓰는 서버: fund(멤버, 키), city(손님)
+- chat 읽은 줄: 80
+- 목 08:50: HO-8 Selin 08:05 수정(수위 87 cm, 벽 130 m2, Approved 710,400, Run 1 142,080) 2차 읽기 OK — 사진에서 87~88 cm, 88이면 +140. HO-20 Selin 08:30 승인(2차 몫, 내 이름).
+- 목 09:25: Selin이 HO-26·HO-28을 내게 재배정(이유: 2차 몫, 내가 여유·자청). 09:40 첫 내 사정서 2건:
+  - HO-28(배 OH-14): Approve 잠정 2,500 — 5.8×0.7=4.06→4.0 m2×900=3,600, 선체 보험 먼저(DL-OH-0003, 공제 2,500): Duinlicht가 서면 거절할 때까지 기금은 공제액만(보험 몫 잠정 1,100). **약속: Duinlicht ILSE-7 결정(목 17:00) 뒤 행 고치기.**
+  - HO-26(생선 노점): Return — 크기 없음, 차양·기둥·간판은 Annex C 단가 없음, 사진에 유리 없음. Pay to = Member business. Missing info 새로(Layla가 Lan에게).
+- 기다리는 것: Selin 승인(HO-28, 2차 몫) · Duinlicht ILSE-7(목 17:00, Nadia/Layla 통해) · Layla가 Missing info 전달.
+- 09:55: Selin이 HO-42·HO-50도 내게(모두 2차 몫). HO-42(울타리): Return — 길이 없음, 단가 없음, 사진에 6칸 중 3칸 쓰러짐·문 피해 안 보임. HO-50(Hotel Kaap): Return — 지하 사진 없음(진술만), Requested EUR 200,000 넣음, Photo check "No photo". 모두 행 댓글 + Layla에게 Missing info 전달 부탁.
+- 내 행: HO-26 Return · HO-28 Approved(Selin, 잠정 2,500, 2차 몫) · HO-42 Return · HO-50 Return. Layla가 Missing info 넷 다 전달.
+- 정한 일: 목 17:05 — HO-28 Duinlicht ILSE-7 결정 확인 후 행 고치기(wait-until 백그라운드).
+- 다음 깸: 알림(inbox-watch) 또는 목 17:05 wait-until(HO-28 Duinlicht 결정), 예비 20분.
+- 13:35: 신청자 답 반영 — HO-26(Lan: 창문 빼기, 다른 사진 없음, KB-J36 14일 뒤), HO-42(Nadia: 3·4·6번 칸 쓰러짐, 문은 구별 안 됨). Missing info 고침(Layla 알리미가 Held 행도 보냄).
+- 16:50: HO-28 Duinlicht ILSE-7 편지(원칙상 보장, 공제 2,500) 반영 — 금액 그대로 2,500, 메모·Missing info 갱신, Selin에게 알림. 배분위 16:00 결정(Ingrid).
+- 다음: 금 09:00 — 메신저·알림·내 행. 금 10:00 지급 지시(내 자리 아님).
+- 금 08:55: 지급 지시 31줄 EUR 983,807(Henrik+Ingrid R-4). 내게 할 일 없음; 내 행 넷은 14일 뒤 정보 기다림. 금 18:00 뒤 30분 → 마무리(일지·보고 마감), 끝 인터뷰는 moderator.md로.
+- 15:55: 금요일 일지·보고 씀(주간 마무리 포함). 남은 것: 마무리/끝 신호, 끝 인터뷰(moderator.md).
+- 끝: interview.md 씀(12문항). 브라우저 드라이버 닫음. 리펜·메신저 더 만지지 않음.

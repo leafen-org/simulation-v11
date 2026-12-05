@@ -1,0 +1,17 @@
+kind,page,principal_type,principal,role,by,created KST,note
+page_permission,Gate 3 and design level — for Jure,user,Jure Kastelic (w-jure),edit,Yi-chun Lin,2026-12-05 12:52:18,2026-12-05 12:52:18
+page_permission,City permits ↔ water board — design level question (guest page),email,g-aigerim@marrenhaven.example,comment,Yi-chun Lin,2026-12-05 13:08:55,2026-12-05 13:08:55
+page_permission,Duinlicht ↔ water board — gate 3 questions (guest page),email,i-camille@duinlicht.example,comment,Yi-chun Lin,2026-12-05 13:11:40,2026-12-05 13:11:40
+page_permission,Duinlicht ↔ water board — gate 3 questions (guest page),user,Jure Kastelic (w-jure),edit,Yi-chun Lin,2026-12-05 13:15:09,2026-12-05 13:15:09
+page_permission,City permits ↔ water board — design level question (guest page),user,Jure Kastelic (w-jure),edit,Yi-chun Lin,2026-12-05 13:15:20,2026-12-05 13:15:20
+page_permission,Havenbrief ↔ water board — design level question (guest page),email,n-nurul@havenbrief.example,comment,Yi-chun Lin,2026-12-05 13:22:50,2026-12-05 13:22:50
+page_permission,Havenbrief ↔ water board — design level question (guest page),user,Jure Kastelic (w-jure),edit,Yi-chun Lin,2026-12-05 13:23:07,2026-12-05 13:23:07
+page_permission,Design levels in force — Waterschap Marrenkust,user,Aigerim Sadykova (g-aigerim),comment,Yi-chun Lin,2026-12-05 15:15:25,2026-12-05 15:15:25
+page_permission,Design levels in force — Waterschap Marrenkust,user,Jure Kastelic (w-jure),edit,Yi-chun Lin,2026-12-05 15:15:36,2026-12-05 15:15:36
+public_share,Waterschap Marrenkust — public information,,,view,,,enabled=1 web=0
+public_share,TEST publish B — linked view of other page's DB (delete after),,,view,,,enabled=1 web=0
+public_share,TEST publish — linked views (delete after),,,view,,,enabled=1 web=0
+public_site,"{""id"": ""as5mlwS0s5u6NaK"", ""workspace_id"": ""zyck1co65faboda"", ""root_page_id"": ""19a5e4f4-6c35-4070-8233-0f6ab4bdda30"", ""share_link_id"": ""mH3gobx3LIo4RuA"", ""slug"": ""waterschap"", ""published"": 1, ""revision"": 2, ""updated_at"": ""2026-12-05T03:49:33.188652335Z"", ""title"": """", ""description"": """", ""theme"": ""syst",,,,,,
+public_site,"{""id"": ""XcL0BKCC6CtghH2"", ""workspace_id"": ""zyck1co65faboda"", ""root_page_id"": ""95be30fb-5f8e-4005-a6b4-034c05454bf7"", ""share_link_id"": ""ztV45rnrTVg7j1v"", ""slug"": ""test-publish-b-linked-view-of-other-page-s-95be30fb5f8e4005"", ""published"": 1, ""revision"": 1, ""updated_at"": ""2026-12-05T04:03:39.63554995Z""",,,,,,
+public_site,"{""id"": ""BOT2WZbVobBL4Go"", ""workspace_id"": ""zyck1co65faboda"", ""root_page_id"": ""16bce3f3-44c0-4a68-9a2c-9dbe8e92d8af"", ""share_link_id"": ""DZe2HEmJqsFDpsg"", ""slug"": ""test-publish-linked-views-delete-after-16bce3f344c04a68"", ""published"": 1, ""revision"": 1, ""updated_at"": ""2026-12-05T04:04:04.246401046Z"", """,,,,,,
+workspace_invitation,Waterschap Marrenkust,,w-jure@marrenkust.example,,,2026-12-05 12:46:00,joined

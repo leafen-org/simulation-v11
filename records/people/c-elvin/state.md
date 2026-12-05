@@ -1,0 +1,19 @@
+# state — Elvin (c-elvin)
+- 지금: **끝.** 인터뷰를 `interview.md`에 저장함(12문항). 브라우저 드라이버 닫음, 반복 멈춤. 리펜·서버·메신저는 더 만지지 않음.
+- 월에 한 일: 청문 HR-3(수 13:30, 파일 거의 완성 — Johan 본인 확인·2a 붙이기 남음) · Duinlicht 청구 3건(번호 없음 → 기관 연락 양식) · 기금 추가 정보 내 몫 10줄 · 냉동 창고 **b-phased 결정(3/3)** · KB-Q02 서명(Kadebouw)·Johan 서명·기금 편지 · 계획서 공유(손님 링크, 보기, 월 16:40 → Nadia가 Layla page에) · 은행 양도 no(2/3) · 일지·보고(월).
+- 화 아침: 은행 손님 page 가입(대출 3개월 유예; 배 소유 사실은 Nadia가 답함, 양도 no는 Johan이 전함) · Rafael에게 냉동 창고 증권 번호 물음(Duinlicht 청구가 증권에 안 이어진 듯) · Yael에게 14:00 확인 + C-06 크레인 2 팔·C-04 주유소 바람 부분·냉동기/주유기 업체 물음 · C-03/C-04/C-06 줄 답 · HR-3 파일 완성(Johan 본인 확인).
+- 기다리는 것: Johan — KB-Q05 발주 서명(Kadebouw page, 화 16:45부터), 팀 공간 닫기(월 15:15부터) · Musa — KB-Q06 PDF 기금 page에 · Duinlicht — 자기부담 뒤 금액·중간 지급(Lorenzo), Nadia 초대, ILSE-6/7(목 17:00) · 기금 — 자기부담 4조 답(Nadia가 물음).
+- 결정됨(화): 배 보조금 → 소유주(가족) 지시 2/3(Johan 기권, Nadia가 Layla page에 확인) · KB-Q05 지붕 발주 3/3. 청문: Johan이 1분 사람 이야기로 열고 나는 계획·질문, 날짜는 '12월 말'로만(Johan).
+- 화 오후 끝낸 것: KB-Q06(C-20 10,050 / C-02 234,850) 줄에 · 계획서 첫 냉동실 날짜를 29일로(Johan 말대로, 지붕 멀쩡하면 22일) · 청문 메모 page(https://comm.leafen.example/p/0658edc2b8a843e499ce77ac75f19a93).
+- 화 오전 끝낸 것: KB-Q04 일곱 품목 견적(합 219,820) 줄에 · ILSE-5 결정(지붕·간판만 보상, 1층 침수 불보상) 받아들이고 C-01·계획서에 · 편지의 'C-09' 오기 정정 요청.
+- Duinlicht: 공유 page https://ins.leafen.example (손님, 댓글) — ILSE-5 냉동 창고 DL-OH-0001 자기부담 10k, ILSE-6 OH-11, ILSE-7 OH-14 자기부담 2.5k, 은행이 수령인.
+- 다음 한 행동: '끝' 또는 '정리' → 저장·브라우저 닫기. '인터뷰' → persons/c-elvin/interview.md에 답하고 반복 멈춤. 이번 주 돈: HO-8 142,080 Kadebouw, 조합 10줄, 크레인1 선금 13,480(16:30). 남은 것: 올림 761,004 배분위, 월 14일 목록(계획서).
+- 수 오후: 청문 끝 — 전체 바닥 +4.19 m 두 반, 경사로 같은 허가, 구조 확인서는 14일 점검 뒤(착공 전 조건), 지붕선 그대로(실내 1.20 m 낮아짐).
+- 수 아침 한 일: HO-14/HO-40 사진 비교 — 같은 장면, 문 표지만 다름 → C-03/C-19 줄에 적음, 한 물건으로 보고 14일까지 보류(Nadia와 같음), 두 번째 표지 경위 Nadia에게 물음 · KB-Q05 그림을 은행 page 냉동 창고 줄에(Rafael). · **HO-8 파일 둘(서명된 1.20 m 약속 = HR-3의 Johan 확인, 서명된 KB-Q02 + Johan 수락)을 그림으로 떠서 Layla page에 10:35(마감 11:00)** · Johan이 KB-Q05 서명(10:05). · 가족 배 세 척 선체 m2(1.1/3.4/2.1)·창 하나씩 서명해 Layla page에 11:05(마감 11:30). · KB-Q06 그림 파일을 Layla page에 11:35(12:00 전).
+- **기금 승인(11:50): HO-8 냉동 창고 1,471,404 · HO-12 경매장 234,850 · HO-19 크레인1 67,400 · HO-23 9,400 · HO-27 OH-11 2,500.** 계획서 표에 반영.
+- 화 끝에 한 일: 배 지급 지시서 공동 서명(Layla page, 17:30, Nadia와).
+- 정한 시각: 화 15:00 기금 답 줄 · 화 17:00 기금 마감 · 수 09:00 서명(완료) · 수 13:30 청문 · 수 17:00 은행 건 기한(결정됨) · 목 12:00 계획서 링크(공유함) · 목 16:00 허가 결정.
+- 링크: 계획서 https://comm.leafen.example/p/6228313512514ba18ffb6969786a1578 · 냉동 창고 안건 https://comm.leafen.example/p/49170b6fdec341c5ba04ae13e1808ed5 · 결정 기록 https://comm.leafen.example/p/d5ff8d55d01840788c7e8ec83edd8e8b (collection://244c1b73-7d20-8477-be83-938f5888f9f3) · 청구 표 https://comm.leafen.example/p/b2a28ca8b5f54659a449c6d2e852e601 (collection://266f93a1-af0d-8f5f-886e-3372303266ee) · 서명 초안 https://comm.leafen.example/p/4d78884041d543749ffc747f3c2da889 · 위키 https://comm.leafen.example/p/da5b9721e0984ed48449f028bd13708c · 메모 https://comm.leafen.example/p/a07d786d990744818bb1e9c43b4e3789 · KB https://build.leafen.example/p/09678270-316a-4bf6-8fef-f702946f14be · 시청 HR-3 https://city.leafen.example/p/b7287034-5e3f-4487-80f4-7936cabf0b44
+- 쓰는 서버: comm(키), build(손님, 화면), city(손님, 화면), ins·city·fund 공개 폼.
+- 다음 깸: 수 08:00 직후(실제 14:13). 수 13:30 청문 직전 wait-until 걸기.
+- chat 읽은 줄: 136

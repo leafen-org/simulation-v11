@@ -1,0 +1,12 @@
+occurred KST,owner,target,method,phase,outcome,reason
+2026-12-05 12:44:08,Misaki Sato,,setup,verify,success,
+2026-12-05 12:46:29,Kyaw Zin Aung (b-kyaw),b-kyaw@oosterkade.example,invitation_join,verify,success,
+2026-12-05 12:48:14,Rafael Nogueira (b-rafael),b-rafael@oosterkade.example,invitation_join,verify,success,
+2026-12-05 12:52:08,Henrik Damgaard (f-henrik),f-henrik@herstelfonds.example,invitation_join,verify,success,
+2026-12-05 12:56:25,Nguyễn Thị Lan (m-lan),m-lan@oosthaven.example,invitation_join,verify,success,
+2026-12-05 12:57:21,Johan van der Merwe (c-johan),c-johan@oosthaven.example,invitation_join,verify,success,
+2026-12-05 13:01:25,Stefan Brandt (m-stefan),m-stefan@ondernemers-oosthaven.example,invitation_join,verify,success,
+2026-12-05 13:15:39,Ingrid Solbakken (Herstelfonds) (f-ingrid),f-ingrid@herstelfonds.example,invitation_join,verify,success,
+2026-12-05 13:44:03,Nadia Qureshi (Vissers Coöperatie),c-nadia@oosthaven.example,invitation_join,verify,success,
+2026-12-05 13:44:18,Elvin Məmmədov (c-elvin),c-elvin@oosthaven.example,invitation_join,verify,success,
+2026-12-05 15:18:10,Musa Abdullahi (Kadebouw) (k-musa),k-musa@kadebouw.example,invitation_join,verify,success,

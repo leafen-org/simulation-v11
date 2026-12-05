@@ -1,0 +1,19 @@
+# Journal — Camille Fournier, Duinlicht Verzekeringen (legal)
+
+## Sun 6 Dec
+Set up our Leafen server: workspace, team space, working rules, decision log. Invited Lorenzo and Shirin. HR's list also had Dimitris, but he is seconded to the fund until March — I kept him out of our claims and register, and wrote down why. Published our public page with a claim form and a contact form for organisations, prepared the register extract for the fund, and asked the water board for the gate 3 records. Answered Lorenzo on the 30 cm rule per floor.
+
+## Mon 7 Dec
+A day of requests from outside, all through our contact form. The fund wanted more than the 2024 agreement allows — claims data, business numbers. I gave exactly article 1, all of it, today, and said no to the rest with reasons. Bank, press, ferry company and audit office each got their own guest page. The audit office asked about 2019; we hold no file, so I said so rather than guess. The water board will keep the gate 3 records unchanged — that matters more than anything else this week for recovery. Reviewed the Hotel Kaap letter; it went out with the basement on the right article.
+
+## Tue 8 Dec
+Three requests had sat overnight in our contact form without a single notice to me — I only found them by looking. I added an automation so it cannot happen twice. The fishermen's co-op got its own page with policy and claim numbers; I invented the numbering on the spot (ILSE-n). The merchants' board asked to file for members who had not asked them — I took them as notices, not claims, and they were honest enough to tell me. The bank nearly pre-financed a contractor on my cover note while the damage sat under the deductible; Shirin caught it, I corrected it within the hour. The bank then released its payee position on two boats, properly, by committee. Recovery memo drafted. Lorenzo's standard is final.
+
+## Wed 9 Dec
+A quieter day from outside, a careful one inside. Two photo puzzles reached me. The ferry pontoon's pile is straight at 07:50 and bent at 07:57 — but on Friday morning, inside the storm the water board itself names, so I asked Lorenzo to wait for Thursday's hourly data before calling it "after the storm". Then two different fishing boats with holes that match almost exactly: we decide on time, but only "in principle", under an express reservation, and both boats surveyed the same day. No accusation; the comparison stays with us. Drafted the reservation of rights for the water board for tomorrow noon. Muted one guest page that kept waking me.
+
+## Thu 10 Dec
+The water board's numbers came out at 08:45. Two things in them. First, at 07:00–08:00 on Friday the wind was under ten metres a second and the tide normal — so the ferry pile bent after the storm, and Lorenzo could decide on the data, not on a hunch. Second, one gauge, OH-3, ran thirty centimetres above the others only at the surge peak. That may be the gate, or may be nothing; where the gauge stands is the question, and they answer it on 18 December. I posted our reservation of rights; they reserved theirs. Fair. Added a recovery clause to the Veerdienst letters so no one signs our claim away. Press got the week's numbers.
+
+## Fri 11 Dec
+Payment day for the fund. Henrik asked at 08:25 whether we had paid anything; I said one, then found two on Lorenzo's page and corrected myself before ten. The ferry company would not let us give its policy numbers, but allowed one true sentence — no open fund claim — and that was enough for the fund's file. Then the long thread of paying the contractor directly: the instruction, two signatures, and an account the bank itself confirmed to us, with no number ever typed on a page. Nobody in our workspace can actually send money, so everything sits at "approved". The gate 3 file waits for 18 December. A reasonable week; nothing left in a drawer.

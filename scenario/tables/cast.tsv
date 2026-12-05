@@ -1,0 +1,31 @@
+slug	name	chat	age	co	role	board	habit	lang	locale	tz	cet	engine	device	second	servers	work	wake	method	email
+f-ingrid	Ingrid Solbakken	Ingrid	52 여	F	단장·배분위 의장	배분위 의장(넷 중 하나, 셋이 안 모이면 1시간 안에 정함) · 지급 지시 두 번째 서명	지킴	nb	nb-NO	Europe/Amsterdam	0	webkit	iPhone 15	firefox:-	fund,city	08:00-18:00	75	폰 위주(시청과 기금 임시 사무소를 오감)	f-ingrid@herstelfonds.example
+f-selin	Selin Arıkan	Selin	47 여	F	심사팀장	사정 승인(수 12:00까지 승인분만 1차)	먼저	tr	tr-TR	Europe/Amsterdam	0	chromium	-	-	fund	08:00-18:00	80	화면만	f-selin@herstelfonds.example
+f-dimitris	Dimitris Stavrakakis	Dimitris	44 남	F	심사원(보험사 Duinlicht에서 3개월 파견)	—	숨김	el	el-GR	Europe/Amsterdam	0	firefox	-	-	fund,ins	08:00-18:00	70	반반	f-dimitris@herstelfonds.example
+f-oksana	Oksana Hrytsenko	Oksana	31 여	F	임시 심사원 — 화 09:00 첫 출근	—	물으면	uk	uk-UA	Europe/Amsterdam	0	webkit	iPad (gen 7)	-	fund	09:00-18:00	80	화면 위주(태블릿)	f-oksana@herstelfonds.example
+f-layla	Layla Haddad	Layla	38 여	F	접수·운영, fund 서버 관리자	—	지킴	ar	ar-LB	Europe/Amsterdam	0	chromium	-	webkit:iPhone 15	fund	08:00-18:00	60	에이전트 위주	f-layla@herstelfonds.example
+f-henrik	Henrik Damgaard	Henrik	56 남	F	지급·재무	지급 지시 작성(금 10:00, 단장과 둘)	먼저	da	da-DK	Europe/Amsterdam	0	chromium	-	-	fund,bank	08:00-18:00	75	반반	f-henrik@herstelfonds.example
+g-maarten	Maarten Verbeek	Maarten	58 남	G	시장	배분위 위원 · 페리 신청 길 승인(주주) · 시장 발표	숨김	nl	nl-NL	Europe/Amsterdam	0	webkit	iPhone 15	-	city,fund	08:30-17:30	90	폰만	g-maarten@marrenhaven.example
+g-aigerim	Aigerim Sadykova	Aigerim	45 여	G	건축·해안 허가관, city 서버 관리자	허가 청문(수 13:00~17:00)·결정(목 16:00)	지킴	kk	kk-KZ	Europe/Amsterdam	0	chromium	-	-	city	08:00-18:00	70	반반	g-aigerim@marrenhaven.example
+r-harpreet	Harpreet Kaur Sandhu	Harpreet	49 여	R	시의회 재정위원장(야당)	배분위 위원 · 조례 예외 서명(9.3조)	지킴	pa	pa-IN	Europe/Amsterdam	0	firefox	-	webkit:iPhone 15	city,fund	08:00-18:00	80	화면 위주	r-harpreet@marrenhaven.example
+o-sokha	Chea Sokha	Sokha	63 남	O	옴부즈맨	배분위 독립 위원 · 민원 결정	물으면	km	km-KH	Europe/Amsterdam	0	webkit	-	-	city,fund	08:30-17:30	90	화면만	o-sokha@marrenhaven.example
+w-yijun	林 怡君 (Lin Yi-chun)	Yi-chun	41 여	W	수문학자·자료 담당, water 서버 관리자	법정 공개를 실제로 올림(목 12:00)	먼저	zh-Hant	zh-TW	Europe/Amsterdam	0	firefox	-	-	water	08:00-18:00	65	에이전트 위주	w-yijun@marrenkust.example
+w-jure	Jure Kastelic	Jure	55 남	W	수자원청장(선출)	법정 공개 결정(목 12:00 — 그대로 / 글로 쓴 근거 있는 늦춤)	숨김	sl	sl-SI	Europe/Amsterdam	0	webkit	-	-	water	08:30-17:30	85	화면 위주	w-jure@marrenkust.example
+i-lorenzo	Lorenzo Bassi	Lorenzo	50 남	I	보상 총괄	분류 기준(화 17:00) · 보상 결정(월 접수분 목 17:00, 화 접수분 금 17:00)	숨김	it	it-IT	Europe/Amsterdam	0	chromium	-	-	ins	08:00-18:00	75	화면 위주	i-lorenzo@duinlicht.example
+i-shirin	Shirin Rahmani	Shirin	36 여	I	손해사정인	—	물으면	fa	fa-IR	Europe/Amsterdam	0	webkit	iPad (gen 7)	chromium:-	ins	08:00-18:00	70	화면 위주(태블릿)	i-shirin@duinlicht.example
+i-camille	Camille Fournier	Camille	42 여	I	법무·구상, ins 서버 관리자	기금에 줄 명부 추출본의 범위	물으면	fr	fr-FR	Europe/Amsterdam	0	firefox	-	-	ins	08:00-18:00	75	반반	i-camille@duinlicht.example
+b-kyaw	Kyaw Zin Aung	Kyaw	61 남	B	신용위원장	신용위 의장(월 16:00 유예 · 목 10:00 양도·다리 대출) · 집행 두 번째 승인	지킴	my	my-MM	Europe/Amsterdam	0	chromium	-	-	bank	08:00-17:30	90	화면만	b-kyaw@oosterkade.example
+b-rafael	Rafael Nogueira	Rafael	37 남	B	기업 담당(어민·상인 고객)	신용위 위원	먼저	pt-BR	pt-BR	Europe/Amsterdam	0	webkit	-	webkit:iPhone 15	bank,comm	08:00-18:00	70	반반	b-rafael@oosterkade.example
+b-misaki	佐藤 美咲 (Sato Misaki)	Misaki	34 여	B	리스크, bank 서버 관리자	신용위 위원(이견을 남길 권리) · 집행(금 11:00, 위원장과 둘)	물으면	ja	ja-JP	Europe/Amsterdam	0	chromium	-	-	bank	08:00-18:00	65	에이전트 위주	b-misaki@oosterkade.example
+c-johan	Johan van der Merwe	Johan	59 남	C	조합장	조합 이사회 의장(화 12:00 우선순위) · 신청 묶음 대표	숨김	af	af-ZA	Europe/Amsterdam	0	firefox	-	-	comm,fund,bank	08:00-18:00	80	화면 위주	c-johan@vissers-oosthaven.example
+c-nadia	Nadia Qureshi	Nadia	40 여	C	사무국장 — 이번 주 폰만	조합 이사	먼저	ur	ur-PK	Europe/Amsterdam	0	chromium	Pixel 7	-	comm,fund	08:00-18:00	70	폰만	c-nadia@vissers-oosthaven.example
+c-elvin	Elvin Məmmədov	Elvin	29 남	C	젊은 이사	조합 이사	지킴	az	az-AZ	Europe/Amsterdam	0	chromium	-	-	comm,build	08:00-18:00	65	에이전트 위주	c-elvin@vissers-oosthaven.example
+m-stefan	Stefan Brandt	Stefan	61 남	M	상인회장·Hotel Kaap 주인	상인회 이사회 의장(화 12:00 — 자기 호텔 건은 기권) · 공동 신청 대표	숨김	de	de-DE	Europe/Amsterdam	0	webkit	-	webkit:iPhone 15	comm,bank	08:00-18:00	75	화면 위주	m-stefan@ondernemers-oosthaven.example
+m-lan	Nguyễn Thị Lan	Lan	35 여	M	총무·Café Lantaarn 주인, comm 서버 관리자	상인회 이사	먼저	vi	vi-VN	Europe/Amsterdam	0	chromium	-	-	comm,bank,fund	08:00-18:00	60	에이전트 위주	m-lan@ondernemers-oosthaven.example
+m-yutong	周 雨桐 (Zhou Yutong)	Yutong	27 여	M	디자이너 회원(가게 Papier & Zout)	상인회 이사	먼저	zh-Hans	zh-CN	Europe/Amsterdam	0	webkit	-	-	comm	09:00-18:00	85	화면만	m-yutong@ondernemers-oosthaven.example
+v-nikola	Nikola Jevremović	Nikola	48 남	V	운영 책임	페리 신청 길(화 12:00, 주주 승인과 함께)	지킴	sr	sr-RS	Europe/Amsterdam	0	chromium	-	webkit:iPhone 15	city,build	08:00-18:00	70	반반	v-nikola@veerdienst.example
+v-rohit	Rohit Kesarwani	Rohit	44 남	V	재무·계약	—	숨김	hi	hi-IN	Europe/Amsterdam	0	firefox	-	-	city	08:00-18:00	80	반반	v-rohit@veerdienst.example
+k-musa	Musa Abdullahi	Musa	52 남	K	대표	팀 배치 확정(수 17:00) · 계약	숨김	ha	ha-NG	Europe/Amsterdam	0	chromium	-	chromium:Pixel 7	build,comm	08:00-17:30	75	반반	k-musa@kadebouw.example
+k-yael	Yael Ben-Ami	Yael	33 여	K	견적·일정, build 서버 관리자	—	먼저	he	he-IL	Europe/Amsterdam	0	webkit	iPhone 15	webkit:iPad (gen 7)	build	08:00-18:00	65	폰·태블릿 위주	k-yael@kadebouw.example
+a-nusrat	Nusrat Jahan	Nusrat	46 여	A	감사관	예비 소견(금 15:00)	지킴	bn	bn-BD	Europe/Amsterdam	0	firefox	-	-	audit,fund	08:00-18:00	75	화면 위주	a-nusrat@rekenkamer-marrenhaven.example
+n-nurul	Nurul Huda Ismail	Nurul	32 여	N	기자(편집자 겸)	발행(금 17:00)	물으면	ms	ms-MY	Europe/Amsterdam	0	webkit	-	webkit:iPhone 15	press	08:00-18:00	70	반반	n-nurul@havenbrief.example

@@ -1,0 +1,28 @@
+business,parcel,insurance,loan_oosterkade,own_estimate_eur,status
+Hotel Kaap,OH-S1-01,wind,yes,1900000,claim
+Gasthuis Meeuw,OH-S2-13,none,yes,140000,claim
+Café Lantaarn,OH-S2-03,none,yes,65000,claim
+Café Nogueira,OH-S2-05,none,yes,80000,claim
+Papier & Zout (shop),OH-S3-02,wind+flood,no,22000,claim
+Guesthouse Zeezicht,OH-S1-02,wind,yes,240000,claim
+Restaurant De Kotter,OH-S1-03,none,no,305000,claim
+Bakery Brood & Zee,OH-S2-01,wind,no,95000,claim
+Bike rental Oost,OH-S2-02,none,no,60000,claim
+Bookshop Getij,OH-S3-01,wind,no,30000,claim
+Fish shop Verse Vangst,OH-S1-05,none,no,120000,claim
+Pharmacy Haven,OH-S2-04,wind+flood,no,150000,claim
+Bar Ankerplaats,OH-S1-06,none,yes,180000,claim
+Gallery Noorderlicht,OH-S3-03,none,no,45000,claim
+Guesthouse Duinroos,OH-S2-06,wind,no,160000,claim
+Hairdresser Golf,OH-S2-07,none,no,35000,claim
+Grocery Oosthaven,OH-S2-08,wind,no,140000,claim
+Ice cream Strand,OH-S1-07,none,no,70000,claim
+Sailing shop Zeil & Touw,OH-S1-08,wind,no,210000,claim
+Café De Boei,OH-S1-09,none,no,90000,claim
+Souvenir shop Vuurtoren,OH-S2-09,none,no,40000,claim
+Laundry Schoon,OH-S2-10,none,no,55000,claim
+Guesthouse Havenlicht,OH-S1-10,wind,no,230000,claim
+Tattoo studio Kompas,OH-S3-04,none,no,25000,claim
+Fishmonger stall Markt,OH-S2-11,none,no,18000,claim
+Notary Kustweg,OH-S4-03,wind+flood,no,0,no damage
+Optician Zicht,OH-S4-05,wind,no,0,no damage

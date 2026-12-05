@@ -1,0 +1,11 @@
+id	code	group	name	port	mem	browser	admin	first	extra	sites
+fund	F	herstelfonds	leafen-v11-fund	19400	1536m	https://fund.leafen.example	f-layla	운영자	LEAFEN_OUTWARD_CONNECTIONS=off	herstelfonds
+city	G·R·O·V	marrenhaven	leafen-v11-city	19401	1g	https://city.leafen.example	g-aigerim	담당(첫 설정 링크)	LEAFEN_OUTWARD_CONNECTIONS=off	stadhuis veerdienst ombudsman
+water	W	marrenkust	leafen-v11-water	19402	768m	https://water.leafen.example	w-yijun	담당(첫 설정 링크)	LEAFEN_OUTWARD_CONNECTIONS=off	waterschap
+ins	I	duinlicht	leafen-v11-ins	19403	768m	https://ins.leafen.example	i-camille	담당(첫 설정 링크)	LEAFEN_OUTWARD_CONNECTIONS=off	duinlicht
+bank	B	oosterkade	leafen-v11-bank	19404	768m	https://bank.leafen.example	b-misaki	담당(첫 설정 링크)	LEAFEN_OUTWARD_CONNECTIONS=off	oosterkade
+comm	C·M	oosthaven	leafen-v11-comm	19405	1g	https://comm.leafen.example	m-lan	담당(첫 설정 링크)	LEAFEN_OUTWARD_CONNECTIONS=off	vissers ondernemers
+build	K	kadebouw	leafen-v11-build	19406	768m	https://build.leafen.example	k-yael	담당(첫 설정 링크)	LEAFEN_OUTWARD_CONNECTIONS=off	kadebouw
+audit	A	rekenkamer	leafen-v11-audit	19407	512m	https://audit.leafen.example	a-nusrat	담당(첫 설정 링크)	LEAFEN_OUTWARD_CONNECTIONS=off	rekenkamer
+press	N	havenbrief	leafen-v11-press	19408	512m	https://press.leafen.example	n-nurul	담당(첫 설정 링크)	LEAFEN_OUTWARD_CONNECTIONS=off	havenbrief
+walk	-	walk11	leafen-v11-walk	19419	768m	https://walk.leafen.example	-	운영자	LEAFEN_OUTWARD_CONNECTIONS=off	-

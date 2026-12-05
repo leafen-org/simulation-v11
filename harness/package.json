@@ -1,0 +1,9 @@
+{
+  "name": "leafen-sim-v11-harness",
+  "private": true,
+  "description": "Browser driver dependency for the v11 simulation harness (tools/driver.mjs)",
+  "license": "MIT",
+  "dependencies": {
+    "playwright-core": "1.62.1"
+  }
+}

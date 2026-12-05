@@ -1,0 +1,24 @@
+# state — Shirin (i-shirin)
+- 지금: 끝(금 18:30 뒤). 인터뷰 interview.md 씀. 일지 5일·보고 0일~금+주간 요약 저장. loop 멈춤 — 리펜·서버·메신저 더 안 만짐.
+- 청구 14건(ILSE-1~7 결정 기한 목 12-10 17:00; ILSE-8~14는 Ondernemers 통지만 — 모두 미리 사정 끝):
+  · Hotel Kaap DL-OH-0004 — Decided(Lorenzo). 견적 KB-Q03(Stefan이 올림, 두 번 바뀜: 유리 16→0.4 m2, 간판 600→1,500) → 내 금액 점검: 유리는 판 단위(두 판), 공제액 10,000 밑이라 지급 0일 수 있음 → Lorenzo. 은행 cover note: Camille이 은행에 공제액·지급 없을 수 있음 알림; Lorenzo 결정 log 11:45 "지금 지급 없음, 14일 뒤 확정". 편지 → 손님 page /p/5bdbfb717f314db5820ed73033432993 (Stefan 가입, 지하 수용, Kadebouw에 물어도 됨; 기금 page엔 Camille이 올림 — HO-50만). 내부 편지 /p/95b7349c09714883bf27e834e9cf0d1c
+  · V-01 gangway DL-OH-0014 — Decided. 계약 1 점검 끝; Lorenzo 중간 지급 710(10,710 − 공제 10,000). 3b는 측정 뒤, 4b는 옛 다리에 조명 있었으면만. 서명: 각자 댓글이 기록(Rohit 08:30, Musa 09:30) — 스크린샷 확인, 끝. 조명: 옛 다리에 있었음(Nikola) → 같은 것 교체로 보임, 14일 현장에서 확인. 편지 초안(내부) /p/f349a0db2b4e4f29ad6a863c2af0a652 — 게시(목 15:00): /p/41580783677e4b48ac8901cc76043570 (손님 page 하위, 확인 끝).
+  · V-02 terminal DL-OH-0015 — WATER 97 cm, Decided(Lorenzo), 금액은 KB-J04 견적 뒤. 편지 초안(내부) /p/b5a5c8ab5667422fa29056bb3704bf6b — 1층 보상(약 97 cm, 층 전체), 금액은 견적 뒤 − 10,000, 버리기 전 사진. 게시(목 15:00): /p/7182173594ed4645b81112aa789cd8c5 (손님 page 하위, 확인 끝). 깨끗한 본문: tmp/v0102clean.json.
+  · V-03 pontoon DL-OH-0016 (ILSE-4) — Decided(Lorenzo). 1부(수 11:15): 부잔교 재설치 보상(WATER, 특약). 2부(목 12:05): 말뚝 — 수자원청 시간별 자료(12-04 07·08시 바람 35 km/h=9.7 m/s, 수위 보통, 폭풍 06:00 전 끝) → "증거로 폭풍 피해로 보이지 않음", 14일 함께 보고 재검토. 편지 초안(내부) /p/b5db332840324c3ea3cad8e234bd686b — Camille 문구 그대로, 2a(6,700) 나눔은 KB-Q01에 없음 → Veerdienst 통해 Kadebouw에 단가로 나눠 달라 함(14일 측정 때까지). 공제액 2,500(V-01의 10,000 아님): 보상 = 2a 재설치분 + 660 − 2,500, 최대 4,860, 재설치분 1,840 밑이면 0. 청구 행 Class reason 고침(목 12:20). 게시(목 13:15, Lorenzo yes, Camille 넓힌 재검토 문장 "폭풍이 휘게 했거나 그날 밤 약하게 해 뒤에 꺾였으면"): /p/fe4420f523e74457992d3277e80fc45c (Veerdienst 손님 page 하위) — 초안 줄·내부 숫자 없음 확인. Rohit에게 알림(2a 나눔 부탁). 14일: 새/옛 휨, 밑동 금, 부딪힌 자국 적기. 나는 14일 현장에 감. 2a 나눔(목 14:40): 2a-1 재설치 3,350 / 2a-2 말뚝 3,350 → 보상 3,350+660−2,500 = 1,510 — Lorenzo가 Rohit에게 지급 말함(목 15:10). 14일 인력 일수 확인. 옛 말뚝은 1월 12–13일까지 그대로(보강만).
+  · Cold store Quay 3 DL-OH-0001 (ILSE-5) — 조합 수용; 기금 항목 C-01(HO-8)로 편지 고침. 견적 KB-Q05 → Lorenzo 답(화 14:45): 측정 면적×95 + 간판 − 공제 10,000, 측정 전 중간 지급 없음. Decided(Lorenzo): 지붕·용마루·간판 보상 / 1층(롤러 문 포함) 안 됨. 결정 편지 → 조합 손님 page 하위 /p/86cdf54d11f34ba796994f0364dcd3e4 (화 09:50). 지붕 견적 기다림(그들 견적 또는 Kadebouw 동의).
+  · Hull OH-11 DL-OH-0002 (ILSE-6) / OH-14 DL-OH-0003 (ILSE-7) — WIND(rule 11). Nadia 원본 받음(수) — 사본과 같음, EXIF 없음. 두 구멍 같은 크기(겹침 약 95%) → 어느 면적도 사진으로 안 받쳐짐. Lorenzo 계획(목 17:00 전): 사진으로 둘 다 보상, 면적은 조사 때(내 의견 같음, 수 12:10 보냄). Nadia에게 07:13 첫 사진 부탁(수 12:15). Camille 문구: 원칙상 보상 + 권리 유보, 같은 날 조사, 그 전 지급·면적 없음. 결정(Lorenzo 수 12:55): 원칙상 보상 + 권리 유보. 게시: ILSE-6 /p/5bad2c6c6374425f8d7e6da15105f286 · ILSE-7 /p/516f68c077d44130a0cee22b331dd0da (조합 손님 page 하위). 내부 초안은 그대로 둠. ※ 게시본에 초안 머리글이 2분쯤 남았음 — 지우고 알림. 면적: 양식 3.5/4.5 → Elvin 화 3.8/5.8 m2(픽셀), 두 구멍 사진상 같은 크기. 은행이 선체 두 척 수취인 풀어 줌(화 14:50) → 조합에 직접 지급.
+  · ILSE-8 Guesthouse Zeezicht DL-OH-0006 — Ondernemers 통지(회원 안 물음), 기한 없음, Status New. 미리 사정: 꼭대기층·간판 WIND / 1층 WATER 75 cm, 특약 없음.
+  · ILSE-9 Duinroos DL-OH-0010 — 통지. 미리 사정: 지붕·꼭대기층·간판 WIND / 1층 약 30 cm BORDERLINE, 실트 선 → 물 피해 WATER(rule 4), 선 위 1층 창은 WIND. Lorenzo에게 판단 요청(화 13:35).
+  · ILSE-10 Havenlicht DL-OH-0013 — 통지. 미리 사정: 지붕·꼭대기층·간판 WIND / 1층 WATER 65 cm.
+  · ILSE-11 Zeil & Touw DL-OH-0012 — 통지. 지붕·간판·차양 WIND / 1층 WATER 80 cm.
+  · ILSE-12 Bookshop Getij DL-OH-0008 — 통지. 모두 WIND(물 없음).
+  · ILSE-13 Bakery Brood & Zee DL-OH-0007 — 통지. WATER 35 cm(±5), 특약 없음, 바람 피해 없음.
+  · ILSE-14 Pharmacy Haven DL-OH-0009 — 통지. WATER 41 cm, 특약 있음(2018~) → 보상 + gate 3 후보.
+- 약속: 월 12-14 08:00 부두(OH-K1-01) — V-03 말뚝 함께 보기(Nikola·Kadebouw), V-01 조명 부속·전원선도 확인. Kadebouw는 그때까지 말뚝·부잔교 안 건드림. 옛 다리 길이도 봄(잔해, 기슭 경첩 자리) — 계약 2 5a.
+- 기다리는 것: Payments "Sent" 칸이 채워지면 → Rohit 받음 확인 → rule 9 지급일 · Rohit — 옛 다리 길이, Kadebouw 미터당 단가 내역, Musa 계약 2 서명 댓글 스크린샷 · Kadebouw — 14일부터 잰 길이 · Kadebouw(Yael) — 월 14일 Kaap 판 목록·사진 · Veerdienst — 터미널 견적(KB-J04) · Kadebouw — ILSE-5 잰 지붕 면적(14일부터, 수 16일까지면 Lorenzo가 금 18일 중간 지급) → 내가 사진과 빨리 맞춰 봄
+- 내가 줄 것: gate 3 기록 — 표 줌(금 08:35, /p/59f15231…), 지급일 들어오면 채움(기한 금 12-18).  rule 6 건수 — 월 16:30에 미리 줌(새 청구 오면 화 11:30까지 고침). Kaap·V-01·V-02 견적 확인(들어오면).
+- 다음 한 행동: 새 청구 확인 → 사진 나란히 → register → 분류 → @Lorenzo. 답 오면 처리.
+- 쪽: 조합 손님 page /p/f6c99b0cfc4a45cf9e634dab043a55ff · 기준 /p/5d795aef72014796a9f8d71ff0a31f33 (v4, rule 11) · 청구 DB collection://2a2093c2-529a-84dd-a03f-6a63f49118bd · register collection://2a65e107-306a-8ea9-8188-7fd98b6b1d58 · Veerdienst 손님 page /p/0274007f08c9416ba1361b5148472f07 · 내 개인 page /p/383dec16-3830-4ad0-b0d6-fa2263fc767c
+- 다음 깸: 없음(loop 멈춤). 다음 주가 있으면: 월 12-14 08:00 부두(V-03 말뚝 새/옛 휨·밑동 금·자국, V-01 조명 부속·옛 다리 길이), Kadebouw 측정 점검(3b·계약 2·ILSE-5 지붕·Kaap 판), 터미널 견적, Payments "Sent" → rule 9 지급일.
+- 서버: ins (https://ins.leafen.example) · build(손님, Kaap 견적 page /p/e19e5396-249d-48ae-b7da-4460a7d95f51)
+- chat 읽은 줄: 28

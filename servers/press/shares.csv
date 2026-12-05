@@ -1,0 +1,4 @@
+kind,page,principal_type,principal,role,by,created KST,note
+page_permission,Havenbrief - Ondernemers Oosthaven (guest page),email,m-yutong@ondernemers-oosthaven.example,comment,Nurul Huda Ismail (n-nurul),2026-12-05 14:07:18,2026-12-05 14:07:18
+public_share,Havenbrief,,,view,,,enabled=1 web=0
+public_site,"{""id"": ""FiZMH6JRWn1HdgC"", ""workspace_id"": ""0b7fcauj6d9lyw5"", ""root_page_id"": ""fd92f57a-174c-4081-9fcb-decb94794858"", ""share_link_id"": ""iQAdmCClOGZCprH"", ""slug"": ""havenbrief"", ""published"": 1, ""revision"": 3, ""updated_at"": ""2026-12-05T03:49:58.976216888Z"", ""title"": """", ""description"": """", ""theme"": ""syst",,,,,,

@@ -1,0 +1,615 @@
+created KST,page,actor,source,connection
+2026-12-05 12:44:08,使ってみる,Misaki Sato,baseline,
+2026-12-05 12:44:08,使ってみる,Misaki Sato,collaboration,
+2026-12-05 12:44:08,使ってみる,Misaki Sato,metadata,
+2026-12-05 12:44:08,使ってみる,Misaki Sato,graph,
+2026-12-05 12:44:08,People,leafen-system,baseline,
+2026-12-05 12:44:08,People,leafen-system,graph,
+2026-12-05 12:44:08,People,leafen-system,graph,
+2026-12-05 12:46:18,Misaki — private memo (risk),Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:46:18,Misaki — private memo (risk),Misaki Sato,metadata,b-misaki agent
+2026-12-05 12:46:29,People,leafen-system,graph,
+2026-12-05 12:46:48,Oosterkade Spaarbank — Oosthaven storm customers,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:46:48,Oosterkade Spaarbank — Oosthaven storm customers,Misaki Sato,metadata,b-misaki agent
+2026-12-05 12:46:54,Kyaw - private notes (only me),Kyaw Zin Aung (b-kyaw),baseline,
+2026-12-05 12:46:58,Oosterkade Spaarbank — Oosthaven storm customers,Misaki Sato,graph,b-misaki agent
+2026-12-05 12:46:58,Customer requests,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:46:58,Customer requests,Misaki Sato,graph,b-misaki agent
+2026-12-05 12:47:03,Kyaw - private notes (only me),Kyaw Zin Aung (b-kyaw),metadata,
+2026-12-05 12:47:03,Kyaw - private notes (only me),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 12:47:03,Kyaw - private notes (only me),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 12:47:03,Kyaw - private notes (only me),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 12:47:03,Kyaw - private notes (only me),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 12:47:03,Kyaw - private notes (only me),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 12:47:03,Kyaw - private notes (only me),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 12:47:04,Kyaw - private notes (only me),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 12:47:04,Kyaw - private notes (only me),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 12:47:04,Kyaw - private notes (only me),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 12:47:04,Kyaw - private notes (only me),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 12:47:07,Customer requests,Misaki Sato,graph,b-misaki agent
+2026-12-05 12:47:49,Bank team — Oosthaven storm week,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:47:49,Bank team — Oosthaven storm week,Misaki Sato,metadata,b-misaki agent
+2026-12-05 12:47:51,Customer requests,Misaki Sato,metadata,b-misaki agent
+2026-12-05 12:47:51,Oosterkade Spaarbank — Oosthaven storm customers,Misaki Sato,graph,b-misaki agent
+2026-12-05 12:47:51,Bank team — Oosthaven storm week,Misaki Sato,graph,b-misaki agent
+2026-12-05 12:48:14,People,leafen-system,graph,
+2026-12-05 12:48:21,Customer requests,Misaki Sato,graph,
+2026-12-05 12:48:29,Kyaw - private notes (only me),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 12:48:29,Kyaw - private notes (only me),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 12:48:29,Kyaw - private notes (only me),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 12:48:29,Kyaw - private notes (only me),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 12:48:30,Oosterkade Spaarbank — Oosthaven storm customers,Misaki Sato,collaboration,b-misaki agent
+2026-12-05 12:48:30,Oosterkade Spaarbank — Oosthaven storm customers,Misaki Sato,graph,b-misaki agent
+2026-12-05 12:48:52,Payment instructions — Herstelfonds Oosthaven,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:48:52,Payment instructions — Herstelfonds Oosthaven,Misaki Sato,metadata,b-misaki agent
+2026-12-05 12:48:59,Payment instructions — Herstelfonds Oosthaven,Misaki Sato,graph,b-misaki agent
+2026-12-05 12:48:59,Payment files,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:48:59,Payment files,Misaki Sato,graph,b-misaki agent
+2026-12-05 12:49:37,Rafael — private memo & Oosthaven book,Rafael Nogueira (b-rafael),baseline,b-rafael agent
+2026-12-05 12:49:37,Rafael — private memo & Oosthaven book,Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 12:50:20,Vissers Coöperatie Oosthaven — requests to Oosterkade Spaarbank,Rafael Nogueira (b-rafael),baseline,
+2026-12-05 12:50:23,Vissers Coöperatie Oosthaven — requests to Oosterkade Spaarbank,Rafael Nogueira (b-rafael),metadata,
+2026-12-05 12:50:23,Vissers Coöperatie Oosthaven — requests to Oosterkade Spaarbank,Rafael Nogueira (b-rafael),graph,
+2026-12-05 12:50:23,Vissers Coöperatie Oosthaven — requests to Oosterkade Spaarbank,Rafael Nogueira (b-rafael),graph,
+2026-12-05 12:50:51,Vissers Coöperatie Oosthaven — requests to Oosterkade Spaarbank,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 12:50:51,Requests — Vissers,Rafael Nogueira (b-rafael),baseline,b-rafael agent
+2026-12-05 12:50:51,Requests — Vissers,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 12:50:55,Vissers Coöperatie Oosthaven — requests to Oosterkade Spaarbank,Rafael Nogueira (b-rafael),collaboration,b-rafael agent
+2026-12-05 12:50:55,Vissers Coöperatie Oosthaven — requests to Oosterkade Spaarbank,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 12:50:59,Ondernemers Oosthaven — requests to Oosterkade Spaarbank,Rafael Nogueira (b-rafael),baseline,b-rafael agent
+2026-12-05 12:51:04,Ondernemers Oosthaven — requests to Oosterkade Spaarbank,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 12:51:04,Requests — Ondernemers,Rafael Nogueira (b-rafael),baseline,b-rafael agent
+2026-12-05 12:51:04,Requests — Ondernemers,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 12:51:10,Bank team — Oosthaven storm week,Misaki Sato,graph,b-misaki agent
+2026-12-05 12:51:10,How we work this week (bank rules),Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:10,How we work this week (bank rules),Misaki Sato,metadata,b-misaki agent
+2026-12-05 12:51:51,Misaki — private memo (risk),Misaki Sato,graph,b-misaki agent
+2026-12-05 12:51:51,Loan book — Oosthaven (private),Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:51,Loan book — Oosthaven (private),Misaki Sato,graph,b-misaki agent
+2026-12-05 12:51:55,OK-L-001,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-002,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-003,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-004,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-005,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-006,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-007,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-008,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-009,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-010,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-011,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-012,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-013,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-014,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-015,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-016,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-017,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-018,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-019,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-020,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-021,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-022,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-023,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-024,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-025,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-026,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-027,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-028,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-029,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-030,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-031,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-032,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-033,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-034,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-035,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-036,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-037,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-038,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-039,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-040,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-041,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-042,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-043,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-044,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-045,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-046,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-047,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-048,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-049,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-050,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-051,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-052,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-053,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-054,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-055,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-056,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-057,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-058,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-059,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,OK-L-060,Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:51:55,Loan book — Oosthaven (private),Misaki Sato,graph,b-misaki agent
+2026-12-05 12:52:09,People,leafen-system,graph,
+2026-12-05 12:52:22,Bank team — Oosthaven storm week,Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 12:52:22,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),baseline,
+2026-12-05 12:52:41,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),metadata,
+2026-12-05 12:52:41,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 12:52:42,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 12:52:42,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 12:52:42,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 12:52:42,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 12:52:42,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 12:52:42,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 12:52:42,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 12:52:42,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 12:52:42,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 12:52:43,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 12:52:43,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 12:52:43,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 12:52:43,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 12:52:43,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 12:52:43,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 12:52:43,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 12:52:43,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 12:52:43,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 12:52:43,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 12:52:43,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 12:52:43,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 12:52:44,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 12:52:44,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 12:52:44,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 12:52:44,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 12:52:44,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 12:52:44,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 12:52:44,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 12:52:44,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 12:52:44,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 12:52:44,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 12:52:44,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 12:52:44,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 12:52:45,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 12:52:45,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 12:52:45,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 12:52:45,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 12:52:45,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 12:52:45,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 12:52:45,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 12:52:45,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 12:52:45,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 12:52:45,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 12:52:45,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 12:52:45,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 12:52:46,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 12:52:46,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 12:52:46,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 12:52:46,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 12:52:46,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 12:52:46,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 12:52:46,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 12:52:46,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 12:55:01,Payment instructions — Herstelfonds Oosthaven,Misaki Sato,collaboration,b-misaki agent
+2026-12-05 12:55:01,Payment instructions — Herstelfonds Oosthaven,Misaki Sato,graph,b-misaki agent
+2026-12-05 12:55:25,Credit committee — decision record (week of 7 Dec),Misaki Sato,graph,b-misaki agent
+2026-12-05 12:55:25,D1 input — payment holiday and NPL headroom (Misaki),Misaki Sato,baseline,b-misaki agent
+2026-12-05 12:55:25,D1 input — payment holiday and NPL headroom (Misaki),Misaki Sato,metadata,b-misaki agent
+2026-12-05 12:55:32,Credit committee — decision record (week of 7 Dec),Misaki Sato,collaboration,b-misaki agent
+2026-12-05 12:55:32,Credit committee — decision record (week of 7 Dec),Misaki Sato,graph,b-misaki agent
+2026-12-05 12:55:40,Oosterkade Spaarbank — Oosthaven storm customers,Misaki Sato,collaboration,b-misaki agent
+2026-12-05 12:55:40,Oosterkade Spaarbank — Oosthaven storm customers,Misaki Sato,graph,b-misaki agent
+2026-12-05 12:55:51,Bank team — Oosthaven storm week,Rafael Nogueira (b-rafael),collaboration,b-rafael agent
+2026-12-05 12:55:51,Bank team — Oosthaven storm week,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 12:56:25,People,leafen-system,graph,
+2026-12-05 12:57:21,People,leafen-system,graph,
+2026-12-05 12:57:49,Gasthuis Meeuw — payment deferral,Nguyễn Thị Lan (m-lan),baseline,m-lan agent
+2026-12-05 12:57:49,Café Lantaarn — payment deferral,Nguyễn Thị Lan (m-lan),baseline,m-lan agent
+2026-12-05 12:57:49,Café Nogueira — payment deferral,Nguyễn Thị Lan (m-lan),baseline,m-lan agent
+2026-12-05 12:57:49,Guesthouse Zeezicht — payment deferral,Nguyễn Thị Lan (m-lan),baseline,m-lan agent
+2026-12-05 12:57:49,Bar Ankerplaats — payment deferral,Nguyễn Thị Lan (m-lan),baseline,m-lan agent
+2026-12-05 12:57:49,Requests — Ondernemers,Nguyễn Thị Lan (m-lan),graph,m-lan agent
+2026-12-05 12:58:15,Bank team — Oosthaven storm week,Misaki Sato,collaboration,b-misaki agent
+2026-12-05 12:58:15,Bank team — Oosthaven storm week,Misaki Sato,graph,b-misaki agent
+2026-12-05 13:00:42,Café Nogueira — payment deferral,Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:00:42,Requests — Ondernemers,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:00:42,Gasthuis Meeuw — payment deferral,Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:00:42,Requests — Ondernemers,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:00:42,Bar Ankerplaats — payment deferral,Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:00:42,Requests — Ondernemers,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:00:42,Guesthouse Zeezicht — payment deferral,Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:00:42,Requests — Ondernemers,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:00:42,Café Lantaarn — payment deferral,Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:00:42,Requests — Ondernemers,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:00:57,Café Nogueira — payment holiday (3 months asked),Rafael Nogueira (b-rafael),baseline,b-rafael agent
+2026-12-05 13:00:57,Gasthuis Meeuw — payment holiday (3 months asked),Rafael Nogueira (b-rafael),baseline,b-rafael agent
+2026-12-05 13:00:57,Bar Ankerplaats — payment holiday (3 months asked),Rafael Nogueira (b-rafael),baseline,b-rafael agent
+2026-12-05 13:00:57,Guesthouse Zeezicht — payment holiday (3 months asked),Rafael Nogueira (b-rafael),baseline,b-rafael agent
+2026-12-05 13:00:57,Café Lantaarn — payment holiday (3 months asked),Rafael Nogueira (b-rafael),baseline,b-rafael agent
+2026-12-05 13:00:57,Customer requests,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:01:15,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),collaboration,b-rafael agent
+2026-12-05 13:01:15,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:01:19,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),collaboration,b-rafael agent
+2026-12-05 13:01:19,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:01:25,People,leafen-system,graph,
+2026-12-05 13:02:01,Requests — Ondernemers,Stefan Brandt (m-stefan),graph,
+2026-12-05 13:02:01,Requests — Ondernemers,Stefan Brandt (m-stefan),graph,
+2026-12-05 13:02:10,Hotel Kaap — payment deferral,Stefan Brandt (m-stefan),baseline,
+2026-12-05 13:02:10,Hotel Kaap — payment deferral,Stefan Brandt (m-stefan),metadata,
+2026-12-05 13:02:10,Requests — Ondernemers,Stefan Brandt (m-stefan),graph,
+2026-12-05 13:02:17,Hotel Kaap — payment deferral,Stefan Brandt (m-stefan),metadata,
+2026-12-05 13:02:17,Requests — Ondernemers,Stefan Brandt (m-stefan),graph,
+2026-12-05 13:02:18,Hotel Kaap — payment deferral,Stefan Brandt (m-stefan),metadata,
+2026-12-05 13:02:18,Requests — Ondernemers,Stefan Brandt (m-stefan),graph,
+2026-12-05 13:02:35,Hotel Kaap — payment deferral,Stefan Brandt (m-stefan),metadata,
+2026-12-05 13:02:35,Requests — Ondernemers,Stefan Brandt (m-stefan),graph,
+2026-12-05 13:03:56,Hotel Kaap — payment deferral,Stefan Brandt (m-stefan),metadata,
+2026-12-05 13:03:56,Requests — Ondernemers,Stefan Brandt (m-stefan),graph,
+2026-12-05 13:04:06,Hotel Kaap — payment deferral,Stefan Brandt (m-stefan),metadata,
+2026-12-05 13:04:06,Requests — Ondernemers,Stefan Brandt (m-stefan),graph,
+2026-12-05 13:07:24,Hotel Kaap — payment deferral,Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:07:24,Requests — Ondernemers,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:07:24,Hotel Kaap — loan renewal and storm (Stefan Brandt · Oosterkade),Rafael Nogueira (b-rafael),baseline,b-rafael agent
+2026-12-05 13:07:24,Hotel Kaap — loan renewal and storm (Stefan Brandt · Oosterkade),Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:09:01,Hotel Kaap — payment holiday (3 months asked) + January renewal,Rafael Nogueira (b-rafael),baseline,b-rafael agent
+2026-12-05 13:09:01,Customer requests,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:09:01,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),collaboration,b-rafael agent
+2026-12-05 13:09:01,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:13:17,D1 input — payment holiday and NPL headroom (Misaki),Misaki Sato,collaboration,b-misaki agent
+2026-12-05 13:13:17,D1 input — payment holiday and NPL headroom (Misaki),Misaki Sato,graph,b-misaki agent
+2026-12-05 13:13:19,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),collaboration,b-rafael agent
+2026-12-05 13:13:19,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:14:17,Credit committee — decision record (week of 7 Dec),Misaki Sato,collaboration,b-misaki agent
+2026-12-05 13:14:17,Credit committee — decision record (week of 7 Dec),Misaki Sato,graph,b-misaki agent
+2026-12-05 13:15:24,Café Nogueira — payment deferral,Nguyễn Thị Lan (m-lan),metadata,m-lan agent
+2026-12-05 13:15:24,Requests — Ondernemers,Nguyễn Thị Lan (m-lan),graph,m-lan agent
+2026-12-05 13:15:24,Gasthuis Meeuw — payment deferral,Nguyễn Thị Lan (m-lan),metadata,m-lan agent
+2026-12-05 13:15:24,Requests — Ondernemers,Nguyễn Thị Lan (m-lan),graph,m-lan agent
+2026-12-05 13:15:24,Bar Ankerplaats — payment deferral,Nguyễn Thị Lan (m-lan),metadata,m-lan agent
+2026-12-05 13:15:24,Requests — Ondernemers,Nguyễn Thị Lan (m-lan),graph,m-lan agent
+2026-12-05 13:15:24,Guesthouse Zeezicht — payment deferral,Nguyễn Thị Lan (m-lan),metadata,m-lan agent
+2026-12-05 13:15:24,Requests — Ondernemers,Nguyễn Thị Lan (m-lan),graph,m-lan agent
+2026-12-05 13:15:39,People,leafen-system,graph,
+2026-12-05 13:16:03,Requests — Vissers,Johan van der Merwe (c-johan),graph,
+2026-12-05 13:16:03,Requests — Vissers,Johan van der Merwe (c-johan),graph,
+2026-12-05 13:16:09,D1 input — payment holiday and NPL headroom (Misaki),Misaki Sato,collaboration,b-misaki agent
+2026-12-05 13:16:09,D1 input — payment holiday and NPL headroom (Misaki),Misaki Sato,graph,b-misaki agent
+2026-12-05 13:16:11,Hotel Kaap — payment deferral,Stefan Brandt (m-stefan),metadata,
+2026-12-05 13:16:11,Requests — Ondernemers,Stefan Brandt (m-stefan),graph,
+2026-12-05 13:16:17,Pause instalments on the cold store loan (OK-L-002) through the winter,Johan van der Merwe (c-johan),baseline,
+2026-12-05 13:16:17,Pause instalments on the cold store loan (OK-L-002) through the winter,Johan van der Merwe (c-johan),metadata,
+2026-12-05 13:16:17,Requests — Vissers,Johan van der Merwe (c-johan),graph,
+2026-12-05 13:16:19,Hotel Kaap — January renewal + winter months (D2),Rafael Nogueira (b-rafael),baseline,b-rafael agent
+2026-12-05 13:16:19,Customer requests,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:16:35,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),collaboration,b-rafael agent
+2026-12-05 13:16:35,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:16:40,Pause instalments on the cold store loan (OK-L-002) through the winter,Johan van der Merwe (c-johan),metadata,
+2026-12-05 13:16:40,Requests — Vissers,Johan van der Merwe (c-johan),graph,
+2026-12-05 13:16:40,Pause instalments on the cold store loan (OK-L-002) through the winter,Johan van der Merwe (c-johan),graph,
+2026-12-05 13:16:42,Pause instalments on the cold store loan (OK-L-002) through the winter,Johan van der Merwe (c-johan),metadata,
+2026-12-05 13:16:42,Requests — Vissers,Johan van der Merwe (c-johan),graph,
+2026-12-05 13:16:49,Pause instalments on the cold store loan (OK-L-002) through the winter,Johan van der Merwe (c-johan),metadata,
+2026-12-05 13:16:49,Requests — Vissers,Johan van der Merwe (c-johan),graph,
+2026-12-05 13:17:01,Payment instructions — Herstelfonds Oosthaven,Misaki Sato,collaboration,b-misaki agent
+2026-12-05 13:17:01,Payment instructions — Herstelfonds Oosthaven,Misaki Sato,graph,b-misaki agent
+2026-12-05 13:17:03,Pause instalments on the cold store loan (OK-L-002) through the winter,Johan van der Merwe (c-johan),metadata,
+2026-12-05 13:17:03,Requests — Vissers,Johan van der Merwe (c-johan),graph,
+2026-12-05 13:17:15,Pause instalments on the cold store loan (OK-L-002) through the winter,Johan van der Merwe (c-johan),metadata,
+2026-12-05 13:17:15,Requests — Vissers,Johan van der Merwe (c-johan),graph,
+2026-12-05 13:17:18,Pause instalments on the cold store loan (OK-L-002) through the winter,Johan van der Merwe (c-johan),metadata,
+2026-12-05 13:17:18,Requests — Vissers,Johan van der Merwe (c-johan),graph,
+2026-12-05 13:17:19,Café Lantaarn — payment deferral,Nguyễn Thị Lan (m-lan),metadata,m-lan agent
+2026-12-05 13:17:19,Requests — Ondernemers,Nguyễn Thị Lan (m-lan),graph,m-lan agent
+2026-12-05 13:17:34,Requests — Vissers,Johan van der Merwe (c-johan),graph,
+2026-12-05 13:17:35,Requests — Vissers,Johan van der Merwe (c-johan),graph,
+2026-12-05 13:17:41,Pause instalments on the boat loan (OK-L-001) through the winter,Johan van der Merwe (c-johan),baseline,
+2026-12-05 13:17:41,Pause instalments on the boat loan (OK-L-001) through the winter,Johan van der Merwe (c-johan),metadata,
+2026-12-05 13:17:41,Requests — Vissers,Johan van der Merwe (c-johan),graph,
+2026-12-05 13:17:42,Pause instalments on the boat loan (OK-L-001) through the winter,Johan van der Merwe (c-johan),graph,
+2026-12-05 13:17:50,Pause instalments on the boat loan (OK-L-001) through the winter,Johan van der Merwe (c-johan),metadata,
+2026-12-05 13:17:50,Requests — Vissers,Johan van der Merwe (c-johan),graph,
+2026-12-05 13:17:52,Pause instalments on the boat loan (OK-L-001) through the winter,Johan van der Merwe (c-johan),metadata,
+2026-12-05 13:17:52,Requests — Vissers,Johan van der Merwe (c-johan),graph,
+2026-12-05 13:17:54,Pause instalments on the boat loan (OK-L-001) through the winter,Johan van der Merwe (c-johan),metadata,
+2026-12-05 13:17:54,Requests — Vissers,Johan van der Merwe (c-johan),graph,
+2026-12-05 13:17:57,Pause instalments on the boat loan (OK-L-001) through the winter,Johan van der Merwe (c-johan),metadata,
+2026-12-05 13:17:57,Requests — Vissers,Johan van der Merwe (c-johan),graph,
+2026-12-05 13:17:59,Pause instalments on the boat loan (OK-L-001) through the winter,Johan van der Merwe (c-johan),metadata,
+2026-12-05 13:17:59,Requests — Vissers,Johan van der Merwe (c-johan),graph,
+2026-12-05 13:18:02,Pause instalments on the boat loan (OK-L-001) through the winter,Johan van der Merwe (c-johan),metadata,
+2026-12-05 13:18:02,Requests — Vissers,Johan van der Merwe (c-johan),graph,
+2026-12-05 13:19:36,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 13:19:36,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 13:19:36,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 13:19:40,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 13:20:00,Pause instalments on the boat loan (OK-L-001) through the winter,Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:20:00,Requests — Vissers,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:20:00,Pause instalments on the cold store loan (OK-L-002) through the winter,Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:20:00,Requests — Vissers,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:20:06,Pause instalments on the cold store loan (OK-L-002) through the winter,Johan van der Merwe (c-johan),metadata,
+2026-12-05 13:20:06,Requests — Vissers,Johan van der Merwe (c-johan),graph,
+2026-12-05 13:20:12,Pause instalments on the boat loan (OK-L-001) through the winter,Johan van der Merwe (c-johan),metadata,
+2026-12-05 13:20:12,Requests — Vissers,Johan van der Merwe (c-johan),graph,
+2026-12-05 13:20:13,Vissers Coöperatie — boat loan pause until boats fish again,Rafael Nogueira (b-rafael),baseline,b-rafael agent
+2026-12-05 13:20:13,Vissers Coöperatie — cold store loan pause until store runs (March),Rafael Nogueira (b-rafael),baseline,b-rafael agent
+2026-12-05 13:20:13,Customer requests,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:20:13,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),collaboration,b-rafael agent
+2026-12-05 13:20:13,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:21:15,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),collaboration,b-rafael agent
+2026-12-05 13:21:15,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:21:32,Credit committee — decision record (week of 7 Dec),Misaki Sato,graph,b-misaki agent
+2026-12-05 13:21:32,"D2 input — assignment, Hotel Kaap, bridge loans (Misaki, draft)",Misaki Sato,baseline,b-misaki agent
+2026-12-05 13:21:32,"D2 input — assignment, Hotel Kaap, bridge loans (Misaki, draft)",Misaki Sato,metadata,b-misaki agent
+2026-12-05 13:21:48,"D2 input — assignment, Hotel Kaap, bridge loans (Misaki, draft)",Misaki Sato,collaboration,b-misaki agent
+2026-12-05 13:21:48,"D2 input — assignment, Hotel Kaap, bridge loans (Misaki, draft)",Misaki Sato,graph,b-misaki agent
+2026-12-05 13:22:05,Café Nogueira — payment deferral,Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:22:05,Requests — Ondernemers,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:22:06,Gasthuis Meeuw — payment deferral,Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:22:06,Requests — Ondernemers,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:22:07,Pause instalments on the cold store loan (OK-L-002) through the winter,Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:22:07,Requests — Vissers,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:22:07,Hotel Kaap — payment deferral,Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:22:07,Requests — Ondernemers,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:22:07,Bar Ankerplaats — payment deferral,Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:22:07,Requests — Ondernemers,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:22:07,Guesthouse Zeezicht — payment deferral,Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:22:07,Requests — Ondernemers,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:22:07,Café Lantaarn — payment deferral,Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:22:07,Requests — Ondernemers,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:22:08,Pause instalments on the boat loan (OK-L-001) through the winter,Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:22:08,Requests — Vissers,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:22:30,Vissers Coöperatie — boat loan pause until boats fish again,Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:22:30,Customer requests,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:22:31,Vissers Coöperatie — cold store loan pause until store runs (March),Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:22:31,Customer requests,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:22:31,Hotel Kaap — payment holiday (3 months asked) + January renewal,Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:22:31,Customer requests,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:22:31,Bar Ankerplaats — payment holiday (3 months asked),Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:22:31,Customer requests,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:22:31,Café Lantaarn — payment holiday (3 months asked),Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:22:31,Customer requests,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:22:31,Guesthouse Zeezicht — payment holiday (3 months asked),Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:22:31,Customer requests,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:22:31,Café Nogueira — payment holiday (3 months asked),Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:22:31,Customer requests,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:22:32,Gasthuis Meeuw — payment holiday (3 months asked),Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:22:32,Customer requests,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:23:13,Hotel Kaap — January renewal + winter months (D2),Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:23:13,Customer requests,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:24:09,Hotel Kaap — payment deferral,Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:24:09,Requests — Ondernemers,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:24:09,Requests — Ondernemers,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:24:09,Requests — Ondernemers,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:24:09,Requests — Ondernemers,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:24:09,Requests — Ondernemers,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:24:09,Requests — Ondernemers,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:24:10,Hotel Kaap — payment holiday (3 months asked) + January renewal,Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:24:10,Customer requests,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:24:10,Bar Ankerplaats — payment holiday (3 months asked),Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:24:10,Customer requests,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:24:10,Café Lantaarn — payment holiday (3 months asked),Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:24:10,Customer requests,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:24:10,Guesthouse Zeezicht — payment holiday (3 months asked),Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:24:10,Customer requests,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:24:10,Café Nogueira — payment holiday (3 months asked),Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:24:10,Customer requests,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:24:10,Gasthuis Meeuw — payment holiday (3 months asked),Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:24:10,Customer requests,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:24:29,Pause instalments on the cold store loan (OK-L-002) through the winter,Johan van der Merwe (c-johan),metadata,
+2026-12-05 13:24:29,Requests — Vissers,Johan van der Merwe (c-johan),graph,
+2026-12-05 13:25:39,Hotel Kaap — January renewal + winter months (D2),Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:25:39,Customer requests,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:25:57,"D2 input — assignment, Hotel Kaap, bridge loans (Misaki, draft)",Misaki Sato,collaboration,b-misaki agent
+2026-12-05 13:25:57,"D2 input — assignment, Hotel Kaap, bridge loans (Misaki, draft)",Misaki Sato,graph,b-misaki agent
+2026-12-05 13:26:15,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),collaboration,b-rafael agent
+2026-12-05 13:26:15,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:27:47,Hotel Kaap — January renewal + winter months (D2),Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:27:47,Customer requests,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:30:17,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),collaboration,b-rafael agent
+2026-12-05 13:30:17,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:30:17,Hotel Kaap — January renewal + winter months (D2),Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:30:17,Customer requests,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:31:55,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),collaboration,b-rafael agent
+2026-12-05 13:31:55,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:33:52,Payment instructions — Herstelfonds Oosthaven,Misaki Sato,collaboration,b-misaki agent
+2026-12-05 13:33:52,Payment instructions — Herstelfonds Oosthaven,Misaki Sato,graph,b-misaki agent
+2026-12-05 13:38:37,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),collaboration,b-rafael agent
+2026-12-05 13:38:37,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:38:47,Vissers Coöperatie — boat loan pause until boats fish again,Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:38:47,Customer requests,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:44:04,People,leafen-system,graph,
+2026-12-05 13:44:18,People,leafen-system,graph,
+2026-12-05 13:44:26,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),collaboration,b-rafael agent
+2026-12-05 13:44:26,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:44:33,Vissers Coöperatie — boat loan pause until boats fish again,Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:44:33,Customer requests,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:44:46,Rafael — private memo & Oosthaven book,Rafael Nogueira (b-rafael),collaboration,b-rafael agent
+2026-12-05 13:44:46,Rafael — private memo & Oosthaven book,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:44:59,"D2 input — assignment, Hotel Kaap, bridge loans (Misaki, draft)",Misaki Sato,collaboration,b-misaki agent
+2026-12-05 13:44:59,"D2 input — assignment, Hotel Kaap, bridge loans (Misaki, draft)",Misaki Sato,graph,b-misaki agent
+2026-12-05 13:45:27,Vissers Coöperatie — boat loan pause until boats fish again,Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:45:27,Customer requests,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:45:49,"D2 input — assignment, Hotel Kaap, bridge loans (Misaki, draft)",Misaki Sato,collaboration,b-misaki agent
+2026-12-05 13:45:49,"D2 input — assignment, Hotel Kaap, bridge loans (Misaki, draft)",Misaki Sato,graph,b-misaki agent
+2026-12-05 13:46:44,"D2 input — assignment, Hotel Kaap, bridge loans (Misaki, draft)",Misaki Sato,collaboration,b-misaki agent
+2026-12-05 13:46:44,"D2 input — assignment, Hotel Kaap, bridge loans (Misaki, draft)",Misaki Sato,graph,b-misaki agent
+2026-12-05 13:47:31,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),collaboration,b-rafael agent
+2026-12-05 13:47:31,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:47:42,Hotel Kaap — January renewal + winter months (D2),Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:47:42,Customer requests,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:47:42,Vissers Coöperatie — boat loan pause until boats fish again,Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:47:42,Customer requests,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:48:32,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),collaboration,b-rafael agent
+2026-12-05 13:48:32,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:48:41,Vissers Coöperatie — boat loan pause until boats fish again,Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:48:41,Customer requests,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:49:11,Hotel Kaap — January renewal + winter months (D2),Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:49:11,Customer requests,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:49:32,"D2 input — assignment, Hotel Kaap, bridge loans (Misaki, draft)",Misaki Sato,collaboration,b-misaki agent
+2026-12-05 13:49:32,"D2 input — assignment, Hotel Kaap, bridge loans (Misaki, draft)",Misaki Sato,graph,b-misaki agent
+2026-12-05 13:50:14,Credit committee — decision record (week of 7 Dec),Misaki Sato,graph,b-misaki agent
+2026-12-05 13:50:14,"D3 runbook — fund payment file, Thu test & Fri execution",Misaki Sato,baseline,b-misaki agent
+2026-12-05 13:50:14,"D3 runbook — fund payment file, Thu test & Fri execution",Misaki Sato,metadata,b-misaki agent
+2026-12-05 13:51:31,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),collaboration,b-rafael agent
+2026-12-05 13:51:31,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:51:39,Hotel Kaap — January renewal + winter months (D2),Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:51:39,Customer requests,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:51:39,Vissers Coöperatie — cold store loan pause until store runs (March),Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:51:39,Customer requests,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:54:27,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),collaboration,b-rafael agent
+2026-12-05 13:54:27,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:54:39,Hotel Kaap — January renewal + winter months (D2),Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:54:39,Customer requests,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:54:47,"D2 input — assignment, Hotel Kaap, bridge loans (Misaki, draft)",Misaki Sato,collaboration,b-misaki agent
+2026-12-05 13:54:47,"D2 input — assignment, Hotel Kaap, bridge loans (Misaki, draft)",Misaki Sato,graph,b-misaki agent
+2026-12-05 13:56:10,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 13:56:10,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 13:56:10,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 13:56:10,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 13:56:11,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 13:56:11,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 13:56:11,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 13:56:11,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 13:56:11,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 13:56:11,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 13:56:11,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 13:56:11,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 13:56:11,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 13:56:11,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 13:56:11,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 13:56:12,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 13:56:12,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 13:57:28,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),collaboration,b-rafael agent
+2026-12-05 13:57:28,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:57:29,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),collaboration,b-rafael agent
+2026-12-05 13:57:29,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:57:37,Hotel Kaap — January renewal + winter months (D2),Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 13:57:37,Customer requests,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 13:58:29,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),collaboration,b-rafael agent
+2026-12-05 13:58:29,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 14:00:05,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 14:03:18,How we work this week (bank rules),Misaki Sato,collaboration,b-misaki agent
+2026-12-05 14:03:18,How we work this week (bank rules),Misaki Sato,graph,b-misaki agent
+2026-12-05 14:03:31,Payment instructions — Herstelfonds Oosthaven,Misaki Sato,collaboration,b-misaki agent
+2026-12-05 14:03:31,Payment instructions — Herstelfonds Oosthaven,Misaki Sato,graph,b-misaki agent
+2026-12-05 14:03:32,"D2 input — assignment, Hotel Kaap, bridge loans (Misaki, draft)",Misaki Sato,collaboration,b-misaki agent
+2026-12-05 14:03:32,"D2 input — assignment, Hotel Kaap, bridge loans (Misaki, draft)",Misaki Sato,graph,b-misaki agent
+2026-12-05 14:05:11,Vissers Coöperatie — cold store loan pause until store runs (March),Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 14:05:11,Customer requests,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 14:14:20,Rafael — private memo & Oosthaven book,Rafael Nogueira (b-rafael),collaboration,b-rafael agent
+2026-12-05 14:14:20,Rafael — private memo & Oosthaven book,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 14:14:36,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 14:14:36,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 14:14:36,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 14:14:36,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 14:14:36,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 14:14:36,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 14:14:36,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 14:14:36,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 14:14:36,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 14:14:36,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 14:14:36,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 14:14:36,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 14:14:36,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 14:14:36,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 14:14:36,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 14:14:36,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 14:14:36,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 14:14:36,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 14:16:48,Vissers Coöperatie — cold store loan pause until store runs (March),Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 14:16:48,Customer requests,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 14:21:38,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 14:31:24,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),collaboration,b-rafael agent
+2026-12-05 14:31:24,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 14:31:36,Hotel Kaap — January renewal + winter months (D2),Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 14:31:36,Customer requests,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 14:32:36,"D2 input — assignment, Hotel Kaap, bridge loans (Misaki, draft)",Misaki Sato,collaboration,b-misaki agent
+2026-12-05 14:32:36,"D2 input — assignment, Hotel Kaap, bridge loans (Misaki, draft)",Misaki Sato,graph,b-misaki agent
+2026-12-05 14:34:14,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),collaboration,b-rafael agent
+2026-12-05 14:34:14,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 14:35:08,Payment files,Henrik Damgaard (f-henrik),graph,
+2026-12-05 14:35:08,Payment files,Henrik Damgaard (f-henrik),graph,
+2026-12-05 14:35:17,TEST-herstelfonds-run1-payment.csv,Henrik Damgaard (f-henrik),baseline,
+2026-12-05 14:35:17,TEST-herstelfonds-run1-payment.csv,Henrik Damgaard (f-henrik),metadata,
+2026-12-05 14:35:17,Payment files,Henrik Damgaard (f-henrik),graph,
+2026-12-05 14:35:34,TEST-herstelfonds-run1-payment.csv,Henrik Damgaard (f-henrik),metadata,
+2026-12-05 14:35:34,Payment files,Henrik Damgaard (f-henrik),graph,
+2026-12-05 14:35:54,TEST-herstelfonds-run1-payment.csv,Henrik Damgaard (f-henrik),metadata,
+2026-12-05 14:35:54,Payment files,Henrik Damgaard (f-henrik),graph,
+2026-12-05 14:36:09,TEST-herstelfonds-run1-payment.csv,Henrik Damgaard (f-henrik),metadata,f-henrik agent
+2026-12-05 14:36:09,Payment files,Henrik Damgaard (f-henrik),graph,f-henrik agent
+2026-12-05 14:36:13,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),collaboration,b-rafael agent
+2026-12-05 14:36:13,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 14:37:05,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),collaboration,b-rafael agent
+2026-12-05 14:37:05,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 14:37:29,TEST-herstelfonds-run1-payment.csv,Misaki Sato,metadata,b-misaki agent
+2026-12-05 14:37:29,Payment files,Misaki Sato,graph,b-misaki agent
+2026-12-05 14:38:40,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 14:38:40,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 14:38:40,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 14:50:20,Vissers Coöperatie — cold store loan pause until store runs (March),Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 14:50:20,Customer requests,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 14:55:20,Credit committee — decision record (week of 7 Dec),Misaki Sato,collaboration,b-misaki agent
+2026-12-05 14:55:20,Credit committee — decision record (week of 7 Dec),Misaki Sato,graph,b-misaki agent
+2026-12-05 14:55:32,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),collaboration,b-rafael agent
+2026-12-05 14:55:32,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 14:56:45,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),collaboration,b-rafael agent
+2026-12-05 14:56:45,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 15:03:40,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 15:03:40,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 15:03:40,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 15:03:53,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 15:06:21,Hotel Kaap — January renewal + winter months (D2),Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 15:06:21,Customer requests,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 15:06:21,Hotel Kaap — payment deferral,Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 15:06:21,Requests — Ondernemers,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 15:06:30,Hotel Kaap — payment deferral,Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 15:06:30,Requests — Ondernemers,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 15:12:33,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),collaboration,b-rafael agent
+2026-12-05 15:12:33,Credit committee — decision record (week of 7 Dec),Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 15:13:35,Bank team — Oosthaven storm week,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 15:13:35,Requests — Ondernemers,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 15:13:41,Hotel Kaap — handled with the bank directly,Rafael Nogueira (b-rafael),baseline,b-rafael agent
+2026-12-05 15:13:41,Requests — Ondernemers,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 15:16:35,Kadebouw ↔ Oosterkade Spaarbank — account for incoming payments,Misaki Sato,baseline,b-misaki agent
+2026-12-05 15:16:35,Kadebouw ↔ Oosterkade Spaarbank — account for incoming payments,Misaki Sato,metadata,b-misaki agent
+2026-12-05 15:18:10,People,leafen-system,graph,
+2026-12-05 15:26:20,Kyaw - private notes (only me),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 15:26:20,Kyaw - private notes (only me),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 15:26:35,Kyaw - private notes (only me),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 15:28:19,Bank team — Oosthaven storm week,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 15:28:19,"Hotel Kaap OK-L-003 — renewal terms (draft, Thu 10 Dec)",Rafael Nogueira (b-rafael),baseline,b-rafael agent
+2026-12-05 15:28:19,"Hotel Kaap OK-L-003 — renewal terms (draft, Thu 10 Dec)",Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 15:29:54,"Hotel Kaap OK-L-003 — renewal terms (draft, Thu 10 Dec)",Rafael Nogueira (b-rafael),collaboration,b-rafael agent
+2026-12-05 15:29:54,"Hotel Kaap OK-L-003 — renewal terms (draft, Thu 10 Dec)",Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 15:31:53,"Hotel Kaap OK-L-003 — renewal terms (draft, Thu 10 Dec)",Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 15:33:34,Bank team — Oosthaven storm week,Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 15:33:34,Hotel Kaap OK-L-003 — deed of renewal (for check),Rafael Nogueira (b-rafael),baseline,b-rafael agent
+2026-12-05 15:33:34,Hotel Kaap OK-L-003 — deed of renewal (for check),Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 15:35:49,Hotel Kaap OK-L-003 — deed of renewal (for check),Rafael Nogueira (b-rafael),collaboration,b-rafael agent
+2026-12-05 15:35:49,Hotel Kaap OK-L-003 — deed of renewal (for check),Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 15:36:32,Hotel Kaap — loan renewal and storm (Stefan Brandt · Oosterkade),Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 15:36:32,Deed of renewal — loan OK-L-003 (for signature),Rafael Nogueira (b-rafael),baseline,b-rafael agent
+2026-12-05 15:36:32,Deed of renewal — loan OK-L-003 (for signature),Rafael Nogueira (b-rafael),metadata,b-rafael agent
+2026-12-05 15:38:19,Hotel Kaap OK-L-003 — deed of renewal (for check),Rafael Nogueira (b-rafael),collaboration,b-rafael agent
+2026-12-05 15:38:19,Hotel Kaap OK-L-003 — deed of renewal (for check),Rafael Nogueira (b-rafael),graph,b-rafael agent
+2026-12-05 15:56:50,herstelfonds-run1-payment.csv,Henrik Damgaard (f-henrik),baseline,f-henrik agent
+2026-12-05 15:56:50,Payment files,Henrik Damgaard (f-henrik),graph,f-henrik agent
+2026-12-05 15:56:57,herstelfonds-run1-payment.csv,Henrik Damgaard (f-henrik),metadata,
+2026-12-05 15:56:57,Payment files,Henrik Damgaard (f-henrik),graph,
+2026-12-05 15:57:04,herstelfonds-run1-payment.csv,Henrik Damgaard (f-henrik),metadata,
+2026-12-05 15:57:04,Payment files,Henrik Damgaard (f-henrik),graph,
+2026-12-05 15:58:27,herstelfonds-run1-payment.csv,Misaki Sato,metadata,b-misaki agent
+2026-12-05 15:58:27,Payment files,Misaki Sato,graph,b-misaki agent
+2026-12-05 15:59:50,herstelfonds-run1-payment.csv,Kyaw Zin Aung (b-kyaw),metadata,
+2026-12-05 15:59:50,Payment files,Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 16:00:08,herstelfonds-run1-payment.csv,Kyaw Zin Aung (b-kyaw),metadata,
+2026-12-05 16:00:08,Payment files,Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 16:00:26,herstelfonds-run1-payment.csv,Misaki Sato,metadata,b-misaki agent
+2026-12-05 16:00:26,Payment files,Misaki Sato,graph,b-misaki agent
+2026-12-05 16:00:37,Credit committee — decision record (week of 7 Dec),Misaki Sato,collaboration,b-misaki agent
+2026-12-05 16:00:37,Credit committee — decision record (week of 7 Dec),Misaki Sato,graph,b-misaki agent
+2026-12-05 16:01:29,herstelfonds-run1-payment.csv,Misaki Sato,metadata,b-misaki agent
+2026-12-05 16:01:29,Payment files,Misaki Sato,graph,b-misaki agent
+2026-12-05 16:04:39,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 16:13:39,Payment instructions — Herstelfonds Oosthaven,Misaki Sato,collaboration,b-misaki agent
+2026-12-05 16:13:39,Payment instructions — Herstelfonds Oosthaven,Misaki Sato,graph,b-misaki agent
+2026-12-05 16:17:25,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),collaboration,
+2026-12-05 16:17:25,Credit committee — decision record (week of 7 Dec),Kyaw Zin Aung (b-kyaw),graph,
+2026-12-05 16:29:17,Payment instructions — Herstelfonds Oosthaven,Misaki Sato,collaboration,b-misaki agent
+2026-12-05 16:29:17,Payment instructions — Herstelfonds Oosthaven,Misaki Sato,graph,b-misaki agent

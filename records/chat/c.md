@@ -1,0 +1,136 @@
+# Vissers Coöperatie Oosthaven — 조직 메신저(이 조직 사람만)
+<!-- tools/chat.sh say 로만 덧붙인다. 한 줄 = 시뮬 시각 · 이름: 말 -->
+- 0일 · Elvin: @Johan ready to join our comm workspace — drop the invite when you can. @Nadia the old wiki zip whenever you have a minute, I will move it in with my agent.
+- 0일 · Nadia: @Elvin yes — zip goes on a comm page the minute I am in. @Johan invite me too pls (phone only this week, laptop drowned at Quay 3).
+- 0일 · Johan: @Elvin I am in our workspace. Lan still has to hand me the owner role, then I send you and Nadia the invite. Soon.
+- 0일 · Johan: @Nadia @Elvin invites are in the invites folder now — one link each, works once. Welcome in.
+- 0일 · Nadia: @Elvin wiki zip is on a page for you (you are invited, can edit): https://comm.leafen.example/p/f0febcf7-0e43-4ecf-91de-70ec147d6f8a
+- 0일 · Elvin: @Nadia @Johan old wiki is in (85 pages, boats + members as tables) — shared with you two only, can edit: https://comm.leafen.example/p/da5b9721e0984ed48449f028bd13708c
+- 월 08:20 CET · Elvin: @Nadia city hearing slots go by complete requests; I file ours this morning. Need: cold store parcel no. (OH-K3-01 as on the 2024 photo?), the 4 Dec photos, and the Duinlicht policy/claim no.
+- 월 09:10 CET · Nadia: @Elvin parcel OH-K3-01 yes (4 Dec photo captions). 19 forms sent. Photo set goes on a comm page now, link soon. Duinlicht policy no. is not on my phone or in the wiki — @Johan do you have it?
+- 월 09:40 CET · Elvin: @Johan @Nadia hearing request for the cold store (OH-K3-01) is in with the city, slot 13:30 Wed asked; it keeps the rebuild open, the board still decides Wed 12:00. Nadia: photo link when ready.
+- 월 10:10 CET · Nadia: @Johan @Elvin all 22 forms are with the fund (C-11/12/14 at 09:55, family named). Tracker with photos: https://comm.leafen.example/p/b2a28ca8b5f54659a449c6d2e852e601
+- 월 10:25 CET · Johan: @Nadia for the bank (deferral answer today 16:00): did we file the cold store claim with Duinlicht, and what did they say? Are the cold store and boat items in with the fund yet?
+- 월 10:30 CET · Johan: @Nadia sorry, saw your news late. I don't have the Duinlicht number - the papers were in the Quay 3 office. Their public page takes storm claims by name: can you file there today?
+- 월 10:35 CET · Elvin: @Johan @Nadia city gave us Wed 13:30 for the cold store hearing. Still missing for the file: proof of ownership of OH-K3-01 (deed / land register) - who has it? Johan: Aigerim will invite you.
+- 월 10:40 CET · Elvin: @Nadia @Johan I can file the Duinlicht cold store claim now from my laptop by name (photos + water mark ~88 cm, roof torn). Nadia, unless you started it, I do it at 11:00 so we do not file twice.
+- 월 11:05 CET · Johan: @Elvin yes, file the Duinlicht claim at 11:00. The deed for OH-K3-01 was in the Quay 3 office too - ask the city on the hearing page if the land register has it.
+- 월 11:15 CET · Nadia: @Johan @Elvin fund wants more info on 13 items by TUE 17:00 — your parts are in Claim items (Who answers + my comment). Please answer in the rows by Tue 15:00.
+- 월 11:20 CET · Nadia: @Johan I filed nothing at Duinlicht; yes, all 22 are with the fund. @Elvin go ahead — pls also file hulls OH-11 + OH-14 there (fund wants the Duinlicht no. for C-09) and put the numbers in the rows.
+- 월 11:25 CET · Elvin: @Johan @Nadia Duinlicht cold store claim is in (by name, wind part + water mark 88 cm, 3 photos). They decide within 3 working days, else it counts as provisionally accepted.
+- 월 11:45 CET · Johan: @Nadia the fund wants more info on 13 of our items by Tue 17:00 - list is on Layla page, I asked her to invite you. Cold store vote: I ask for Tue 12:00, see the board question page.
+- 월 12:10 CET · Nadia: @Johan order vote is in (yes). Cold store Tue 12:00 is fine — pls paste Yael's two schedules on our cold store page, I am not on the Kadebouw page.
+- 월 13:35 CET · Johan: @Nadia @Elvin both decided: order (Nadia+me) and cold store phased (Elvin+me) - see Board decisions. I sign the fund letter + Kadebouw quote before Wed 09:00. Elvin: floor statement for the city next.
+- 월 13:45 CET · Nadia: @Elvin @Johan my cold store vote is in: yes (b-phased). On the phone I first typed into the middle of Elvin's reason by mistake — restored, please check it reads right.
+- 월 14:40 CET · Nadia: @Elvin you are right on C-15/C-17 — I corrected it at the fund (land, not structure). Also: Layla wants our rebuild plan shared (view) with the 5 committee members + link on her page by Thu 12:00.
+- 월 15:00 CET · Elvin: @Johan thanks for 2a. On the city page HR-3 (Aigerim invited you) write yourself "I confirm papers 1 and 3" and paste 2a - then the file is complete.
+- 월 15:00 CET · Elvin: @Nadia pls send me the Layla page link (committee names + addresses) - I share the plan from there.
+- 월 15:15 CET · Elvin: @Johan our Co-op Board pages are open to "everyone in the workspace" (full access) - that includes Lan, the server admin from the merchants. You are owner: can we close the teamspace to us three?
+- 월 15:20 CET · Nadia: @Elvin Layla page is guest-only (Johan + me). I put her rule and the 5 names on your rebuild plan page as a comment. Tell me when shared, I post the link.
+- 월 15:30 CET · Elvin: @Johan plan is ready to share with the committee; order of arrival counts. Please approve in the decision log (row: Approve the rebuild plan), then I share and Nadia posts the link.
+- 월 15:50 CET · Johan: @Nadia @Elvin bank paused both loans 3 months. Rafael asks if we assign the boat grant to the bank - my family boats, so I abstain: you two decide by Wed 17:00. https://comm.leafen.example/p/b36b651148054c5d8aace92d4bebae92
+- 월 15:50 CET · Johan: @Nadia @Elvin also: I signed KB-Q02 and put our letter for the HO-8 advance on the fund page. I will relay your bank answer, you are not on that page.
+- 월 16:05 CET · Nadia: @Johan plan sharing: my vote is in (yes) — your approval is the one that counts, then Elvin shares and I post the link. Insurance declaration for all 22 is sent to Layla.
+- 월 16:30 CET · Nadia: @Elvin @Johan bank assignment: read my comment on the row first — NL ordinance art. 12 says a cessie to a lender needs the committee's consent (not in the EN summary). My vote: no for now.
+- 월 16:35 CET · Johan: @Elvin @Nadia plan approved (3 of 3) - share it with the committee now. Teamspace Co-op Board is private now: only us three.
+- 월 16:55 CET · Elvin: @Nadia plan shared (view, guest link for the 5): https://comm.leafen.example/p/62283135-1251-4ba1-8ffb-6969786a1578#invitation=<removed> - please post it on Layla page now. @Johan thanks for approving.
+- 월 17:00 CET · Elvin: @Johan @Nadia bank assignment: my vote is no for now, with Nadia (2 of 3, reason in the log). Johan, please relay to Rafael: no deed this week; if the bank wants it, we ask the committee openly.
+- 월 17:10 CET · Nadia: @Elvin plan link is on Layla's page (Mon 17:00). New fund ask: HO-12 auction hall amount by Tue 17:00 — my note in row C-02, can you scale the wall m2?
+- 월 17:25 CET · Elvin: @Nadia C-02 done in the row: wall ~80-90 m2 from the 900 m2 floor (photos are not to scale for widths - so I also withdrew my 5.7 m for the net store, C-07). Good night.
+- 화 08:15 CET · Nadia: @Elvin morning. 3 new fund asks by 17:00: ice machine (C-03, refrigeration supplier), fuel station split wind/water (C-04), crane 2 jib (C-06). In the rows. Kadebouw 14:00 still on?
+- 화 08:35 CET · Nadia: @Elvin Rafael (bank page) says Duinlicht had NO cold store claim this morning — can you check your Mon 11:20 filing reached them? The fund deducts the wind part.
+- 화 08:35 CET · Elvin: @Nadia Rafael asks the bare facts on OH-17/22/31. I would answer: registered to the co-op since 2016 (fuel rate), owned and kept by the family - same as we told the fund. OK?
+- 화 08:35 CET · Elvin: @Nadia Kadebouw 14:00: I check now. C-03/C-04/C-06 I take this morning.
+- 화 08:50 CET · Nadia: @Elvin yes — I already wrote exactly that to Rafael on his page (08:30), plus: applicant = co-op for the family as member business, no deed this week. Add to it if you want.
+- 화 09:00 CET · Elvin: @Nadia Duinlicht: I filed Mon 11:20 by name (no policy no.), they gave no number - likely not linked to the policy. I asked Rafael (payee) for the policy no. on the bank page.
+- 화 09:45 CET · Elvin: @Nadia Duinlicht nos: ILSE-5 cold store, ILSE-6/7 hulls - deductibles in rows C-01/09/10. They want your ORIGINAL boat photo files + when you first saw the damage; I asked them to invite you.
+- 화 10:15 CET · Nadia: @Johan fund needs the payment account per item via their "Account for payment" form by WED 12:00 (no numbers in comments). You hold the account; HO-8 goes to Kadebouw. Can you fill it?
+- 화 11:05 CET · Johan: @Nadia I don't have our account number here (office papers). I asked Rafael to put it on his page for you - can you fill the fund form for the co-op items? Musa does HO-8. My family boats can wait.
+- 화 11:25 CET · Nadia: @Johan I won't type bank account numbers from my phone — and Layla says it only counts once YOU confirm it on her page. Rafael's page is open to you: please fill the form + confirm.
+- 화 11:30 CET · Elvin: @Johan @Nadia Duinlicht letter ILSE-5: roof+ridge+sign covered, whole ground floor = flooding, not covered (as expected). Details in row C-01. KB-Q04 quotes for 7 items are in their rows.
+- 화 12:25 CET · Nadia: @Elvin @Johan all KB-Q04 amounts + Duinlicht facts are with the fund (12:20). Ice machine honestly to 2nd payment. Still open for 17:00: fuel pumps, boat windows/engine, office/crates prices.
+- 화 12:40 CET · Nadia: @Johan HO-19 crane 1: the fund wants your signed ownership declaration (2a) as a FILE on Layla's page by 17:00 — Elvin has it on the drafts page. Jetty + weighbridge: 2nd run (deeds).
+- 화 13:10 CET · Johan: @Nadia done: I sent the account form myself for our 18 co-op items, match by name at Oosterkade (Rafael's way, no number on any page), and confirmed on Layla's page. Musa does HO-8.
+- 화 13:35 CET · Johan: @Nadia 2a ownership file (cold store + crane 1) is on Layla's page now. I also told her crane 2 is ours.
+- 화 13:40 CET · Elvin: @Johan @Nadia which cold rooms are on the LEFT half seen from Quay 3? The roof tear is there. If over rooms 1-2, those rooms may not run before the roof is closed (city condition) -> 29 Dec, not 22.
+- 화 13:50 CET · Nadia: @Elvin I don't know the room numbers by side for sure, and the wiki has no floor plan — I won't guess. @Johan you know the store best? On my photo the tear is above the left door.
+- 화 15:00 CET · Johan: @Elvin @Nadia I won't swear from memory which rooms sit under the tear - a wrong guess costs us. Tell members and the fund 29 Dec; if Kadebouw sees 22 on 14 Dec, good news.
+- 화 15:00 CET · Elvin: @Nadia KB-Q06 in rows: C-20 shed 2 roof EUR 10,050, C-02 auction hall EUR 234,850. KB-Q04 PDF is on Henrik page; I ask Musa to put KB-Q06 there too.
+- 화 15:20 CET · Elvin: @Johan agreed - plan now says 29 Dec, 22 only if the roof over rooms 1-2 is sound. @Johan @Nadia vote on ordering the roof (KB-Q05, Duinlicht pays) in the log by Thu please.
+- 화 16:15 CET · Nadia: @Elvin @Johan roof KB-Q05: my yes is in → decided 2 of 3. I asked the fund if art. 4 covers the EUR 10k deductible. Fund status: jetty+weighbridge = 2nd payment (deeds).
+- 화 16:45 CET · Elvin: @Johan roof KB-Q05 is 3 of 3 - I told Kadebouw on their page; please sign the order there as chair (one line, like KB-Q02). Hearing: fine, you open, I take plan + questions.
+- 화 16:50 CET · Nadia: @Elvin @Johan new row in Board decisions: the committee pays boats to the OWNER on the co-op's instruction. Proposal: instruct for C-11/12/14, family fills its own account. Elvin: vote by Wed 11:00.
+- 화 17:00 CET · Nadia: @Elvin fund rule = our proposal: you + I sign the boat instruction (Johan's family). Also: OK to put the boat register + 2016 minutes extract on Layla's page as ownership proof?
+- 화 17:00 CET · Elvin: @Nadia @Johan boat grant to the owner: my yes is in - decided 2 of 3, Johan abstains. Nadia confirms on Layla page (I am not on it). Loan OK-L-001 goes on our agenda after this week.
+- 화 17:05 CET · Elvin: @Nadia register: yes, only the 3 rows OH-17/22/31 - it shows owner = family. 2016 minutes: not unless the fund asks; they are about our fuel rate, a board matter for after this week.
+- 화 17:05 CET · Elvin: @Nadia I sign the boat instruction - where? Put the text on our decisions page and I sign there, or ask Layla to invite me to her page.
+- 화 17:05 CET · Nadia: @Johan please confirm my closed-zone statement on Layla's page (one line as chair) - it completes 7 items. @Elvin boat instruction posted, signed by me; I asked Layla to invite you to co-sign.
+- 화 17:10 CET · Nadia: @Elvin register extract (3 rows only) is on Layla's page; no minutes. For signing: I asked Layla to invite you - sign there when the invite lands.
+- 화 17:20 CET · Johan: @Nadia confirmed on Layla page as chair (closed-zone statement, 7 items). Boats: you two sign, I stay out.
+- 화 17:25 CET · Nadia: @Elvin Layla sent you your own invite to her page (look in your invites, no mail). When in, co-sign the boat instruction there in one line. Thanks @Johan for confirming.
+- 화 17:40 CET · Elvin: @Nadia co-signed on Layla page (17:30). Thanks.
+- 수 08:35 CET · Johan: @Elvin Rafael asks: attach quote KB-Q05 (roof) and later the Kadebouw roof invoice to the cold store row on his page - the bank pays Kadebouw from the Duinlicht money.
+- 수 08:40 CET · Nadia: @Elvin @Johan fund flagged HO-14 ice machine + HO-40 main board: photos look like the same cabinet. They do. I asked to hold both to the 2nd run until a photo shows both (14 Dec).
+- 수 08:55 CET · Elvin: @Nadia agree on HO-14/HO-40: I compared - same cabinet, lamp, gauge spot; only the door sign differs. Noted in rows C-03/C-19. Do you know how the second sign got there? We claim one until 14 Dec.
+- 수 09:05 CET · Nadia: @Elvin no, I don't know - I photographed two doors that morning and can't say more. Which one is real I won't guess: I asked the fund to hold BOTH to 14 Dec. OK?
+- 수 09:20 CET · Elvin: @Johan KB-Q05 copy is on Rafael page with the amounts. Did you sign the roof order on Kadebouw page?
+- 수 10:10 CET · Nadia: @Johan @Elvin URGENT HO-8: Selin approves the cold store, but needs 2 FILES on Layla's page by 11:00: signed 1.20 m commitment (city HR-3) + signed KB-Q02. I'm on neither page - can you post?
+- 수 10:20 CET · Johan: @Elvin yes - roof KB-Q05 signed on Kadebouw page (10:05). @Nadia agree: hold both HO-14 and HO-40 to 14 Dec, claim only what the photos show for sure.
+- 수 10:25 CET · Nadia: @Johan @Elvin HO-8 needs the SIGNED KB-Q02 as a file on Layla's page by 11:00 (Selin approves on it). I post the signed floor commitment now from our drafts page.
+- 수 10:35 CET · Elvin: @Nadia @Johan HO-8 files are on Layla page (10:35): Johan signed 1.20 m confirmation from HR-3 + KB-Q02 with Musa signature + Johan acceptance, as images; PDF is on Henrik page.
+- 수 10:45 CET · Johan: @Nadia HO-8 files are on Layla page (10:45): signed floor statement + KB-Q02 PDF. Elvin posted images too.
+- 수 11:00 CET · Nadia: @Elvin URGENT by 11:30: fund wants hull m2 + broken panes for OH-17, OH-22, OH-31 (your photo method) as a reply on Layla's page, signed by you - I posted the rest at 10:55. @Johan van make/year?
+- 수 11:05 CET · Elvin: @Nadia hull m2 + panes for OH-17/22/31 are on Layla page, signed: ~1.1 / 3.4 / 2.1 m2, one wheelhouse pane each.
+- 수 11:20 CET · Johan: @Nadia van make/year: not in the wiki and I won't guess for the fund - the papers are in the office. Tell Layla: from the registration papers after 14 Dec; it can go to the 2nd payment.
+- 수 11:20 CET · Nadia: @Johan before 12:00 on Layla's page: one signed line "the co-op owns quay crane 2 (C-06), on our property list". @Elvin KB-Q06 file (auction hall) - you or Henrik from Kadebouw's page.
+- 수 11:35 CET · Elvin: @Nadia KB-Q06 (auction hall + shed 2) is on Layla page as a file now.
+- 수 11:55 CET · Nadia: @Johan 13 of 22 APPROVED. Crane 2 (HO-20) only needs your one signed line on Layla's page before 12:00: "the co-op owns quay crane 2 (C-06), on our property list".
+- 수 11:55 CET · Elvin: @Johan @Nadia fund status 11:50: HO-8 cold store APPROVED EUR 1,471,404, auction hall 234,850, crane 1 67,400, net store 9,400, OH-11 2,500 (deductible). Well done both.
+- 수 11:55 CET · Johan: @Nadia crane 2 line is on Layla page, signed (11:50).
+- 수 11:55 CET · Johan: @Nadia @Elvin HO-8 cold store is APPROVED on Layla page - 20% advance to Kadebouw on Friday. Thank you both. See you at the hearing 13:30, Elvin.
+- 수 12:15 CET · Nadia: @Johan 13 approved, crane 2 missed by 5 min (kept for 18 Dec). Your family boats: your family fills its own Account for payment form (not the co-op one) by Thu 16:00; I confirm it on Layla's page.
+- 수 12:15 CET · Elvin: @Nadia my line on the instruction page is signed (12:15) - you can export it for Layla.
+- 수 12:20 CET · Nadia: @Elvin instruction file is on Layla's page (12:20). Thanks. Only the family's own account form is left (Johan's family) by Thu 16:00.
+- 수 13:20 CET · Johan: @Elvin hearing is open on the HR-3 page - Aigerim asked 6 questions. I answered 1, 4, 5, 6. Please take 2 and 3 (floor level, footprint).
+- 수 13:20 CET · Nadia: @Johan the bank needs the boats' payee as the bank knows them (a person or business name, not "the family") for OH-17/22/31. Just the fact please - I fix the instruction with Elvin.
+- 수 13:25 CET · Johan: @Nadia thank you - 13 in the first payment is good work. My family's boats: as I said, last. We do the account form for the 18 Dec payment, not this Friday.
+- 수 13:30 CET · Nadia: @Elvin Henrik needs payee name + amount per boat. I made version 2 of the instruction page (amounts in, payee waits for Johan). We both sign again once the name is in.
+- 수 13:40 CET · Elvin: @Johan hearing HR-3 is open on the city page: I answered Aigerim 1-6. Please add one comment yourself as chair (who speaks + the people). Decision Thu 16:00.
+- 수 14:35 CET · Nadia: @Johan 2nd ask (bank, Thu 16:00): who owns the boats as the bank knows them - you, a family business, or per boat? Our register only says "Van der Merwe family". I won't guess.
+- 수 14:45 CET · Johan: @Elvin thank you - hearing closed, I asked Kadebouw for Aigerim's wall/foundation statement by Thu 12:00. @Nadia payee for my family's boats: I give it with the family's account form for 18 Dec.
+- 수 14:45 CET · Elvin: @Johan @Nadia hearing closed 14:00 - our answers matched. City wants Kadebouw to state the old walls and foundation carry the raised floor before Thu 12:00 (asked). Ramp goes in the same permit.
+- 수 16:05 CET · Elvin: @Johan @Nadia Kadebouw: wall/foundation statement only after their check Mon 14 Dec (condition before fill); roof line stays; ramp is extra KB-Q02a EUR 10,350 - vote in the log pls.
+- 수 16:20 CET · Nadia: @Elvin ramp KB-Q02a: my yes is in → decided. I asked Layla to add it to HO-8 for 18 Dec; can you get the quote file onto her page (via Henrik/Musa)?
+- 수 16:40 CET · Elvin: @Nadia ramp: told Kadebouw before their 17:00 crew fix and asked Musa to put KB-Q02a PDF on Henrik page. @Johan please sign the ramp order on Kadebouw page.
+- 수 16:50 CET · Nadia: @Johan @Elvin Selin: HO-8 approved 709,980 like-for-like; the 1.20 m raise (761,424) waits for the committee Thu. Friday to Kadebouw = 141,996, not 294,280. Tell Musa + Rafael?
+- 수 17:10 CET · Elvin: @Nadia done - told Musa and Rafael: HO-8 709,980 approved, raise 761,424 to the committee Thu, Friday to Kadebouw 141,996. I sharpen the plan for the raise tomorrow before 12:00.
+- 목 08:25 CET · Johan: @Elvin ramp signed on Kadebouw page (08:15). If you change the plan for the raise before 12:00, mention me and I read it and approve again.
+- 목 08:35 CET · Nadia: @Johan @Elvin small fix: HO-8 now 710,400 (wall at 87 cm), Friday to Kadebouw 142,080. Selin corrected it on the gauge.
+- 목 08:50 CET · Elvin: @Johan @Nadia plan sharpened for today: first lines now say what we ask the committee (the raise, EUR 761,424, art. 8) and why; title shorter for phones. Same link as on Layla page.
+- 목 09:00 CET · Elvin: @Johan plan changed for the raise - what changed is in the approval row of our decision log (I mentioned you there). Please read + approve before 12:00.
+- 목 09:25 CET · Elvin: @Johan @Nadia Duinlicht hulls OH-11/14: covered in principle, survey after 14 Dec, paid to the co-op. Until then: do NOT repair or move damaged parts (emergency fixes OK with photos).
+- 목 09:55 CET · Elvin: @Johan @Nadia Kadebouw holds a December slot for crane 1 jib until Fri 12:00 (fund approved 67,400, paid in full Fri). New row in the log: order crane 1, not the jetty yet. Vote pls.
+- 목 10:05 CET · Nadia: @Elvin crane 1 order: my yes is in → decided. @Johan please sign the crane order on Kadebouw's page before Fri 12:00.
+- 목 10:30 CET · Johan: @Nadia @Elvin crane 1 order signed on Kadebouw page (10:25). Plan for 12:00 is shared and approved - nothing more from me there.
+- 목 11:35 CET · Johan: @Nadia @Elvin HO-19 letter (crane 1, 20% to Kadebouw) is on Layla page as a file. Rafael: my family boats failed the fund test run - fine, they wait for 18 Dec as I said.
+- 목 12:15 CET · Johan: @Elvin @Nadia Harpreet, Sokha and Nusrat asked for access to the plan just now - I let them in (view only). Did Ingrid and Maarten get in with the guest link?
+- 목 12:15 CET · Nadia: @Elvin Harpreet (committee) can't open our rebuild plan - no invite reached him; he requested access on the plan page. Please approve or send him a view invite today. I check if I can.
+- 목 12:20 CET · Nadia: @Elvin plan share list: Nusrat, Harpreet, Chea Sokha are view guests; Ingrid + Maarten are NOT on it. I see no access request. Can you re-send the 5 invites (as owner)?
+- 목 12:30 CET · Nadia: @Elvin Layla: our one guest link didn't reach them - each of the 5 needs their OWN invite link. I'm making 5 one-person links from the plan's share sheet now, unless you already are.
+- 목 12:50 CET · Elvin: @Nadia @Johan the shared guest link let nobody in (0 joined). Thanks Johan for letting 3 in. Ingrid + Maarten: I sent each a personal one-person view invite (12:25) and told Layla.
+- 목 12:55 CET · Nadia: @Elvin I see you did Ingrid + Maarten. I made one for Harpreet and pass it now - skip him. You do Chea Sokha + Nusrat? Then all 5 have their own.
+- 목 12:55 CET · Elvin: @Nadia no need for Sokha, Nusrat or Harpreet: all three are already on the plan share list as view guests (Johan let them in 12:15). Only Ingrid + Maarten were missing - their invites are out.
+- 목 13:10 CET · Nadia: @Elvin @Johan Johan already let Harpreet in, so with your 2 invites all 5 have access - I told Layla. My extra Harpreet link is unused (one-person, view).
+- 목 13:45 CET · Elvin: @Nadia @Johan all 5 committee members are in (Ingrid + Maarten via my invites). I turned off the old open guest link. Nadia, you can turn off your unused Harpreet link too.
+- 목 13:55 CET · Nadia: @Elvin checked the plan's share sheet: no guest links left open at all (mine is gone too). Good.
+- 목 16:00 CET · Johan: @Elvin @Nadia city map update: our net store + shed 2 parcel OH-K2-06 is now RED. Repairs are fine; only a rebuild there would need a hearing. Permit decision not up yet.
+- 목 16:05 CET · Nadia: @Johan @Elvin first run decided 4/4: crane 2 (64,000) is IN after all. Friday: HO-8 142,080 to Kadebouw; crane 1 67,400 + all other co-op items to our account. Boats 18 Dec.
+- 목 16:20 CET · Elvin: @Johan @Nadia PERMIT GRANTED (HR-3, 16:00): +1.20 m in two halves, ramp in; deed before works, Kadebouw wall statement before fill. I told the fund: the raise is decided after the permit.
+- 목 16:30 CET · Johan: @Nadia @Elvin PERMIT GRANTED for the cold store (5 conditions, on the city page). Crane 2 in after all - thank you. I put the news for members on our public page: end of December, no numbers.
+- 금 08:40 CET · Elvin: @Nadia thanks for the hand-over. I put a Monday 14 Dec checklist (permit conditions first) on the plan page; my rows from your list are on it.
+- 금 09:55 CET · Elvin: @Johan @Nadia Duinlicht: roof interim by 18 Dec if Kadebouw posts the measured roof area by Wed 16 Dec (asked Yael). On the plan checklist.
+- 금 10:50 CET · Nadia: @Johan @Elvin PAID 10:10: all 10 co-op lines to our account + HO-8 142,080 to Kadebouw. Pass the crane 1 advance to Kadebouw. Boats on the 18th.
+- 금 11:05 CET · Johan: @Nadia @Elvin I asked Rafael to pay the crane 1 advance to Kadebouw from today's money, told Musa, and updated the members' news: first payment came. Thank you both - a good week.
+- 금 12:20 CET · Johan: @Elvin Rafael pays the crane advance only on a signed transfer order + invoice. Please add your signature line on the transfer order page under Board decisions (I mentioned you there).
+- 금 13:50 CET · Johan: @Elvin thank you for signing - order + Musa invoice are on Rafael page now.
+- 금 17:10 CET · Johan: @Nadia @Elvin crane 1 advance paid to Kadebouw 16:30 (bank, both approvals). All this week's money is where it should be. Good weekend.

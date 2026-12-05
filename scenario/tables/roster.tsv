@@ -1,0 +1,31 @@
+slug	name	co	servers	locale	tz	engine	device	second	work	wake	lang	cet
+f-ingrid	Ingrid Solbakken	F	fund,city	nb-NO	Europe/Amsterdam	webkit	iPhone 15	firefox:-	08:00-18:00	75	nb	0
+f-selin	Selin Arıkan	F	fund	tr-TR	Europe/Amsterdam	chromium	-	-	08:00-18:00	80	tr	0
+f-dimitris	Dimitris Stavrakakis	F	fund,ins	el-GR	Europe/Amsterdam	firefox	-	-	08:00-18:00	70	el	0
+f-oksana	Oksana Hrytsenko	F	fund	uk-UA	Europe/Amsterdam	webkit	iPad (gen 7)	-	09:00-18:00	80	uk	0
+f-layla	Layla Haddad	F	fund	ar-LB	Europe/Amsterdam	chromium	-	webkit:iPhone 15	08:00-18:00	60	ar	0
+f-henrik	Henrik Damgaard	F	fund,bank	da-DK	Europe/Amsterdam	chromium	-	-	08:00-18:00	75	da	0
+g-maarten	Maarten Verbeek	G	city,fund	nl-NL	Europe/Amsterdam	webkit	iPhone 15	-	08:30-17:30	90	nl	0
+g-aigerim	Aigerim Sadykova	G	city	kk-KZ	Europe/Amsterdam	chromium	-	-	08:00-18:00	70	kk	0
+r-harpreet	Harpreet Kaur Sandhu	R	city,fund	pa-IN	Europe/Amsterdam	firefox	-	webkit:iPhone 15	08:00-18:00	80	pa	0
+o-sokha	Chea Sokha	O	city,fund	km-KH	Europe/Amsterdam	webkit	-	-	08:30-17:30	90	km	0
+w-yijun	林 怡君 (Lin Yi-chun)	W	water	zh-TW	Europe/Amsterdam	firefox	-	-	08:00-18:00	65	zh-Hant	0
+w-jure	Jure Kastelic	W	water	sl-SI	Europe/Amsterdam	webkit	-	-	08:30-17:30	85	sl	0
+i-lorenzo	Lorenzo Bassi	I	ins	it-IT	Europe/Amsterdam	chromium	-	-	08:00-18:00	75	it	0
+i-shirin	Shirin Rahmani	I	ins	fa-IR	Europe/Amsterdam	webkit	iPad (gen 7)	chromium:-	08:00-18:00	70	fa	0
+i-camille	Camille Fournier	I	ins	fr-FR	Europe/Amsterdam	firefox	-	-	08:00-18:00	75	fr	0
+b-kyaw	Kyaw Zin Aung	B	bank	my-MM	Europe/Amsterdam	chromium	-	-	08:00-17:30	90	my	0
+b-rafael	Rafael Nogueira	B	bank,comm	pt-BR	Europe/Amsterdam	webkit	-	webkit:iPhone 15	08:00-18:00	70	pt-BR	0
+b-misaki	佐藤 美咲 (Sato Misaki)	B	bank	ja-JP	Europe/Amsterdam	chromium	-	-	08:00-18:00	65	ja	0
+c-johan	Johan van der Merwe	C	comm,fund,bank	af-ZA	Europe/Amsterdam	firefox	-	-	08:00-18:00	80	af	0
+c-nadia	Nadia Qureshi	C	comm,fund	ur-PK	Europe/Amsterdam	chromium	Pixel 7	-	08:00-18:00	70	ur	0
+c-elvin	Elvin Məmmədov	C	comm,build	az-AZ	Europe/Amsterdam	chromium	-	-	08:00-18:00	65	az	0
+m-stefan	Stefan Brandt	M	comm,bank	de-DE	Europe/Amsterdam	webkit	-	webkit:iPhone 15	08:00-18:00	75	de	0
+m-lan	Nguyễn Thị Lan	M	comm,bank,fund	vi-VN	Europe/Amsterdam	chromium	-	-	08:00-18:00	60	vi	0
+m-yutong	周 雨桐 (Zhou Yutong)	M	comm	zh-CN	Europe/Amsterdam	webkit	-	-	09:00-18:00	85	zh-Hans	0
+v-nikola	Nikola Jevremović	V	city,build	sr-RS	Europe/Amsterdam	chromium	-	webkit:iPhone 15	08:00-18:00	70	sr	0
+v-rohit	Rohit Kesarwani	V	city	hi-IN	Europe/Amsterdam	firefox	-	-	08:00-18:00	80	hi	0
+k-musa	Musa Abdullahi	K	build,comm	ha-NG	Europe/Amsterdam	chromium	-	chromium:Pixel 7	08:00-17:30	75	ha	0
+k-yael	Yael Ben-Ami	K	build	he-IL	Europe/Amsterdam	webkit	iPhone 15	webkit:iPad (gen 7)	08:00-18:00	65	he	0
+a-nusrat	Nusrat Jahan	A	audit,fund	bn-BD	Europe/Amsterdam	firefox	-	-	08:00-18:00	75	bn	0
+n-nurul	Nurul Huda Ismail	N	press	ms-MY	Europe/Amsterdam	webkit	-	webkit:iPhone 15	08:00-18:00	70	ms	0

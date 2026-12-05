@@ -1,0 +1,86 @@
+{
+ "fund": {
+  "org": "F",
+  "admin": "f-layla",
+  "browser": "https://fund.leafen.example",
+  "mcp": "https://fund.leafen.example/api/leafen/mcp",
+  "public_sites": {
+   "herstelfonds": "https://fund.leafen.example/site/herstelfonds"
+  }
+ },
+ "city": {
+  "org": "G·R·O·V",
+  "admin": "g-aigerim",
+  "browser": "https://city.leafen.example",
+  "mcp": "https://city.leafen.example/api/leafen/mcp",
+  "public_sites": {
+   "stadhuis": "https://city.leafen.example/site/stadhuis",
+   "veerdienst": "https://city.leafen.example/site/veerdienst",
+   "ombudsman": "https://city.leafen.example/site/ombudsman"
+  }
+ },
+ "water": {
+  "org": "W",
+  "admin": "w-yijun",
+  "browser": "https://water.leafen.example",
+  "mcp": "https://water.leafen.example/api/leafen/mcp",
+  "public_sites": {
+   "waterschap": "https://water.leafen.example/site/waterschap"
+  }
+ },
+ "ins": {
+  "org": "I",
+  "admin": "i-camille",
+  "browser": "https://ins.leafen.example",
+  "mcp": "https://ins.leafen.example/api/leafen/mcp",
+  "public_sites": {
+   "duinlicht": "https://ins.leafen.example/site/duinlicht"
+  }
+ },
+ "bank": {
+  "org": "B",
+  "admin": "b-misaki",
+  "browser": "https://bank.leafen.example",
+  "mcp": "https://bank.leafen.example/api/leafen/mcp",
+  "public_sites": {
+   "oosterkade": "https://bank.leafen.example/site/oosterkade"
+  }
+ },
+ "comm": {
+  "org": "C·M",
+  "admin": "m-lan",
+  "browser": "https://comm.leafen.example",
+  "mcp": "https://comm.leafen.example/api/leafen/mcp",
+  "public_sites": {
+   "vissers": "https://comm.leafen.example/site/vissers",
+   "ondernemers": "https://comm.leafen.example/site/ondernemers"
+  }
+ },
+ "build": {
+  "org": "K",
+  "admin": "k-yael",
+  "browser": "https://build.leafen.example",
+  "mcp": "https://build.leafen.example/api/leafen/mcp",
+  "public_sites": {
+   "kadebouw": "https://build.leafen.example/site/kadebouw"
+  }
+ },
+ "audit": {
+  "org": "A",
+  "admin": "a-nusrat",
+  "browser": "https://audit.leafen.example",
+  "mcp": "https://audit.leafen.example/api/leafen/mcp",
+  "public_sites": {
+   "rekenkamer": "https://audit.leafen.example/site/rekenkamer"
+  }
+ },
+ "press": {
+  "org": "N",
+  "admin": "n-nurul",
+  "browser": "https://press.leafen.example",
+  "mcp": "https://press.leafen.example/api/leafen/mcp",
+  "public_sites": {
+   "havenbrief": "https://press.leafen.example/site/havenbrief"
+  }
+ }
+}

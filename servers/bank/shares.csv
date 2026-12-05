@@ -1,0 +1,23 @@
+kind,page,principal_type,principal,role,by,created KST,note
+page_permission,Payment instructions — Herstelfonds Oosthaven,email,f-henrik@herstelfonds.example,edit,Misaki Sato,2026-12-05 12:50:11,2026-12-05 12:50:11
+page_permission,Bank team — Oosthaven storm week,user,Kyaw Zin Aung (b-kyaw),edit,Misaki Sato,2026-12-05 12:50:57,2026-12-05 12:50:57
+page_permission,Bank team — Oosthaven storm week,user,Rafael Nogueira (b-rafael),edit,Misaki Sato,2026-12-05 12:50:58,2026-12-05 12:50:58
+page_permission,Payment instructions — Herstelfonds Oosthaven,user,Kyaw Zin Aung (b-kyaw),edit,Misaki Sato,2026-12-05 12:50:58,2026-12-05 12:50:58
+page_permission,Payment instructions — Herstelfonds Oosthaven,user,Rafael Nogueira (b-rafael),comment,Misaki Sato,2026-12-05 12:50:58,2026-12-05 13:59:19
+page_permission,Vissers Coöperatie Oosthaven — requests to Oosterkade Spaarbank,workspace,q2kqri5cfvef520,edit,Rafael Nogueira (b-rafael),2026-12-05 12:51:38,2026-12-05 12:52:47
+page_permission,Vissers Coöperatie Oosthaven — requests to Oosterkade Spaarbank,email,c-johan@oosthaven.example,edit,Rafael Nogueira (b-rafael),2026-12-05 12:53:37,2026-12-05 12:53:37
+page_permission,Ondernemers Oosthaven — requests to Oosterkade Spaarbank,workspace,q2kqri5cfvef520,edit,Rafael Nogueira (b-rafael),2026-12-05 12:54:03,2026-12-05 12:54:34
+page_permission,Ondernemers Oosthaven — requests to Oosterkade Spaarbank,email,m-lan@oosthaven.example,edit,Rafael Nogueira (b-rafael),2026-12-05 12:55:10,2026-12-05 12:55:10
+page_permission,Ondernemers Oosthaven — requests to Oosterkade Spaarbank,email,m-stefan@ondernemers-oosthaven.example,edit,Rafael Nogueira (b-rafael),2026-12-05 13:00:23,2026-12-05 13:00:23
+page_permission,Hotel Kaap — loan renewal and storm (Stefan Brandt · Oosterkade),workspace,q2kqri5cfvef520,edit,Rafael Nogueira (b-rafael),2026-12-05 13:07:39,2026-12-05 13:08:10
+page_permission,Hotel Kaap — loan renewal and storm (Stefan Brandt · Oosterkade),user,Stefan Brandt (m-stefan),edit,Rafael Nogueira (b-rafael),2026-12-05 13:08:46,2026-12-05 13:08:46
+page_permission,Payment instructions — Herstelfonds Oosthaven,email,f-ingrid@herstelfonds.example,comment,Misaki Sato,2026-12-05 13:12:54,2026-12-05 13:12:54
+page_permission,Vissers Coöperatie Oosthaven — requests to Oosterkade Spaarbank,email,c-nadia@oosthaven.example,edit,Rafael Nogueira (b-rafael),2026-12-05 13:37:31,2026-12-05 13:37:31
+page_permission,Vissers Coöperatie Oosthaven — requests to Oosterkade Spaarbank,email,c-elvin@oosthaven.example,edit,Rafael Nogueira (b-rafael),2026-12-05 13:38:12,2026-12-05 13:38:12
+page_permission,Hotel Kaap — payment deferral,user,Rafael Nogueira (b-rafael),full_access,Rafael Nogueira (b-rafael),2026-12-05 15:13:35,2026-12-05 15:13:35
+page_permission,Kadebouw ↔ Oosterkade Spaarbank — account for incoming payments,email,k-musa@kadebouw.example,comment,Misaki Sato,2026-12-05 15:16:46,2026-12-05 15:16:46
+page_permission,Kadebouw ↔ Oosterkade Spaarbank — account for incoming payments,user,Rafael Nogueira (b-rafael),view,Misaki Sato,2026-12-05 16:07:50,2026-12-05 16:07:50
+public_share,Oosterkade Spaarbank — Oosthaven storm customers,,,view,,,enabled=1 web=0
+public_site,"{""id"": ""JF8u3s5iPFKMsf4"", ""workspace_id"": ""q2kqri5cfvef520"", ""root_page_id"": ""73148cc2-22cc-48a0-8355-f7fa3f98fe91"", ""share_link_id"": ""RLweXjzLB6JDxxy"", ""slug"": ""oosterkade"", ""published"": 1, ""revision"": 1, ""updated_at"": ""2026-12-05T03:47:20.179803149Z"", ""title"": """", ""description"": """", ""theme"": ""syst",,,,,,
+workspace_invitation,Oosterkade Spaarbank,,b-kyaw@oosterkade.example,,,2026-12-05 12:45:42,joined
+workspace_invitation,Oosterkade Spaarbank,,b-rafael@oosterkade.example,,,2026-12-05 12:45:52,joined

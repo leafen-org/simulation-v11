@@ -1,0 +1,61 @@
+loan_id,borrower,purpose_collateral,balance_eur,status,maturity
+OK-L-001,Vissers Coöperatie Oosthaven,boats OH-17/OH-22/OH-31,2100000,performing,2029-06-30
+OK-L-002,Vissers Coöperatie Oosthaven,cold store,650000,performing,2031-03-31
+OK-L-003,Hotel Kaap,mortgage hotel,1400000,watch,2027-01-15
+OK-L-004,Café Nogueira,business loan,45000,performing,2028-09-30
+OK-L-005,Café Lantaarn,business loan,30000,performing,2027-12-31
+OK-L-006,Gasthuis Meeuw,mortgage,90000,performing,2030-05-31
+OK-L-007,Kadebouw,working capital,120000,watch,2027-02-28
+OK-L-008,Guesthouse Zeezicht,mortgage,315000,performing,2032-01-31
+OK-L-009,Bar Ankerplaats,business loan,60000,performing,2029-04-30
+OK-L-010,Private client 010,mortgage,380000,performing,2030-07-28
+OK-L-011,Kinderopvang Zoutpan,business loan,62000,performing,2031-02-28
+OK-L-012,Dierenarts Walvis,business loan,356000,performing,2028-04-28
+OK-L-013,Private client 013,mortgage,28000,performing,2031-12-28
+OK-L-014,Schildersbedrijf Getijde,business loan,61000,performing,2027-03-28
+OK-L-015,Fietsenmaker Waddenblik,business loan,232000,performing,2033-02-28
+OK-L-016,Private client 016,mortgage,228000,watch,2028-11-28
+OK-L-017,Opslag Zeewind,business loan,85000,performing,2030-06-28
+OK-L-018,Private client 018,mortgage,328000,performing,2032-07-28
+OK-L-019,Slagerij Getijde,equipment,368000,performing,2033-04-28
+OK-L-020,Bouwmarkt Zeester,equipment,321000,watch,2027-05-28
+OK-L-021,Private client 021,mortgage,106000,performing,2029-11-28
+OK-L-022,Private client 022,mortgage,64000,watch,2030-04-28
+OK-L-023,Bakkerij Golfslag,equipment,180000,performing,2033-02-28
+OK-L-024,Bloemist Oostkade,equipment,375000,performing,2029-09-28
+OK-L-025,Private client 025,mortgage,290000,performing,2029-10-28
+OK-L-026,Kinderopvang Kabeljauw,equipment,272000,performing,2031-12-28
+OK-L-027,Makelaardij Het Anker,business loan,274000,performing,2031-01-28
+OK-L-028,Dierenarts Waddenblik,equipment,347000,performing,2033-02-28
+OK-L-029,Koffiebar Zeester,business loan,135000,performing,2031-07-28
+OK-L-030,Visrokerij Duinzicht,equipment,180000,performing,2027-06-28
+OK-L-031,Private client 031,mortgage,247000,performing,2030-12-28
+OK-L-032,Installatiebedrijf Golfslag,business loan,132000,non-performing,2031-09-28
+OK-L-033,Kapsalon De Boeg,equipment,42000,watch,2029-03-28
+OK-L-034,Yogastudio Zeester,equipment,181000,non-performing,2028-02-28
+OK-L-035,Visgroothandel Kustlijn,business loan,157000,performing,2028-10-28
+OK-L-036,Private client 036,mortgage,94000,performing,2031-09-28
+OK-L-037,Schildersbedrijf Oosterlicht,business loan,242000,performing,2030-03-28
+OK-L-038,Taxi De Haven,equipment,80000,performing,2033-11-28
+OK-L-039,Garage Meeuwenhoek,equipment,205000,non-performing,2031-11-28
+OK-L-040,Wasserette Waddenblik,business loan,91000,performing,2030-08-28
+OK-L-041,Makelaardij Meeuwenhoek,business loan,83000,watch,2030-02-28
+OK-L-042,Visrokerij Waddenblik,equipment,217000,performing,2029-09-28
+OK-L-043,Garage De Golf,business loan,144000,performing,2031-06-28
+OK-L-044,Yogastudio Waddenblik,business loan,338000,performing,2032-11-28
+OK-L-045,Autoverhuur Waddenblik,business loan,216000,performing,2031-02-28
+OK-L-046,Private client 046,mortgage,186000,performing,2031-12-28
+OK-L-047,Kinderopvang Het Anker,equipment,398000,performing,2033-05-28
+OK-L-048,Private client 048,mortgage,247000,performing,2033-07-28
+OK-L-049,Opslag Zilvermeeuw,business loan,299000,performing,2031-06-28
+OK-L-050,Drukkerij Zilvermeeuw,equipment,276000,performing,2030-01-28
+OK-L-051,Private client 051,mortgage,37000,performing,2032-10-28
+OK-L-052,Private client 052,mortgage,384000,performing,2031-06-28
+OK-L-053,Private client 053,mortgage,313000,performing,2028-02-28
+OK-L-054,Private client 054,mortgage,134000,watch,2033-07-28
+OK-L-055,Visrokerij Golfslag,business loan,253000,performing,2031-04-28
+OK-L-056,Garage Kustlijn,equipment,166000,performing,2028-02-28
+OK-L-057,Zeilmakerij Het Anker,equipment,350000,performing,2033-09-28
+OK-L-058,Private client 058,mortgage,298000,performing,2028-11-28
+OK-L-059,Taxi De Steiger,equipment,225000,non-performing,2027-02-28
+OK-L-060,Brillenwinkel De Haven,business loan,276000,performing,2027-09-28

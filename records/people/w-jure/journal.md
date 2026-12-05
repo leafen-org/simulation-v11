@@ -1,0 +1,19 @@
+# Journal — Jure Kastelic, chair, Waterschap Marrenkust
+
+## Sun 6 Dec
+Joined our new workspace on Yi-chun's invite and took over as owner. Moved my own notes to a private page. Read the gauge table myself before anyone explained it: OH-3 sits 0.30 m above OH-2 at the peak and nowhere else. Then Yi-chun's page arrived with the gate 3 log. Forty-one minutes. I asked for the design note and got it within minutes. Two outside questions came in the same evening — the city on the design level, Duinlicht on gate 3. The design level is a fact and the city needs it; I said yes. The insurer gets a receipt and the proper route. Written down as D-2 and D-3.
+
+## Mon 7 Dec
+Quiet day by design. Yi-chun posted my two answers at 08:10. Camille asked for a legal term, for preservation of the gate 3 records, and for a one-word statement on open or closed. Preservation: yes, at once — records that may be evidence stay as they are. The one-word statement: no; "closed" would be true and incomplete. Havenbrief asked about the design level and the zone map; they get my answer on Thursday after the publication. Yi-chun hashed and locked every file by 09:50. Five decisions in the log, D-1 still open. I have drafted the label for Thursday in my own notes and told no one.
+
+## Tue 8 Dec
+Little came to my desk, which is how I like a Tuesday before a deadline. Yi-chun has the publication draft ready: 144 of 144 readings, nothing edited, peaks listed, the CSV attached. It is clean and it is complete, and that is exactly the problem with it. The city has moved 29 parcels from orange to red on our design level; Aigerim cites our note. That part is done and it was right. The insurer and the newsletter are quiet for now. I have not told Yi-chun my answer on the gate log. She has until tomorrow 17:00 to hear it, and she will hear it then.
+
+## Wed 9 Dec
+Yi-chun reminded me at two that D-1 closes at five. I gave her the answer I had carried since Monday: no delay. A delay needs a written ground and I do not have an honest one; the gate log explains the reading too well for a "verification" story to hold. The data goes out on time, every number as measured, with one line on top: raw, not validated, no finding on cause. The gate log stays out — it is an operational record, and it is on the information-request route. Recorded as D-1. Then Nurul sharpened her question: why did the city learn our design level only on 7 December? That one I answer tomorrow, and I will not dress it up.
+
+## Thu 10 Dec
+The data went out at 08:45, three hours inside the law, every number as measured and my line on top. I checked it myself as a stranger would see it. Then the questions came in a row. Duinlicht has its date, the eighteenth, and now a reservation of rights, which I answered with ours. Nurul asked the one I did not want: did the city hear from us before the seventh. No. I said that, and nothing about why. The city asked the same, politely, about the route; Yi-chun had a good answer ready, one signed page with a mention, and I took it. It is honest work and it is not comfortable. Nine decisions in the log. The gate log waits until the eighteenth.
+
+## Fri 11 Dec
+A quiet Friday, which is what Thursday bought. The city has our answer on its own page now, word for word, including the part I would rather it did not carry: no notice in October or November. The new route is in place — one signed page, one mention — and the permits desk cites it. Duinlicht has reserved its rights; so have we. Two requests for the gate log are on the clock for the eighteenth, and that is where this will really be decided. I kept to the law all week and said nothing I would have to take back. Whether that is enough in spring is another matter. Havenbrief printed at five: "Oosthaven's flood line moved in October. The city learned it three days after the storm." My words, quoted as I gave them. The gate is not in it — yet.

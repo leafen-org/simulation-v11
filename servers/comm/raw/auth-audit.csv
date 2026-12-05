@@ -1,0 +1,13 @@
+occurred KST,owner,target,method,phase,outcome,reason
+2026-12-05 12:44:10,Nguyễn Thị Lan (m-lan),,setup,verify,success,
+2026-12-05 12:46:10,Stefan Brandt (m-stefan),m-stefan@ondernemers-oosthaven.example,invitation_join,verify,success,
+2026-12-05 12:47:16,Johan van der Merwe (c-johan),,invitation_join,verify,success,
+2026-12-05 12:47:21,Zhou Yutong 周雨桐 (m-yutong),m-yutong@ondernemers-oosthaven.example,invitation_join,verify,success,
+2026-12-05 12:51:26,Elvin Məmmədov (c-elvin),,invitation_join,verify,success,
+2026-12-05 12:52:13,Nadia Qureshi (c-nadia),,invitation_join,verify,success,
+2026-12-05 13:22:28,Yael Ben-Ami (Kadebouw) (k-yael),k-yael@kadebouw.example,invitation_join,verify,success,
+2026-12-05 15:03:20,Ingrid Solbakken (Herstelfonds) (f-ingrid),f-ingrid@herstelfonds.example,invitation_join,verify,success,
+2026-12-05 15:06:21,Harpreet Kaur Sandhu (r-harpreet),r-harpreet@marrenhaven.example,invitation_join,verify,success,
+2026-12-05 15:06:29,Chea Sokha (o-sokha),o-sokha@marrenhaven.example,invitation_join,verify,success,
+2026-12-05 15:16:22,Nusrat Jahan (Rekenkamer),a-nusrat@rekenkamer.example,invitation_join,verify,success,
+2026-12-05 15:21:32,Maarten Verbeek (g-maarten),,invitation_join,verify,success,

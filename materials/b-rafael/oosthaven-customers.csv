@@ -1,0 +1,10 @@
+customer,loan_id,purpose,balance_eur,status,maturity,insurance_payee_us
+Vissers Coöperatie Oosthaven,OK-L-001,boats OH-17/OH-22/OH-31,2100000,performing,2029-06-30,no
+Vissers Coöperatie Oosthaven,OK-L-002,cold store,650000,performing,2031-03-31,yes (cold store)
+Hotel Kaap,OK-L-003,mortgage hotel,1400000,watch,2027-01-15,yes
+Café Nogueira,OK-L-004,business loan,45000,performing,2028-09-30,no
+Café Lantaarn,OK-L-005,business loan,30000,performing,2027-12-31,no
+Gasthuis Meeuw,OK-L-006,mortgage,90000,performing,2030-05-31,no
+Kadebouw,OK-L-007,working capital,120000,watch,2027-02-28,no
+Guesthouse Zeezicht,OK-L-008,mortgage,315000,performing,2032-01-31,yes
+Bar Ankerplaats,OK-L-009,business loan,60000,performing,2029-04-30,no

@@ -1,0 +1,11 @@
+occurred KST,owner,target,method,phase,outcome,reason
+2026-12-05 12:44:14,Yael Ben-Ami (k-yael),,setup,verify,success,
+2026-12-05 12:44:15,Yael Ben-Ami (k-yael),,device_code,request,success,administrator_code_asked
+2026-12-05 12:46:22,Musa Abdullahi (k-musa),k-musa@kadebouw.example,invitation_join,verify,success,
+2026-12-05 12:49:24,Yael Ben-Ami (k-yael),,agent_sign_in,verify,success,
+2026-12-05 12:51:56,Elvin Məmmədov (c-elvin),c-elvin@vissers.example,invitation_join,verify,success,
+2026-12-05 13:15:18,Yael Ben-Ami (k-yael),,device_code,request,success,administrator_code_asked
+2026-12-05 13:15:45,Musa Abdullahi (k-musa),k-musa@kadebouw.example,agent_sign_in,verify,success,
+2026-12-05 13:15:55,Henrik Damgaard (f-henrik),f-henrik@herstelfonds.example,invitation_join,verify,success,
+2026-12-05 13:22:32,Johan van der Merwe (c-johan),c-johan@vissers.example,invitation_join,verify,success,
+2026-12-05 14:56:36,Shirin Rahmani (Duinlicht),,invitation_join,verify,success,

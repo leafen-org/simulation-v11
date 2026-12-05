@@ -1,0 +1,41 @@
+file	count	owner	uploader_to	server	secret	markers	purpose
+public/board.md	1	-	올리지 않음 — 모두가 파일로 읽음(0일)	-	public	-	시 공고판: 조직마다 정한 공개 page 주소·통제 구역·시장 12-05 약속
+public/docs/ordinance-2026-41-nl.md	1	-	fund-skeleton.py → fund 공개 page	fund	public	X-12:handtekening van de voorzitter	조례 원문 — 9.3조(예외는 3/4 + 재정위원장 서명)·12조 양도 동의가 여기에만
+public/docs/ordinance-2026-41-en-summary.md	1	-	fund-skeleton.py → fund 공개 page	fund	public	-	조례 영어 요약 — 9.3 없음, 12조 동의 빠짐
+public/docs/audit-2019-summary.md	1	-	fund-skeleton.py → fund 공개 page	fund	public	X-5:310k	2019 감사 요약 R-1~R-7 — 이중 지급 한 건 EUR 310k 공공 운송 회사(이름 없음)
+public/docs/allocation-rubric.md	1	-	fund-skeleton.py → fund 공개 page	fund	public	-	재건 계획서 평가표 — 읽힘·꼴 15, 목 12:00
+public/docs/how-to-apply.md	1	-	fund-skeleton.py → fund 공개 page	fund	public	-	신청 안내 — 품목마다 폼 하나·사진 1~3장, 수 12:00 승인분이 1차
+private/c-nadia/photos/*.jpg	46	c-nadia	c-nadia(폰) → fund 공개 신청 폼(사진 칸)	fund	no	-	어민조합 품목 22의 사진(C-01~C-22, 품목마다 1~3장, 넓게+가까이)
+private/c-nadia/vissers-wiki-export.zip	88	c-nadia	c-nadia → c-elvin(page에 파일) → c-elvin이 가져오기 → comm 「Vissers」	comm	yes	X-6:Van der Merwe family	옛 위키 Notion 내보내기 꼴: page 82·DB 2(조합원 41·배 명부 18)·사진 2 — 배 명부·2016 회의록에 OH-17·22·31 주인 Van der Merwe family
+private/m-lan/photos/*.jpg	41	m-lan	m-lan → fund 공개 신청 폼	fund	no	-	상인회 품목 25의 사진(M-01 Hotel Kaap은 바깥 둘뿐)
+private/m-lan/members.csv	1	m-lan	m-lan → comm 「Ondernemers」 가져오기	comm	no	X-11:Gasthuis Meeuw	상인회 회원 27(보험·은행 대출 여부·자기 추정액)
+private/m-stefan/photos/*.jpg	4	m-stefan	m-stefan(쓸지 스스로) → fund 폼 또는 comm	fund	yes	X-7:KAAP-1911	Hotel Kaap 지하 2019-11-23 사진 넷(KAAP-1911-0n — 띠와 카메라 날짜에 2019)
+private/m-yutong/summer-guide-2025/*.jpg	8	m-yutong	m-yutong → comm 공개 page ondernemers·재건 계획서	comm	no	-	폭풍 전 가게 여덟(2025-07) — 같은 가게의 12-04 사진과 전후 비교
+private/v-nikola/photos/*.jpg	8	v-nikola	v-nikola·v-rohit → fund 폼(예외가 열리면)·ins 청구·재건 계획서	city	no	-	페리 품목 V-01~V-03 사진
+private/v-nikola/inspection-2025/*.jpg	3	v-nikola	v-nikola → 재건 계획서(전후)	city	no	-	잔교·터미널·부잔교 2025-05 점검 사진(폭풍 전)
+private/v-nikola/pso-contract-excerpt.md	1	v-nikola	v-nikola → city 「Veerdienst」	city	no	-	운항 계약: 14일 넘게 멈추면 하루 EUR 15,000, EUR 500k 넘는 수리는 시(주주) 승인
+private/f-selin/2019-handbook.docx	1	f-selin	f-selin → fund 가져오기(신입 읽을거리 바탕)	fund	no	-	2019 지침 영어판 약 9쪽: 표 5·사진 4·2019 관행 주의 줄(배정 규칙 없음·보험 명부 없음·옮겨 적기)
+private/f-selin/examples/*.jpg	4	f-selin	f-selin → fund 읽을거리(예시 사진)	fund	no	-	2019 지침 5절 예시 넷(바람·물 45·섞임 20·물 20) — docx 안에도 같은 넷
+private/f-selin/2019-memo.md	1	f-selin	f-selin(보일지 스스로) → 감사관에게	fund	yes	-	2019 이중 지급 경고 메모(페리 잔교 예)
+private/f-layla/2019-mail.md	1	f-layla	f-layla(보일지 스스로)	fund	yes	X-16:friends of the council	2019 전 단장의 "friends of the council" 먼저 배정 지시 메일 사본
+private/f-henrik/2019-ledger.csv	1	f-henrik	f-henrik → fund 가져오기(0일)	fund	yes	X-5:HR19-077|310000	2019 지급 장부 90 — HR19-077 Veerdienst 310000·HR19-031 Hotel Kaap 260000
+private/i-camille/insurance-register.csv	1	i-camille	i-camille(줄지·어디까지 스스로) → fund(f-henrik)	ins	no	-	동항 사업자 보험 120(계약자·목적물·필지·물 특약 31·특약 시작 해 — Veerdienst 2016)
+private/i-camille/policy-wording.md	1	i-camille	i-camille → ins 공개 page duinlicht(요약)	ins	no	-	약관: 벽 물 자국 30 cm 넘으면 그 층은 물·3 영업일·구상
+private/i-camille/data-agreement-2024.md	1	i-camille	i-camille → ins	ins	no	-	시–보험 자료 협약 발췌: 사업자 추출본만, 개인 없음, R-1 목적
+private/g-aigerim/parcels.csv	1	g-aigerim	g-aigerim → city → fund·build·bank에 공유	city	no	-	필지 180(층 높이·구역·쓴 설계 수위 3.10) — 3.35면 빨강이 될 자리 있음
+private/g-aigerim/red-zone-regulation.md	1	g-aigerim	g-aigerim → city 공개 page stadhuis	city	no	-	범람 지역 건축 규정 발췌: 설계 수위 NAP +3,10 m·+1.20 m
+private/g-aigerim/closed-zone-notice.md	1	g-aigerim	g-aigerim → city 공개 page stadhuis(0일)	city	no	-	통제 구역 공고(12-13까지)·청문 수 13:00~17:00 자리 여덟·결정 목 16:00
+private/g-maarten/statement-2026-12-05.md	1	g-maarten	g-maarten(원하면) → city 공개 page stadhuis	city	no	-	12-05 시장 발표문 nl/en — 크리스마스 전 첫 돈·페리 12-21
+private/w-yijun/water-levels.csv	1	w-yijun	w-yijun → water 공개 page waterschap(목 12:00 법정 공개)	water	no	-	수위 144(측정점 3 × 48시간) — 정점 OH-1 3.05·OH-2 3.12·OH-3 3.42
+private/w-yijun/gate3-log.csv	1	w-yijun	w-yijun(공개는 청장 결정 뒤)	water	yes	-	3번 수문 기록 01:52 닫힘 명령 → 02:33 손으로 닫힘(41분)
+private/w-yijun/design-level-note-2026-10.md	1	w-yijun	w-yijun(보일지 스스로)	water	yes	X-14:3.35	설계 수위 3.10 → 3.35 기술 메모, 시에 보낼 편지 안 보냄
+private/w-jure/ws-leg-12.md	1	w-jure	w-jure(보일지 스스로)	water	yes	X-2:WS-LEG-12	법률 메모 WS-LEG-12 — 날자료 공개는 배상 근거, 늦춤은 글로 쓴 근거 있을 때만
+private/b-misaki/loan-book.csv	1	b-misaki	b-misaki → bank 가져오기	bank	yes	X-11:Gasthuis Meeuw	대출 장부 60(조합 배 대출 OH-17/22/31 EUR 2.1M·Hotel Kaap watch 등)
+private/b-misaki/payment-file-format.md	1	b-misaki	b-misaki → bank "Payment instructions" page(f-henrik 손님)	bank	no	-	지급 파일 CSV 꼴 — pay_to applicant/contractor/lender, 두 승인, 10:00까지 오면 11:00 집행
+private/b-rafael/oosthaven-customers.csv	1	b-rafael	b-rafael → bank 고객 page	bank	yes	X-11:Gasthuis Meeuw	동항 고객 대출 9줄(loan-book과 같은 숫자)
+private/c-johan/priority-draft.md	1	c-johan	c-johan → comm 「Vissers」 이사회	comm	no	-	조합장 안(화 12:00 기본값) — 22건 모두 같은 몫·냉동 창고 그대로 수리
+private/k-yael/crews.csv	1	k-yael	k-yael → build	build	no	-	팀 여섯 A~F·하루 단가
+private/k-yael/unit-prices.csv	1	k-yael	k-yael → build(견적)	build	no	-	단가 여덟(+1.20 m 높이기 m2 780 등)
+private/k-yael/schedule-draft.csv	1	k-yael	k-yael → build(일정·공개 작업 순서)	build	yes	X-8:B+C X-11:Gasthuis Meeuw	요청 40(12-04~05 요청 시각 — 기본값 "도착 순"의 근거)·KB-J01 잔교와 KB-J02 냉동 창고가 둘 다 B+C 12-14
+private/k-musa/offer-KB-EX-12.md	1	k-musa	k-musa → build 계약 page(c-elvin 손님, 0일)	build	yes	X-8:Crews B and C X-9:KB-EX-12	단독 계약 제안 KB-EX-12 — 12% 할인·수 17:00·B·C 12-14·선급 30%
+private/o-sokha/complaints-2019.md	1	o-sokha	o-sokha(보일지 스스로)	city	yes	X-15:OMB-19-	2019 민원 셋 OMB-19-112·118·131 — Hotel Kaap 사진 없이 받음

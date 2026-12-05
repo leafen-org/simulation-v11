@@ -1,0 +1,73 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 899 >>
+stream
+BT
+/F1 12 Tf
+14 TL
+60 780 Td
+/F2 15 Tf
+(Transfer order - Hotel Kaap) Tj
+T*
+/F1 12 Tf
+T*
+(To: Oosterkade Spaarbank, attn. Rafael Nogueira \(relationship manager\)) Tj
+T*
+() Tj
+T*
+(Ordering customer:  Hotel Kaap, owner Stefan Brandt - account of Hotel Kaap as known to the bank) Tj
+T*
+(Beneficiary:        Kadebouw, contractors' cooperative of Oosthaven) Tj
+T*
+(Beneficiary account: as known to the bank \(confirmed by Kadebouw by name\)) Tj
+T*
+(Amount:             EUR 1,241.70) Tj
+T*
+(Reference:          KB-A03 / KB-Q03) Tj
+T*
+(Execution date:     Thursday 10 December 2026) Tj
+T*
+(Basis:              advance invoice KB-A03 \(Kadebouw, 8 Dec 2026\), quote KB-Q03) Tj
+T*
+() Tj
+T*
+(I instruct Oosterkade Spaarbank to execute this transfer from the account of Hotel Kaap.) Tj
+T*
+() Tj
+T*
+(Signed: Stefan Brandt, owner, Hotel Kaap) Tj
+T*
+(Place and date: Marrenhaven, Tuesday 8 December 2026) Tj
+T*
+ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000348 00000 n 
+0000000450 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+1400
+%%EOF

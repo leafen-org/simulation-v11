@@ -1,0 +1,13 @@
+payment_ref,claim_item,beneficiary,pay_to,beneficiary_account_ref,amount_eur,approved_by_1,approved_by_2
+HO11-R1-TEST,HO-11,Gallery Noorderlicht,contractor,,1961,Ingrid Solbakken,Henrik Damgaard
+HO13-R1-TEST,HO-13,Hairdresser Golf,contractor,,26880,Ingrid Solbakken,Henrik Damgaard
+HO15-R1-TEST,HO-15,Grocery Oosthaven,contractor,,22680,Ingrid Solbakken,Henrik Damgaard
+HO17-R1-TEST,HO-17,Ice cream Strand,contractor,,28840,Ingrid Solbakken,Henrik Damgaard
+HO21-R1-TEST,HO-21,Souvenir shop Vuurtoren,contractor,,2955,Ingrid Solbakken,Henrik Damgaard
+HO3-R1-TEST,HO-3,Gasthuis Meeuw,contractor,,20520,Ingrid Solbakken,Henrik Damgaard
+HO39-R1-TEST,HO-39,Pharmacy Haven,contractor,,2500,Ingrid Solbakken,Henrik Damgaard
+HO4-R1-TEST,HO-4,Café Nogueira,contractor,,20860,Ingrid Solbakken,Henrik Damgaard
+HO5-R1-TEST,HO-5,Restaurant De Kotter,contractor,,24500,Ingrid Solbakken,Henrik Damgaard
+HO6-R1-TEST,HO-6,Bakery Brood & Zee,contractor,,20160,Ingrid Solbakken,Henrik Damgaard
+HO7-R1-TEST,HO-7,Bike rental Oost,contractor,,20300,Ingrid Solbakken,Henrik Damgaard
+HO9-R1-TEST,HO-9,Fish shop Verse Vangst,contractor,,28560,Ingrid Solbakken,Henrik Damgaard
